@@ -34,3 +34,7 @@ Ngày chốt harness: 2026-11-06, Asia/Saigon.
 ## Mở trước phát hành
 
 Ảnh/font thật, href thật, ý nghĩa EN/SE, nội dung policy, tên chứng nhận, tính chính xác thông tin liên hệ. Các điểm này không chặn dựng bố cục với placeholder; chúng chặn nghiệm thu phát hành có dữ liệu thật.
+
+## Cập nhật yêu cầu2026-11-07 — Product
+
+Các mô tả chưa có commit/17 staged ở phần baseline2026-11-06 là lịch sử. Hiện repo main có commit7b6cef2, Home đã xong cấu trúc và được chủ dự án xác nhận done. Mở phạm vi Product theo frame2003:13; chỉ xây harness lần này, ảnh/font/URL bổ sung sau. Product tasks/3sessions theo active/product.md, Home plan vào completed, status schema vẫn passing cho done. Không tự code Product hoặc mở backend/pages khác.

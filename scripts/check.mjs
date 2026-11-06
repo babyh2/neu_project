@@ -51,7 +51,15 @@ const commands = [
   ],
   ["route-types", ["node_modules/next/dist/bin/next", "typegen"]],
   ["typecheck", ["node_modules/typescript/bin/tsc", "--noEmit"]],
-  ["contract-tests", ["--test", "tests/contracts.test.mjs", "tests/harness.test.mjs"]],
+  [
+    "contract-tests",
+    [
+      "--test",
+      "tests/contracts.test.mjs",
+      "tests/harness.test.mjs",
+      "tests/product-contracts.test.mjs",
+    ],
+  ],
 ];
 if (mode === "full") {
   commands.push(["next-build", ["node_modules/next/dist/bin/next", "build"]]);

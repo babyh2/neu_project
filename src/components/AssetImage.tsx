@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { assets } from "@/content/assets";
-import type { ImageId } from "@/content/home";
+import type { ImageId } from "@/content/registry-types";
 
 export function AssetImage({
   assetId,

@@ -1,8 +1,8 @@
 {
-  "session_id": "2026-11-06T12-26-35-394Z-fast",
+  "session_id": "2026-11-06T18-46-12-333Z-fast",
   "mode": "fast",
-  "checked_at": "2026-11-06T12:26:44.490Z",
-  "duration_ms": 9096,
+  "checked_at": "2026-11-06T18:46:23.282Z",
+  "duration_ms": 10949,
   "runtime": {
     "node": "24.22.2",
     "platform": "win32"
@@ -13,69 +13,69 @@
       "name": "doctor",
       "command": "node scripts/doctor.mjs",
       "exit_code": 0,
-      "duration_ms": 382,
-      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/doctor.log"
+      "duration_ms": 510,
+      "log": "artifacts/2026-11-06T18-46-12-333Z-fast/doctor.log"
     },
     {
       "name": "dependency-tree",
       "command": "node C:\\BaiTap\\NEU\\neu_project\\artifacts\\runtime\\node-v24.22.2-win-x64\\node_modules\\npm\\bin\\npm-cli.js ls --all --omit=optional",
       "exit_code": 0,
-      "duration_ms": 864,
-      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/dependency-tree.log"
+      "duration_ms": 1765,
+      "log": "artifacts/2026-11-06T18-46-12-333Z-fast/dependency-tree.log"
     },
     {
       "name": "format",
       "command": "node node_modules/prettier/bin/prettier.cjs --check AGENTS.md README.md docs scripts src/app src/components src/content tests public/assets .github package.json tsconfig.json next.config.ts eslint.config.mjs .prettierrc.json",
       "exit_code": 0,
-      "duration_ms": 857,
-      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/format.log"
+      "duration_ms": 1077,
+      "log": "artifacts/2026-11-06T18-46-12-333Z-fast/format.log"
     },
     {
       "name": "docs",
       "command": "node scripts/check-docs.mjs",
       "exit_code": 0,
-      "duration_ms": 178,
-      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/docs.log"
+      "duration_ms": 185,
+      "log": "artifacts/2026-11-06T18-46-12-333Z-fast/docs.log"
     },
     {
       "name": "harness-syntax",
       "command": "node scripts/check-code.mjs",
       "exit_code": 0,
-      "duration_ms": 1730,
-      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/harness-syntax.log"
+      "duration_ms": 1904,
+      "log": "artifacts/2026-11-06T18-46-12-333Z-fast/harness-syntax.log"
     },
     {
       "name": "lint",
       "command": "node node_modules/eslint/bin/eslint.js src scripts tests next.config.ts eslint.config.mjs",
       "exit_code": 0,
-      "duration_ms": 2823,
-      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/lint.log"
+      "duration_ms": 3357,
+      "log": "artifacts/2026-11-06T18-46-12-333Z-fast/lint.log"
     },
     {
       "name": "route-types",
       "command": "node node_modules/next/dist/bin/next typegen",
       "exit_code": 0,
-      "duration_ms": 706,
-      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/route-types.log"
+      "duration_ms": 487,
+      "log": "artifacts/2026-11-06T18-46-12-333Z-fast/route-types.log"
     },
     {
       "name": "typecheck",
       "command": "node node_modules/typescript/bin/tsc --noEmit",
       "exit_code": 0,
-      "duration_ms": 1150,
-      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/typecheck.log"
+      "duration_ms": 1161,
+      "log": "artifacts/2026-11-06T18-46-12-333Z-fast/typecheck.log"
     },
     {
       "name": "contract-tests",
-      "command": "node --test tests/contracts.test.mjs tests/harness.test.mjs",
+      "command": "node --test tests/contracts.test.mjs tests/harness.test.mjs tests/product-contracts.test.mjs",
       "exit_code": 0,
-      "duration_ms": 404,
-      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/contract-tests.log"
+      "duration_ms": 496,
+      "log": "artifacts/2026-11-06T18-46-12-333Z-fast/contract-tests.log"
     }
   ],
   "snapshot": {
     "algorithm": "sha256",
-    "digest": "a5a82a76dfe73066d662094fce65a5423b0002f200717d9d2f0ed88260a74d87",
+    "digest": "db7590c2307081b09e2fd40c148e74fdf7f39e20175a17060f9b0d12c9c28dd4",
     "entries": [
       {
         "path": ".env.example",
@@ -87,7 +87,7 @@
       },
       {
         "path": ".gitignore",
-        "sha256": "ac406d50f4322a84303159e1d6670b2d883ce77c6406894e8c3bae0ef839a5af"
+        "sha256": "419248ff6e96f323f9be1d447093b65b3084947f3cdbb65b3f5e37c6f635df9f"
       },
       {
         "path": ".node-version",
@@ -107,15 +107,15 @@
       },
       {
         "path": "AGENTS.md",
-        "sha256": "a89d2bee359f30995f3d31509fca1684aa9b59852efebe5e0f8c40df004c3f48"
+        "sha256": "d6f84b636ca36088c71d6a5b53bb02797ae8749f89a150cea7627eed55ad122b"
       },
       {
         "path": "docs/architecture.md",
-        "sha256": "e4ca9cf111e3321d2270286ba35424b993ff2e4923d1e190cf3e4b40cd25af70"
+        "sha256": "c40cc782b723573b201f13e09041fef8fba0268bd10dcee1900c65decc51f336"
       },
       {
         "path": "docs/contracts.md",
-        "sha256": "1303a9b5f9c9e04f7d73327a68126226032888b0e35ab6c5d6a00a601ed59fc3"
+        "sha256": "0ececed83c4d07e2ff29d9e7f6d47bb3b35763378af2f7c368141786c481c858"
       },
       {
         "path": "docs/decisions/001-static-monolith.md",
@@ -130,8 +130,16 @@
         "sha256": "2e93c001746f2d9202adc3492794860f2966118756d0a971fb5c645da82ec335"
       },
       {
+        "path": "docs/decisions/004-product-harness.md",
+        "sha256": "64bd1f3775c04911972ce8174727bcb13d37e17c3e0183b971a3eb23d3c6e3ae"
+      },
+      {
         "path": "docs/design/home.md",
         "sha256": "313115874eadfe645fba060468b687dd74b1949065b14058bfc63ff0ee134adf"
+      },
+      {
+        "path": "docs/design/product.md",
+        "sha256": "b110086adb55db9451b77a35efe57b7a10977088d7d9211608976181b43bf254"
       },
       {
         "path": "docs/development.md",
@@ -139,15 +147,19 @@
       },
       {
         "path": "docs/index.md",
-        "sha256": "977f61cd27fea9dbb580df9cfbc20f39a69cf4e11e982718876d6dd110bb38ef"
+        "sha256": "6464bbd59bcf54f8edd2ff136682fe58403da235614abea446484ebf9be5ebe6"
       },
       {
-        "path": "docs/plans/active/home.md",
-        "sha256": "e56bcb458bbed0661ee3b1b05ecde82df2a81f5deaf97b0f59264f27f2a999a8"
+        "path": "docs/plans/active/product.md",
+        "sha256": "90efdbfb235088ce693e3dd1c218db57235cc57748c6f400140b13b4bc05798e"
+      },
+      {
+        "path": "docs/plans/completed/home.md",
+        "sha256": "12baa3f571591671704e696f65d1963538a5a7c28bb23944144fe7f62505d33d"
       },
       {
         "path": "docs/plans/features.json",
-        "sha256": "ea784c9341313f20801cbe9d5c21c51d10b7c68b48782b5d0e5f3b25ec9def06"
+        "sha256": "b88e97a23dd5a69cb8633c7e641f4c4bda561bbc5c2933841490eb9d04de2514"
       },
       {
         "path": "docs/plans/harness-rules.txt",
@@ -155,39 +167,63 @@
       },
       {
         "path": "docs/plans/source-plan.md",
-        "sha256": "47b41123aea4d05fb7a3bd9d6ecf96c1fc3c458798c2a6015fac2b1ee8a1f9f2"
+        "sha256": "fb91e791b122895abd6925d6f18ffcee0eabe6349bd1ec2bbd46bd4b081fdd96"
+      },
+      {
+        "path": "docs/product-implementation.md",
+        "sha256": "3ccc7244ffeedaf8fce3c2a471c83dba6729ecac13532d3c2121c849f937494d"
       },
       {
         "path": "docs/product.md",
-        "sha256": "436cf1cd4dd14767ed1ea3928770af2efa0f020cee5eec67d802b8186ef81522"
+        "sha256": "dac37b7f0a5a3be2149f7b30e78d8774cf165ceacb1dbf5a64d44693b49b685b"
+      },
+      {
+        "path": "docs/prompts/product/session-1.md",
+        "sha256": "3b04b582f5d9de8374327ded6b884e358de1e19d7936a640844a1aa75853730c"
+      },
+      {
+        "path": "docs/prompts/product/session-2.md",
+        "sha256": "3fb6339913156349715a5750cf8582b144576c4bc8e56669c369ddfea2bc8588"
+      },
+      {
+        "path": "docs/prompts/product/session-3.md",
+        "sha256": "d182ba3b9e94c3cd20b31bffe1ceb62583e8a170841e6d9d5e5e142d6e8fbbfa"
       },
       {
         "path": "docs/prompts/resume.md",
-        "sha256": "8e776ed4c2e84bd2147da1baf679d9b7c6eab04cc773b145d08535795c95ef15"
+        "sha256": "16e9855168acdaab7f53fc614561006df3d1e5581b2822486eaa0ef027392dbb"
       },
       {
         "path": "docs/prompts/session-1.md",
-        "sha256": "72167e4d6e198b4aa7a53f784393c59410a42c5438833be654d40ac1ef0a3694"
+        "sha256": "55c5757bbd27e56e7e58fc9e37b677ed3136efb97b963d4ce510d59790835ef3"
       },
       {
         "path": "docs/prompts/session-2.md",
-        "sha256": "7b8c482990c0a0b73ac42e1b52f4cb4198885fa24d74dda3763528d791ec9b57"
+        "sha256": "7bd995c0f2caf8fc46ed845c3215ef46cad30d036cb54e0cbd100f46b6f02fcb"
       },
       {
         "path": "docs/prompts/session-3.md",
-        "sha256": "3989b3a1d2f7db10da6795fef1a883f479eabc1939ce3bec6afcf23032d8d81f"
+        "sha256": "e6f9cedf18b0644dd180983bdc53a1af4ddf1a5e3507fe5ee030ecf458b737f7"
       },
       {
         "path": "docs/reference/home-current.png",
         "sha256": "17d302e2600800770599f5db07f5e53d18fdba1c2aa3c116942f0eeb38c1baf5"
       },
       {
+        "path": "docs/reference/product-current.png",
+        "sha256": "cfebd8ea372cb97380a835034f059f22b27aace2f50b9755c48b3f4bb99e07ea"
+      },
+      {
+        "path": "docs/reference/product-metadata.xml",
+        "sha256": "a3cf59ed8fee48a160ec4091579e746dc4ba33ba52f1c5cc15ef00c20f1445d1"
+      },
+      {
         "path": "docs/tech-debt.md",
-        "sha256": "55265c9623d08f3027b1f77b8eaac6eb1bd347157bf46073d4c1201f2278f9d2"
+        "sha256": "ac3ebd404b7a0b07d5dd0512435d8572dc6ad0a964105dc0c7d2cd705d4db6a5"
       },
       {
         "path": "docs/testing.md",
-        "sha256": "af7261e65e52a50c252157d4b2d1eae5b5f98116c18ac609e8557fe249532687"
+        "sha256": "1a53cd462b6c1e2730d26d1652e778e90499575ad9c5b6c7c6bff68d8f04cddb"
       },
       {
         "path": "eslint.config.mjs",
@@ -231,7 +267,7 @@
       },
       {
         "path": "README.md",
-        "sha256": "0c4f7a3d12bdcd9a47f2a8eb24285bd4c3b51eec5af9bb6adeb3983991349627"
+        "sha256": "208c02b0099e0d12ec309c610cb5093573afef91ae2a9a2256cc7cd3b4228433"
       },
       {
         "path": "scripts/check-code.mjs",
@@ -243,7 +279,7 @@
       },
       {
         "path": "scripts/check.mjs",
-        "sha256": "31c59151c408d95c83c9c047cf2a408bb5000a358d75c872679e2081efddef1f"
+        "sha256": "fecd63c0a1196e1318577a25be006b6cc424aaa7d7774e89fe082a4826641648"
       },
       {
         "path": "scripts/doctor.mjs",
@@ -251,7 +287,7 @@
       },
       {
         "path": "scripts/feature-state.mjs",
-        "sha256": "941afcd172f9ee3e0a6883909c76d5fef7f589bc153d972917a5caba4fb43633"
+        "sha256": "69acd5b3d6c28dcd5387588803ecf42354727896a465823e7e3bc2b107f12e9c"
       },
       {
         "path": "scripts/lib.mjs",
@@ -271,7 +307,7 @@
       },
       {
         "path": "src/app/globals.css",
-        "sha256": "66a86a1a6559dcb752acd314d2ef4221fe69e658a21a6e97382120c6c7ff798a"
+        "sha256": "ec90e096c0a98619d440a30ef9f17abf8652642aa54b5d1477786452c2550cb2"
       },
       {
         "path": "src/app/layout.tsx",
@@ -282,12 +318,16 @@
         "sha256": "7f6bcd19bd607925b13a02c8ce447f2983b9598e11ab1c0aa339975dce7449ed"
       },
       {
+        "path": "src/app/products/page.tsx",
+        "sha256": "ce0913986894c3766e8cb55bb7cae04a7b7b32c3b3e5f7f7a2878cd7ccbd9b99"
+      },
+      {
         "path": "src/components/AssetImage.tsx",
-        "sha256": "57d16e61e44cba4e3c26b830de3ac8fc40428db186b47ab91a84c20cade7d455"
+        "sha256": "67367bcb425734a1998aa310884d21340d340aed05ad7a2a23e2eb53e6e30f79"
       },
       {
         "path": "src/components/ConfiguredLink.tsx",
-        "sha256": "cec68c2c6462c7b0abe1f2000044c967531ccd3c8e7c61b9145b5518b0d7bfca"
+        "sha256": "789daa08cf5e22bc3307846c423275c6086112af069fa6f4d79a046f1b218ce5"
       },
       {
         "path": "src/components/Footer.tsx",
@@ -295,7 +335,7 @@
       },
       {
         "path": "src/components/Header.tsx",
-        "sha256": "f32dd51dee968bf16d25ac35ca7c183be8e3a631126fe4f16c790b91309c5a36"
+        "sha256": "4c1e0a440a3cedf585cbbbcd2e76f5971cbdbdefc736ccd0313be05c1522b742"
       },
       {
         "path": "src/components/home/Business.tsx",
@@ -331,19 +371,51 @@
       },
       {
         "path": "src/components/MobileNavigation.tsx",
-        "sha256": "4faeeccc71a0a8a6239c0a899b62075a098963e022896940b5a57af18b2deb73"
+        "sha256": "016fa6b6e7b600228cf1e3ecf693205dc011e515479d80135160ca89324d93cb"
+      },
+      {
+        "path": "src/components/product/CollectionCard.tsx",
+        "sha256": "c006227329c2767055473d31aaa62709bb9e6dbdd164efeedbc07807eac0dc54"
+      },
+      {
+        "path": "src/components/product/CollectionGrid.tsx",
+        "sha256": "f439a6eae186892d8ba773d7941f75d7abc492a3a8055b9973ef23b9e4731e8e"
+      },
+      {
+        "path": "src/components/product/CollectionHero.tsx",
+        "sha256": "d3ee058a099781a40956897648fa486887ed57396b2b5f03bc47fd02fc68a16a"
+      },
+      {
+        "path": "src/components/product/ProductPage.tsx",
+        "sha256": "f4dd2dd89f550af5a296508f5bde5f6ef57c5fcbc0cf14a6c29de05cb233ada7"
+      },
+      {
+        "path": "src/components/product/RiceProfile.tsx",
+        "sha256": "ab405ce503226797ad63841d65e52af6bc3402765c7cc846b19379b58ebde8a9"
       },
       {
         "path": "src/content/assets.ts",
-        "sha256": "5ca33c965d81c33aac70b1ec53fa826da5b7ff4ba7839cea7cad4670e0fab765"
+        "sha256": "afdea17fd00c8f8010568d1df980cbdea55f86e4c99b5b9295fb1349e8a1e553"
       },
       {
         "path": "src/content/home.ts",
-        "sha256": "57bef8de309810818ea84d70e97acb4c507d5545d6e17cccd72ad3de697a6227"
+        "sha256": "94430fa54329c562f4440ca375f8bec8705471d1cfbabf413296ac12028f8520"
       },
       {
         "path": "src/content/links.ts",
-        "sha256": "8468386072d0efa437fe12a3e5110c27ce86fa88f81bbb6d35855d4c207da184"
+        "sha256": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173"
+      },
+      {
+        "path": "src/content/product.ts",
+        "sha256": "979381533add8443846cac2f35f6dc5764af34e21adf739f1e759b4c2a55cc5e"
+      },
+      {
+        "path": "src/content/registry-types.ts",
+        "sha256": "a32496b97b7ea235af6491b7dcc7a790ae35859dab6e8b55f132d2cbcf69e7ba"
+      },
+      {
+        "path": "src/content/site.ts",
+        "sha256": "decc0977e9a9783a57b19ccf91860620ae8b999249c99c2b176b341ca6688bdd"
       },
       {
         "path": "src/content/types.ts",
@@ -355,11 +427,15 @@
       },
       {
         "path": "tests/harness.test.mjs",
-        "sha256": "85d167f7ae2e2bec281d69efbeb5597861855341077f2d0cd7d5571b099baa41"
+        "sha256": "48a6fa867e792b53f51be8f2b2b035108fb36c2094b5a6ca19aa1eecf9d3350c"
       },
       {
         "path": "tests/next-server.test.mjs",
-        "sha256": "ff98e86e9461978d6045876bd5d3c1c53acd00a06a7e84877454db510ad6f5e7"
+        "sha256": "f258ebe6f9d8d53054ef677c2d0529ad4bcc89d03637f0cb8c7ed0b19c5152f9"
+      },
+      {
+        "path": "tests/product-contracts.test.mjs",
+        "sha256": "15e695bc60ae5a8d4630bb90cbf670cb230e863c04a770fd486ca90603ea4b9f"
       },
       {
         "path": "tsconfig.json",

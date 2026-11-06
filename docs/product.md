@@ -1,35 +1,25 @@
-# Yêu cầu sản phẩm Home
+# Phạm vi website Bảo Minh
 
-Nguồn hình ảnh/nội dung: [thiết kế](design/home.md). Acceptance cụ thể theo ID và trạng thái tại [features.json](plans/features.json). File này giữ phạm vi sản phẩm, không giữ trạng thái tiến độ.
+Nguồn trạng thái duy nhất: [features.json](plans/features.json). “Done” trong báo cáo tương ứng **passing**; không thêm enum done. Tiêu chí Home giữ nguyên, Product có IDs riêng.
 
-## Phạm vi
+## Home đã hoàn tất về cấu trúc
 
-Home desktop và responsive; cấu trúc trang tĩnh mở rộng được. Tất cả ảnh/font/URL bên ngoài do chủ dự án bổ sung. Cấu hình tách khỏi renderer theo [contracts](contracts.md). Một website triển khai như một đơn vị; chưa có backend hoặc dữ liệu động.
+HOME-01..06 passing với [QA placeholder](evidence/home-acceptance.md), [plan completed](plans/completed/home.md) và xác nhận chủ dự án ngày 2026-11-07. Code route / có đủ header/hero/sốliệu/story/products/origins/business/stories/footer. Ảnh/font/URL thật vẫn chờ; không đồng nghĩa sẵn sàng phát hành. Không đưa Home trở lại backlog chỉ để mở Product.
 
-## Các kết quả cần đạt
+## Product được duyệt tiếp theo
 
-| ID         | Yêu cầu                                                                |
-| ---------- | ---------------------------------------------------------------------- |
-| HARNESS-01 | Môi trường, hướng dẫn, feature state, kiểm chứng và bàn giao dùng được |
-| HOME-01    | Contracts được tiêu thụ thật; nền giao diện, header và hero            |
-| HOME-02    | Dải số liệu và Our Story                                               |
-| HOME-03    | Ba thẻ sản phẩm và View all products                                   |
-| HOME-04    | Vùng trồng và CTA hợp tác                                              |
-| HOME-05    | Ba bài viết và footer                                                  |
-| HOME-06    | Tích hợp, responsive, accessibility, kiểm tra liên kết và bàn giao     |
+[Thiết kế Product](design/product.md), [contract triển khai](product-implementation.md), [file-level plan](plans/active/product.md). Trang listing `/products` gồm shared header, hero, 2 hồ sơ gạo chi tiết và 5 collection cards. PRODUCT-01..04 passing cho cấu trúc placeholder theo [QA tích hợp](evidence/product-acceptance.md). Không có 5 trang collection hoặc 2 trang chi tiết.
 
-## Luồng người dùng
+| ID         | Kết quả cần đạt                                                              |
+| ---------- | ---------------------------------------------------------------------------- |
+| HARNESS-02 | Spec/reference, contracts, tasks/schema/prompts và handoff Product đầy đủ    |
+| PRODUCT-01 | Route/data/shared nav/typed registry integration và hero, Home không hồi quy |
+| PRODUCT-02 | 2 hồ sơ ST25/Séng Cù, thuộc tính và layout đảo chiều                         |
+| PRODUCT-03 | 5 collection cards, 3+2 giữa desktop, CTA nullable                           |
+| PRODUCT-04 | QA browser/a11y/registry Product và regression Home                          |
 
-Người xem mở /, đọc giới thiệu, cuộn qua câu chuyện → sản phẩm → vùng trồng → lời mời hợp tác → bài viết → liên hệ. Khi URL chưa có, khu vực liên kết vẫn giữ vị trí và hình thức tương ứng nhưng thể hiện chưa khả dụng, không điều hướng giả. Khi URL được cấu hình hợp lệ, cùng thành phần trở thành liên kết bàn phím truy cập được. Xem quyết định placeholder tại contracts.
+## Quy tắc tài nguyên và ngoài phạm vi
 
-## Không nằm trong lượt triển khai
+Chủ dự án cung cấp ảnh/font/URL sau; src/href=null hợp lệ, chỉ dùng placeholder có semantics đúng. /products là route kỹ thuật được lên kế hoạch; không tự gán business href hoặc bật Home menu. Không Footer Product vì frame không có; không filter/search/price/cart/checkout/forms/API/DB/i18n, detail pages hoặc UI các trang chưa duyệt.
 
-- UI Product/Partners/Insight/Contact/Order/Rice Origins/Quality hoặc bài viết chi tiết.
-- Đăng nhập, 2FA, giỏ hàng, đặt hàng thật, thanh toán, gửi form, tracking và quản trị.
-- Bản dịch hoặc suy luận rằng SE có nghĩa là ngôn ngữ nào.
-- Chứng minh số liệu marketing, bổ sung policy hoặc chứng nhận chưa được duyệt.
-- Phát hành, domain, hosting, tối ưu SEO sản xuất và cam kết hiệu năng khi ảnh thật chưa có.
-
-## Điều kiện kết thúc triển khai Home
-
-HOME-01..06 đều passing với bằng chứng theo từng tiêu chí. Placeholder được chấp nhận cho bản dựng cấu trúc, nhưng phải bàn giao rõ danh sách tài nguyên thiếu và không gọi là bản sẵn sàng phát hành. Không lấy sự tồn tại của file hoặc một HTTP 200 làm bằng chứng đạt giao diện.
+Chỉ kết luận Product hoàn thành cấu trúc khi PRODUCT-01..04 passing với criteria/evidence. Full check đạt chưa thay browser QA; tài nguyên placeholder chưa là pixel match hoặc xác nhận marketing claims.

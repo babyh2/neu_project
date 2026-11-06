@@ -1,4 +1,6 @@
-# Execution plan — Home
+# Execution plan — Home (đã hoàn tất)
+
+Home được đóng ngày 2026-11-07 theo xác nhận chủ dự án. HOME-01..06 đã passing với bằng chứng QA cấu trúc/placeholder; lịch sử bên dưới không là backlog hiện tại. Cần QA lại khi thêm tài nguyên thật.
 
 Trạng thái chỉ ở [features.json](../features.json). Giữ IDs ổn định. Các file dưới đây là kế hoạch, không phải khẳng định đã có code. Thay danh sách khi có bằng chứng tốt hơn và ghi lý do. Dùng từng feature làm đơn vị kiểm chứng, không scaffold tất cả section rồi đánh dấu xong.
 

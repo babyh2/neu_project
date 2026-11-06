@@ -198,6 +198,146 @@
         }
       ],
       "blocker": null
+    },
+    {
+      "id": "HARNESS-02",
+      "kind": "foundation",
+      "behavior": "Repository có Product harness dựa trên Figma thật và Home đã đóng, đủ để phiên mới triển khai không cần lịch sử chat.",
+      "acceptance_criteria": [
+        "Spec trỏ đúng frame 2003:13 và PNG/XML tham chiếu; tách quan sát với giả định mobile/assets/typo/no-footer.",
+        "Home plan chuyển completed, HOME-01..06 giữ passing và evidence; docs hiện trạng/Git được sửa theo repo thực.",
+        "PRODUCT IDs được schema chấp nhận, các kiểm tra invalid/dependency/cycle vẫn giữ; tasks có criteria/file-level plan và3 prompts.",
+        "Contract ảnh/link giữ null, app source/config/lockfile và Git index không bị sửa trong lượt harness.",
+        "Full check đạt và audit bàn giao tìm được mục tiêu/lệnh/file đầu/criteria/việc tiếp theo; Product UI chưa báo xong."
+      ],
+      "depends_on": ["HARNESS-01", "HOME-06"],
+      "status": "passing",
+      "verification": ["npm run check", "Preservation hashes", "Đọc product-harness audit"],
+      "evidence": [
+        {
+          "path": "docs/evidence/product-harness-check.json",
+          "checked_at": "2026-11-06T17:35:37.819Z",
+          "snapshot": "c46157ac5d1e55a55ba9f73f72d35eb6e5f5cf02e8aea8db789497157a890c98",
+          "result": "All eleven check steps passed, including Product schema positive/negative tests, unchanged Home HTTP smoke and Next production build. Product UI remains not_started."
+        },
+        {
+          "path": "docs/evidence/product-harness-preservation.json",
+          "checked_at": "2026-11-06T17:36:53.579Z",
+          "snapshot": "c46157ac5d1e55a55ba9f73f72d35eb6e5f5cf02e8aea8db789497157a890c98",
+          "result": "All src/config/lockfile hashes and HOME feature/evidence records preserved; HEAD and staged content unchanged. Index stat-cache byte metadata may change under Git reads."
+        },
+        {
+          "path": "docs/evidence/product-harness-audit.md",
+          "checked_at": "2026-11-06T17:36:53.579Z",
+          "snapshot": "c46157ac5d1e55a55ba9f73f72d35eb6e5f5cf02e8aea8db789497157a890c98",
+          "result": "Repository entry points identify Product design/contracts, first file-level step, checks and three context-bounded sessions; current-agent audit, no Product browser QA claim."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "PRODUCT-01",
+      "kind": "product",
+      "behavior": "Product route/header/hero dùng shared typed contracts, không làm hồi quy Home.",
+      "acceptance_criteria": [
+        "GET /products trả200 với metadata Product, một H1 đúng Discover the character of Vietnamese rice., eyebrow/description và hero placeholder; chưa render section rỗng.",
+        "Shared registry IDs/navigation được tách khỏi home.ts với compatibility; Header/mobile nhận current page mặc định Home, aria-current Product kể cả href null.",
+        "IDs ảnh/collection/order có typed references và src/href null; không đổi asset/link values cũ, products.href vẫn null; không Footer/backend/cart/filter.",
+        "Smoke Product200/Home200 và missing/private404, lint/types/build/tests đạt; browser 1440/390, keyboard và fixture null/true/error đã lưu evidence và khôi phục registry.",
+        "Home 1440/390/text/menu không đổi sau shared refactor; CSS không bleed, chưa gọi placeholder/font fallback là pixel match."
+      ],
+      "depends_on": ["HARNESS-02", "HOME-06"],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Browser Product/Home 1440/390",
+        "Registry fixtures + current-page semantics"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/product-01.md",
+          "checked_at": "2026-11-06T18:15:56.157Z",
+          "snapshot": "ec5a70f2b77d611ab00beead91ea91f187e90803de4766a6dea666c4f6ebb265",
+          "result": "Full check passed; Chrome Product/Home 1440/390, keyboard menu/current page, fixture true/null/error and Home header/menu regression verified. Registry restored byte-for-byte."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "PRODUCT-02",
+      "kind": "product",
+      "behavior": "Hai hồ sơ gạo đúng thứ tự, nội dung và bố cục đảo chiều.",
+      "acceptance_criteria": [
+        "ST25 ảnh trái + title/phải; Séng Cù ngược lại desktop; đủ 2 divider nâu và2 profiles với5 thuộc tính semantic mỗi profile.",
+        "Title/copy/labels/values đúng spec, giữ phân biệt title Séng Cù/value Seng Cu và ghi chú typo Flavor; không thêm giá hoặc CTA profile.",
+        "Mobile đọc title→ảnh→rows, không overflow/cắttext; ảnhnull/error giữ wrapper và alt, browser 1440/390 + full check có evidence."
+      ],
+      "depends_on": ["PRODUCT-01"],
+      "status": "passing",
+      "verification": ["npm run check", "Browser 1440/390, DOM order, exact profile data"],
+      "evidence": [
+        {
+          "path": "docs/evidence/product-02.md",
+          "checked_at": "2026-11-06T18:21:09Z",
+          "snapshot": "9cb8f36e27dfd6f6744f1a7dff051364db110ba6510028bea3697778056e652d",
+          "result": "RiceProfile implementation and full check pass; Chrome 1440/390 layout, copy/DOM order, image true/null/error fixture and registry restore verified at 2026-11-06T18:27:13Z."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "PRODUCT-03",
+      "kind": "product",
+      "behavior": "Năm collection cards và CTA cấu hình được, bố cục desktop 3+2 giữa.",
+      "acceptance_criteria": [
+        "Nền nâu, BAO MINH giữa/dividers, đúng 5 titles theo spec; desktop 3+2 căn giữa, mobile1 cột, không thêmFooter.",
+        "Mỗi card có imageId/orderLinkId riêng và ORDER NOW null/disabled rõ; link thật chỉ qua fixture, không nested anchors/checkout/URL đoán.",
+        "Browser 1440/768/390 kiểm tra hàng cuối, title dài, 5 CTA states/keyboard và fixture image error/null/true; full check/evidence đạt và registry được restore."
+      ],
+      "depends_on": ["PRODUCT-02"],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Browser grid 1440/768/390",
+        "5-card/CTA states + fixture restore"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/product-03.md",
+          "checked_at": "2026-11-06T18:32:50Z",
+          "snapshot": "7e4d22fe834e11ebb9753c776b5028fb0f2e31c90382dd2c2783281116d17c55",
+          "result": "Five collections, full check, Chrome 1440/768/390 grid, CTA and image fixture states, registry restore and Home regression passed for placeholders."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "PRODUCT-04",
+      "kind": "product",
+      "behavior": "Product tích hợp được QA cấu trúc/responsive/a11y và regression Home trước bàn giao.",
+      "acceptance_criteria": [
+        "Đủ header/hero/ST25/Séng Cù/collections theo frame, không footer/filter/cart; report1440 đối chiếu Figma và ghi sai khác do placeholder/font.",
+        "Product browser 1440/1024/768/390/320 không overflow/text đè/CTA cắt, screenshots bền; một H1, headings/alt/focus/menu/Escape/aria/contrast theo testing.md.",
+        "Fixtures src/href true/null/error hoạt động, registry restore; Product200/Home200 và private/unimplemented404; không request ngoài chưa được duyệt.",
+        "Regression Home 1440/390 và keyboard/text/section count được ghi; invalidation/reverification Home liên quan có bằng chứng nếu shared code thay đổi.",
+        "Full check đạt, evidence ánh xạ PRODUCT-01..04, PROGRESS và danh sách tài nguyên thiếu rõ; không claim production-ready hay pixel-perfect."
+      ],
+      "depends_on": ["PRODUCT-03"],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Product browser5 viewport + Home regression",
+        "QA report criteria mapping"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/product-acceptance.md",
+          "checked_at": "2026-11-06T18:44:27Z",
+          "snapshot": "db7590c2307081b09e2fd40c148e74fdf7f39e20175a17060f9b0d12c9c28dd4",
+          "result": "Production Chromium five viewports, Product structure/accessibility, local registry true/null/error with exact restore, route matrix, Home 1440/390 regression and full check passed for placeholders."
+        }
+      ],
+      "blocker": null
     }
   ]
 }

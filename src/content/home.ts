@@ -1,24 +1,10 @@
-import { assets } from "./assets.ts";
-import { links } from "./links.ts";
-import type { ImageAsset } from "./types.ts";
-
-export type ImageId = {
-  [K in keyof typeof assets]: (typeof assets)[K] extends ImageAsset ? K : never;
-}[keyof typeof assets];
-export type LinkId = keyof typeof links;
+import { siteContent } from "./site.ts";
+import type { ImageId, LinkId } from "./registry-types.ts";
+export type { ImageId, LinkId } from "./registry-types.ts";
 
 export const homeContent = {
-  navigation: [
-    { label: "HOME", linkId: "home" },
-    { label: "PRODUCT", linkId: "products" },
-    { label: "PARTNERS", linkId: "partners" },
-    { label: "INSIGHT", linkId: "insights" },
-    { label: "CONTACT", linkId: "contact" },
-  ],
-  languages: [
-    { label: "EN", linkId: "languageEn" },
-    { label: "SE", linkId: "languageSe" },
-  ],
+  navigation: siteContent.navigation,
+  languages: siteContent.languages,
   hero: {
     heading: "The story of Vietnamese rice,",
     subheading: "rooted in the land",

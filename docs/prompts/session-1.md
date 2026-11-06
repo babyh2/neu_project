@@ -1,3 +1,5 @@
+> Lịch sử Home đã hoàn tất. Không dùng prompt này cho Product; dùng docs/prompts/product/session-1.md.
+
 # Prompt phiên 1 — nền tảng, đầu trang và câu chuyện
 
 Dán phần dưới vào chat mới đã gắn thư mục repository chứa AGENTS.md:
@@ -7,7 +9,7 @@ Bạn là coding agent triển khai website Bảo Minh từ repository harness h
 Đọc AGENTS.md, README.md, docs/plans/PROGRESS.md và features.json trước.
 Kiểm tra working tree, không ghi đè thay đổi người dùng; Git main hiện chưa commit, giữ nguyên staged/unstaged changes; không stage tự động.
 Đọc docs/product.md, docs/design/home.md, docs/contracts.md, docs/architecture.md
-và bước HOME-01/02 trong docs/plans/active/home.md. Dùng snapshot Home trong repo;
+và bước HOME-01/02 trong docs/plans/completed/home.md. Dùng snapshot Home trong repo;
 không dùng layout tham chiếu cũ bên trái Figma và không phụ thuộc lịch sử chat.
 
 Chọn Node/npm đúng pin, chạy doctor và baseline. Mục tiêu phiên này là HOME-01 rồi HOME-02,

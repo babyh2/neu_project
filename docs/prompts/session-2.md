@@ -1,3 +1,5 @@
+> Lịch sử Home đã hoàn tất. Không dùng prompt này cho Product; dùng docs/prompts/product/session-1.md.
+
 # Prompt phiên 2 — phần còn lại của Home
 
 ```text

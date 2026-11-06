@@ -1,3 +1,5 @@
+> Lịch sử Home đã hoàn tất. Không dùng prompt này cho Product; dùng docs/prompts/product/session-1.md.
+
 # Prompt phiên 3 — QA và bàn giao Home
 
 ```text

@@ -4,7 +4,7 @@
 
 Chủ dự án chốt **Next.js + React + TypeScript**. App Router, TypeScript strict, Tailwind CSS 4 hiện có (CSS bổ sung khi cần); một ứng dụng và một đơn vị triển khai. Phiên bản khai báo ở package.json; resolved versions theo package-lock.json. Không quay về HTML/JS thuần, tách microservice, monorepo hoặc backend riêng.
 
-src/app/layout.tsx là root layout/metadata; page.tsx render Home từ header đến footer (HOME-01..05). src/app/globals.css giữ Tailwind 4 và @theme, có token ước lượng. src/content/types.ts định nghĩa contract; assets.ts và links.ts là typed registries được mọi section Home tiêu thụ. Next.js tự phục vụ /, các route tương lai chưa có trả 404. Không custom HTTP server, API route, DB, Server Action hoặc runtime agent trong sản phẩm.
+src/app/layout.tsx là root layout/metadata; page.tsx render Home từ header đến footer. `src/app/products/page.tsx` render Product với hero, profiles và collections. src/app/globals.css giữ Tailwind 4 và @theme, có token ước lượng; CSS Product nằm dưới `.product-page`. assets.ts và links.ts là typed registries dùng chung. Next.js phục vụ / và /products; các route khác chưa có trả 404. Không custom HTTP server, API route, DB, Server Action hoặc runtime agent trong sản phẩm.
 
 ## Đích triển khai
 
@@ -31,3 +31,7 @@ Trang mới được duyệt mới thêm spec/feature và src/app/<slug>/page.ts
 ## Khung gốc được giữ
 
 next.config.ts giữ cacheComponents=true, partialPrefetching=true và @tailwindcss/turbopack loader. HOME-01 thay page.tsx/globals.css scaffold bằng giao diện phần đầu; public SVG scaffold vẫn không dùng cho Bảo Minh. Layout bỏ Google font fetch, giữ shell. Không đổi cấu trúc repo hoặc tự nâng TS/React. Xem ADR 003.
+
+## Giai đoạn Product (2026-11-07)
+
+Home và Product passing theo QA cấu trúc với placeholder. `/products` trả 200; route detail và các trang chưa triển khai trả 404. Product dùng `src/content/product.ts`, `site.ts`, `registry-types.ts` và các components trong `src/components/product/`; Header/MobileNavigation dùng shared navigation, Home re-export ID để tương thích. Product không dùng Footer theo frame. [Product acceptance](evidence/product-acceptance.md) ghi giới hạn visual/font/URL. Xem ADR004 và [Product contracts](product-implementation.md).

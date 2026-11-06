@@ -34,7 +34,7 @@ export function validateFeatures(data, { checkFiles = true } = {}) {
     }
     if (Object.keys(f).some((key) => !fields.includes(key))) fail(`${f.id}: unknown field`);
     for (const key of fields) if (!(key in f)) fail(`${f.id}: missing ${key}`);
-    if (!text(f.id) || !/^(HARNESS|HOME)-\d{2}$/.test(f.id)) fail("Invalid feature id");
+    if (!text(f.id) || !/^(HARNESS|HOME|PRODUCT)-\d{2}$/.test(f.id)) fail("Invalid feature id");
     if (byId.has(f.id)) fail(`${f.id}: duplicate id`);
     byId.set(f.id, f);
     if (!["foundation", "product"].includes(f.kind)) fail(`${f.id}: invalid kind`);

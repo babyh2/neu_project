@@ -1,0 +1,220 @@
+{
+  "checked_at": "2026-11-06T17:30:24.857Z",
+  "branch": "main",
+  "head": "7b6cef2fcdbd97c30dfdb536e01f811361866164",
+  "index_sha256": "b4a6817af166bb528d5deb70199d80f581ccf6089080de8979b7cd4d7be6436d",
+  "source_hashes": {
+    "src/app/favicon.ico": "c28fdd2a4f31e2dc64f653962286da5c82a4cdfc518b242d32812c624e9a19a4",
+    "src/app/globals.css": "85d408ec6f1b1c5a37c25a8abb822c029771fa483166fa3bf54be19231ae684b",
+    "src/app/layout.tsx": "24417d9f7eb07389812e27a5a6f7e81a29c464434cf560e4511f9337e9a7060b",
+    "src/app/page.tsx": "7f6bcd19bd607925b13a02c8ce447f2983b9598e11ab1c0aa339975dce7449ed",
+    "src/components/AssetImage.tsx": "57d16e61e44cba4e3c26b830de3ac8fc40428db186b47ab91a84c20cade7d455",
+    "src/components/ConfiguredLink.tsx": "cec68c2c6462c7b0abe1f2000044c967531ccd3c8e7c61b9145b5518b0d7bfca",
+    "src/components/Footer.tsx": "774deb42241ee336adfdb88a33ceb9764f70c880857fa6e5b0fc44da99cefe79",
+    "src/components/Header.tsx": "f32dd51dee968bf16d25ac35ca7c183be8e3a631126fe4f16c790b91309c5a36",
+    "src/components/home/Business.tsx": "4a224c19c61314c53c22bcd6fe594789dba6aae752b6fee03eb3c08ad1ba5ea4",
+    "src/components/home/Hero.tsx": "e2039caf120a27a2c41d6b46366db90d81e11616e60cad559c5de43a2da048e1",
+    "src/components/home/HomePage.tsx": "e1ac35a5948c86f82575eb1075a816a0ea13be8066535c2300e7783843320db4",
+    "src/components/home/Origins.tsx": "3666a45c8385563d810e8b586965e628b704a66e1efa57014efd8f6f323dbaf4",
+    "src/components/home/Products.tsx": "ce1350299ef8011d95ddb6625d49f55e591f941ae9444c89672d7897f1f14cc9",
+    "src/components/home/Stats.tsx": "354bd7c649c44fba9b18adabe28bf73af1b4daf2681f7fb815c0ebb4dcfaa4f1",
+    "src/components/home/Stories.tsx": "ff1bb89f1e73615181469b233336ffe1254cdb13eb29e8524efb5fcb89f9beac",
+    "src/components/home/Story.tsx": "7620e681864801301e75a834ae9e66ca1b52b0d56f2ae5645b3a3411d78ae0cd",
+    "src/components/MobileNavigation.tsx": "4faeeccc71a0a8a6239c0a899b62075a098963e022896940b5a57af18b2deb73",
+    "src/content/assets.ts": "5ca33c965d81c33aac70b1ec53fa826da5b7ff4ba7839cea7cad4670e0fab765",
+    "src/content/home.ts": "57bef8de309810818ea84d70e97acb4c507d5545d6e17cccd72ad3de697a6227",
+    "src/content/links.ts": "8468386072d0efa437fe12a3e5110c27ce86fa88f81bbb6d35855d4c207da184",
+    "src/content/types.ts": "71c615f146d5920155932f3f6506e8d080b7cbde5ea5cdcdd1fd458faf840528",
+    "package.json": "58b8fa8d77fd131b8d65085acc580f1714ecc1c6af45a06674bcff477d80993f",
+    "package-lock.json": "8f30a89362a90599aeec838374ab42e6345c8cfefc7e7f6d47945e76b20403e3",
+    "next.config.ts": "17145a9822ec351b92b8a5f8d3a709a531c8690ed92d397a4405ae084ea9acc7",
+    "tsconfig.json": "96bcbb1ef0993afc8bdadcde68ec461bf33c8f5d7b67cb907cf72d1e7d2bf701",
+    "eslint.config.mjs": "9cd3999bc72e18b725a1de6c92cba6271a40457e70f1f1301a4a09f60859eff4"
+  },
+  "home_features": [
+    {
+      "id": "HOME-01",
+      "kind": "product",
+      "behavior": "Home có nền giao diện, header và hero dùng contracts tài nguyên/liên kết thực.",
+      "acceptance_criteria": [
+        "Header đúng logo, HOME/PRODUCT/PARTNERS/INSIGHT/CONTACT, EN/SE và ORDER; hero có đúng H1 và dòng nghiêng, không thêm CTA.",
+        "Tạo typed homeContent và React components, dùng assets/links registry; URL null không render link giả, ảnh null/error có placeholder giữ tỷ lệ.",
+        "Thay một asset và href bằng fixture kiểm soát được làm UI đổi mà không sửa renderer; có kiểm tra khôi phục registry về null.",
+        "Tokens ước lượng ghi rõ; CSS hero/container co được, không overflow tại 1440 và 390; browser screenshot và keyboard check được lưu."
+      ],
+      "depends_on": [
+        "HARNESS-01"
+      ],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Browser 1440/390",
+        "Registry fixture + null/error link/image tests"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-01.md",
+          "checked_at": "2026-11-06T12:07:00Z",
+          "snapshot": "1328c6eef34f5bfb90e94d15d4ebf56227d09b3f7b4b4c39f3249f564222fca2",
+          "result": "Production browser at 1440/390, keyboard menu, registry true/null/error fixture restored, and full check passed; imagery/font pending."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-02",
+      "kind": "product",
+      "behavior": "Dải số liệu và Our Story truyền tải đúng nội dung thiết kế.",
+      "acceptance_criteria": [
+        "Có bốn số liệu 30+, 30+, 8,000+, VN, đúng chú thích và màu/đường chia theo design spec.",
+        "Our Story ảnh trái chữ phải ở desktop, đủ hai đoạn và quote tiếng Việt, không thêm Meet Bao Minh.",
+        "Mobile stack dễ đọc, ảnh placeholder không nhảy bố cục; xem browser 1440/390, không overflow."
+      ],
+      "depends_on": [
+        "HOME-01"
+      ],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Browser 1440/390; đối chiếu design/home.md"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-02.md",
+          "checked_at": "2026-11-06T12:10:14Z",
+          "snapshot": "fb2fb69adbaaacd3da19d59be201883a932ec3eedf35b29bec8308eb307c4b93",
+          "result": "Production Chromium 1440/390 confirmed stats, Story content and responsive stack; full check passed with media/font placeholders."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-03",
+      "kind": "product",
+      "behavior": "Section sản phẩm có ba thẻ và liên kết cấu hình được.",
+      "acceptance_criteria": [
+        "Nền nâu, tiêu đề hai màu, ba thẻ trắng bo góc đúng tên/mô tả và View all products căn giữa.",
+        "Ảnh và vùng click dùng đúng IDs, không anchor lồng, không giá hoặc hành vi mua hàng tự thêm.",
+        "Có bằng chứng browser desktop/mobile; tên dài không tràn, placeholder giữ tỷ lệ, link null/true đúng contract."
+      ],
+      "depends_on": [
+        "HOME-02"
+      ],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Browser 1440/390; test card link states"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-03.md",
+          "checked_at": "2026-11-06T12:21:22Z",
+          "snapshot": "a5a82a76dfe73066d662094fce65a5423b0002f200717d9d2f0ed88260a74d87",
+          "result": "Production Chromium 1440/390 screenshots and DOM, nullable/fixture/error behavior, full check; owner media and final fonts pending."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-04",
+      "kind": "product",
+      "behavior": "Vùng trồng và lời mời hợp tác đúng bố cục Home hiện tại.",
+      "acceptance_criteria": [
+        "Vùng trồng chữ trái/ảnh phải desktop, đủ bốn chip địa danh và nội dung; không tự dựng map/filter.",
+        "CTA olive, tiêu đề hai màu và Contact now dùng link contact; không form hoặc side effect mạng.",
+        "Không thêm Connected by care hay Rice Identity Card; browser 1440/390 xác minh stack và placeholder."
+      ],
+      "depends_on": [
+        "HOME-03"
+      ],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Browser 1440/390"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-04.md",
+          "checked_at": "2026-11-06T12:21:22Z",
+          "snapshot": "a5a82a76dfe73066d662094fce65a5423b0002f200717d9d2f0ed88260a74d87",
+          "result": "Production Chromium 1440/390 screenshots and DOM, nullable/fixture/error behavior, full check; owner media and final fonts pending."
+        },
+        {
+          "path": "docs/evidence/home-acceptance.md",
+          "checked_at": "2026-11-06T12:32:14Z",
+          "snapshot": "79b68a1531c2ae97d63c0a1e68c84a3db45216182f13a6fa39360febca51f8cd",
+          "result": "Production Chromium matrix, responsive screenshots, keyboard, contrast, registry fixture/error and full check passed for placeholder Home; owner media and release content pending."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-05",
+      "kind": "product",
+      "behavior": "Bài viết và footer giữ nội dung thiết kế, có chỗ thay ảnh/link sau.",
+      "acceptance_criteria": [
+        "Stories có ba thẻ thân nâu, ảnh trên, đúng title/description/OUR STORY và Read insight/Read story.",
+        "Footer trắng có logo, contact, bốn social, hai cột Policies và hai placeholder certification; không bịa chứng nhận hoặc policy.",
+        "Mọi vùng điều hướng dùng registry; phone/email chỉ thành link khi được điền; ảnh lỗi/null không vỡ.",
+        "Desktop/mobile và keyboard được xem; footer không đè cột hoặc cắt nội dung."
+      ],
+      "depends_on": [
+        "HOME-04"
+      ],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Browser 1440/390; kiểm tra footer links"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-05.md",
+          "checked_at": "2026-11-06T12:21:22Z",
+          "snapshot": "a5a82a76dfe73066d662094fce65a5423b0002f200717d9d2f0ed88260a74d87",
+          "result": "Production Chromium 1440/390 screenshots and DOM, nullable/fixture/error behavior, full check; owner media and final fonts pending."
+        },
+        {
+          "path": "docs/evidence/home-acceptance.md",
+          "checked_at": "2026-11-06T12:32:14Z",
+          "snapshot": "79b68a1531c2ae97d63c0a1e68c84a3db45216182f13a6fa39360febca51f8cd",
+          "result": "Production Chromium matrix, responsive screenshots, keyboard, contrast, registry fixture/error and full check passed for placeholder Home; owner media and release content pending."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-06",
+      "kind": "product",
+      "behavior": "Home tích hợp được nghiệm thu cấu trúc, responsive và accessibility với tài nguyên đang có.",
+      "acceptance_criteria": [
+        "Đủ chín vùng đúng thứ tự design; có report đối chiếu 1440 với snapshot, nêu sai khác do placeholder/font.",
+        "Browser tại 1440/1024/768/390/320 không overflow, chữ đè hoặc nút bị cắt; screenshots bền vững theo viewport.",
+        "Menu mobile hoạt động bàn phím, Escape và aria-expanded; heading, alt, focus-visible và tương phản đạt testing.md.",
+        "Registry thử tài nguyên/href thật và null/error đạt; không có dead anchor, fake route hoặc request ngoài chưa được phép.",
+        "Full check đạt; feature evidence ánh xạ tiêu chí; PROGRESS bàn giao tài nguyên thiếu và trạng thái chưa phát hành trung thực."
+      ],
+      "depends_on": [
+        "HOME-05"
+      ],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Browser matrix và report theo docs/testing.md",
+        "Rà toàn bộ acceptance HOME-01..06"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-acceptance.md",
+          "checked_at": "2026-11-06T12:32:14Z",
+          "snapshot": "79b68a1531c2ae97d63c0a1e68c84a3db45216182f13a6fa39360febca51f8cd",
+          "result": "Production Chromium matrix, responsive screenshots, keyboard, contrast, registry fixture/error and full check passed for placeholder Home; owner media and release content pending."
+        }
+      ],
+      "blocker": null
+    }
+  ],
+  "baseline_check": {
+    "result": "passed",
+    "snapshot": "9c87f273a6df81a802e2538087aeefc8b9574fdd4902658e52240334d7465dd7"
+  }
+}

@@ -8,7 +8,7 @@ import { existsSync } from "node:fs";
 import { root } from "../scripts/lib.mjs";
 
 test(
-  "production Next server renders Home entry and rejects unavailable pages/private files",
+  "production Next server renders Home and Product, rejecting unavailable pages/private files",
   { timeout: 80000 },
   async () => {
     assert.ok(existsSync(resolve(root, ".next/BUILD_ID")), "Run npm run build before smoke");
@@ -74,8 +74,24 @@ test(
       const head = await fetch(base, { method: "HEAD" });
       assert.equal(head.status, 200);
       assert.equal(await head.text(), "");
+      const product = await fetch(`${base}/products`);
+      assert.equal(product.status, 200);
+      const productHtml = await product.text();
+      assert.match(productHtml, /<title>Product \| Bao Minh<\/title>/);
+      assert.match(productHtml, /- THE RICE COLLECTION/);
+      assert.match(productHtml, /Discover the character of Vietnamese rice\./);
+      assert.match(
+        productHtml,
+        /From the distinctive regional varieties to carefully selected specialty rice/,
+      );
+      assert.match(productHtml, /aria-current="page"/);
+      assert.match(productHtml, /Rice Variety:/);
+      assert.match(productHtml, /Distintictive Flavor:/);
+      assert.match(productHtml, /Queen Rice Collection/);
+      assert.match(productHtml, /OCOP Specialties/);
+      assert.doesNotMatch(productHtml, /<footer/);
       for (const path of [
-        "/products/",
+        "/products/missing/",
         "/partners/",
         "/docs/product.md",
         "/package.json",

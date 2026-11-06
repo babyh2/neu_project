@@ -1,70 +1,59 @@
-# Bảo Minh — hướng dẫn bắt đầu
+# Bảo Minh — hướng dẫn coding agent
 
-- Mục tiêu: dựng Home theo thiết kế đã hoàn thiện, chuẩn bị mở rộng toàn website.
-- Lượt hiện tại chỉ xây harness và smoke fixture; Home chưa được triển khai.
-- Stack bắt buộc: monolith Next.js App Router + React + TypeScript strict; dùng Tailwind CSS 4 hiện có.
-- Next 16.4.5, React 19.3.0, TS 5.9.3, Tailwind 4.3.4 (lockfile); Node 24.22.2/npm 11.19.1.
-- Phiên bản chuẩn: package.json, package-lock.json, .node-version, .npmrc.
-- Setup: `npm run setup` (doctor rồi npm ci; không xóa dữ liệu dự án).
-- Môi trường: `npm run doctor`; phát triển: `npm run dev`.
-- Nhanh: `npm run check-fast`; đầy đủ: `npm run check`.
-- HTTP smoke: `npm run smoke`; tài liệu/trạng thái: `npm run check-docs`.
-- Format: `npm run format`; lint: `npm run lint`; types: `npm run typecheck`.
-- Build: `npm run build`; production local: `npm run start`; không sửa lockfile bằng tay.
+- Monolith Next App Router + React + TypeScript strict + Tailwind CSS 4 hiện có.
+- Home đã done về cấu trúc/placeholder (HOME-01..06 passing); giữ regression baseline.
+- Nhiệm vụ hiện tại: PRODUCT-01 route/header/hero đã QA; PRODUCT-02 chưa bắt đầu.
+- Next 16.4.5, React 19.3.0, TS 5.9.3, Tailwind 4.3.4 theo lockfile.
+- Runtime: Node 24.22.2/npm 11.19.1; nguồn chuẩn package/lock/.node-version/.npmrc.
+- Setup: npm run setup; môi trường: npm run doctor; dev: npm run dev (3000).
+- Nhanh: npm run check-fast; đầy đủ: npm run check; tài liệu: npm run check-docs.
+- Lint: npm run lint; types: npm run typecheck; build/start: npm run build/start.
+- Smoke: npm run smoke (sau build); format: npm run format.
 
 ## Đầu phiên
 
-1. Đọc file này, README.md, docs/plans/PROGRESS.md.
-2. Kiểm tra Git; main chưa có commit, giữ nguyên 17 file staged và index; không stage tự động.
-3. Đọc docs/plans/features.json và bước liên quan trong plan đang hoạt động.
-4. Chạy doctor và baseline phù hợp; báo rõ lỗi có sẵn.
-5. Chọn một feature đủ phụ thuộc; chỉ một feature active tại một thời điểm.
-6. Đọc tài liệu theo phạm vi trước khi sửa; không giả định agent tự nạp mọi file.
+1. Đọc README, docs/plans/PROGRESS.md và features.json; kiểm tra Git status/log hiện tại.
+2. Giữ staged/unstaged changes; không tự stage/reset/commit; không tin mô tả Git cũ.
+3. Đọc plan active và spec/contracts của feature; chỉ một feature active cùng lúc.
+4. Chạy doctor/baseline phù hợp; chỉ chọn việc đủ dependencies passing.
+5. Không đọc lại toàn bộ lịch sử Home; dùng Home acceptance report khi cần regression.
 
-## Bản đồ và nguồn chính
+## Bản đồ nguồn chính
 
-- docs/index.md: điểm vào tài liệu.
-- docs/product.md: yêu cầu và nội dung Home có ID ổn định.
-- docs/design/home.md: mô tả hình ảnh, đối chiếu Figma và giới hạn suy luận.
-- docs/architecture.md: hiện trạng, kiến trúc dự kiến và chiều phụ thuộc.
-- docs/contracts.md: assets, links và cách tích hợp trang sau.
-- docs/development.md: môi trường, lệnh và CI.
-- docs/testing.md: điều kiện kiểm chứng, ảnh responsive và bằng chứng.
-- docs/plans/features.json: nguồn duy nhất cho trạng thái feature.
-- docs/plans/active/home.md: kế hoạch đến cấp file theo phụ thuộc.
-- docs/prompts/: prompt cho ba phiên, chọn theo feature state thực tế.
-- src/: code trình duyệt; public/: tài nguyên; scripts/: công cụ phát triển.
-- tests/: kiểm thử nền tảng; docs/evidence/: báo cáo bền vững.
-- artifacts/: logs/backups bỏ qua trong Git; .agent/ là skill người dùng, không format/lint.
+- docs/index.md: chỉ mục; docs/product.md: phạm vi website.
+- docs/design/product.md: thiết kế Product và giới hạn suy luận.
+- docs/contracts.md: ảnh/URL nullable; docs/product-implementation.md: contract Product.
+- docs/architecture.md: hiện trạng/kiến trúc dự kiến; docs/development.md: môi trường.
+- docs/testing.md: nghiệm thu và bằng chứng; docs/plans/features.json: trạng thái duy nhất.
+- docs/plans/active/product.md: thứ tự đến cấp file; docs/prompts/product/: 3 phiên.
+- docs/plans/completed/home.md: lịch sử Home; docs/evidence/home-acceptance.md: QA trước.
+- src/app: routes; src/components: UI; src/content: typed registries/content.
+- scripts/tests: harness; docs/evidence: report bền; artifacts: log/backups gitignored.
+- .agent/: local skills người dùng, không format/lint/scan/sửa.
 
 ## Bất biến
 
-- Chỉ Home có nội dung triển khai; chưa xây UI các trang còn lại.
-- Dữ liệu ảnh chỉ ở src/content/assets.ts; liên kết chỉ ở src/content/links.ts.
-- Không bịa ảnh, chứng nhận, policy, ngôn ngữ hoặc URL production.
-- URL chưa có dùng null và render placeholder/nhãn không tương tác rõ ràng.
-- Không dùng href="#", javascript: hoặc link giả để lấp chỗ trống.
-- Route nội bộ dự kiến chưa có trang phải báo 404, không giả lập đã hoàn thành.
-- App Router ở src/app; Server Components mặc định; chỉ client hóa phần cần tương tác.
-- UI không import scripts/, tests/, docs/ hoặc node:*; Next/React là dependency hợp lệ.
-- CSS và cấu trúc Home theo thiết kế hiện tại; không phục hồi layout tham chiếu cũ.
-- Không hardcode session/task state trong UI hoặc tạo agent runtime trong sản phẩm.
-- Giữ next.config.ts (cacheComponents/partialPrefetching/Turbopack), Tailwind và lockfile.
-- Không đổi dependency/dịch vụ khi chưa cần; xem ADR 003 và không sửa .agent/.
+- Chỉ Home và Product được duyệt; Product detail/checkout/các trang khác ngoài phạm vi.
+- Giai đoạn harness không viết UI Product; không đổi app source hoặc assets/links đang dùng.
+- Giai đoạn implementation kế thừa Header/AssetImage/ConfiguredLink, không copy nguyên Home.
+- Giữ next.config.ts, cacheComponents/partialPrefetching/Turbopack, aliases và dependencies.
+- Server Components mặc định; client islands nhỏ; không backend/API/DB/orchestration.
+- URL ảnh/font chỉ assets.ts; href chỉ links.ts. Chưa có dữ liệu: src/href=null.
+- reservedPath không phải href; không href="#", javascript:, ảnh/font/chứng nhận bịa.
+- /products là route kỹ thuật được lập kế hoạch; không tự điền business href trước khi được cung cấp.
+- Footer không xuất hiện trong Product frame; không tự thêm từ Home.
+- Không dùng screenshot Figma làm UI; Home vẫn giữ tiêu chí QA cũ.
+- UI không import scripts/tests/docs/node:*; chỉ tiêu thụ typed content phù hợp.
 
 ## Hoàn thành và bàn giao
 
-1. Kiểm tra diff; chạy kiểm chứng của feature và npm run check.
-2. Check tự động đạt không đồng nghĩa giao diện đã giống Figma.
-3. Chỉ passing khi mọi acceptance_criteria có bằng chứng phù hợp.
-4. Bằng chứng phải có snapshot SHA-256 hoặc commit và thời điểm kiểm tra.
-5. Nếu sửa liên quan làm bằng chứng cũ mất hiệu lực: needs_verification.
-6. Cập nhật features.json; PROGRESS.md tối đa 100 dòng, không chép nhật ký dài.
-7. Ghi lịch sử cần giữ vào docs/plans/sessions/; ghi nợ thật vào tech-debt.md.
-8. Khi ngắt: bàn giao lỗi, việc dở, file sửa và hành động kế tiếp; không reset.
-9. Không xóa/làm yếu tiêu chí hoặc bỏ kiểm tra để tạo kết quả đạt.
-10. Không commit/push/merge/deploy, gửi tin ngoài repo hoặc dùng production khi chưa được yêu cầu.
-11. Không log secrets, tải tài nguyên riêng hoặc điền thông tin nhạy cảm vào fixture.
+1. Rà diff, chạy checks liên quan và npm run check; tự động đạt chưa chứng minh visual.
+2. Chỉ passing khi có evidence theo criteria; done trong mô tả tương ứng passing trong schema.
+3. Evidence gắn commit/snapshot và thời điểm thật; không làm yếu criteria hoặc bỏ assertion.
+4. Sửa code liên quan làm evidence cũ mất hiệu lực: needs_verification và chỉ rõ phạm vi.
+5. Cập nhật features/PROGRESS <=100 dòng; lịch sử giữ trong docs/plans/sessions/.
+6. Context sắp hết: bàn giao feature đang dở và bước/file cụ thể, không ép báo hoàn thành.
+7. Không stage/commit/push/merge/deploy, gửi tin ngoài repo, dùng secrets/production khi chưa được yêu cầu.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

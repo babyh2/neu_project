@@ -1,9 +1,10 @@
 import { AssetImage } from "./AssetImage";
 import { ConfiguredLink } from "./ConfiguredLink";
 import { MobileNavigation } from "./MobileNavigation";
-import { homeContent } from "@/content/home";
+import { siteContent } from "@/content/site";
+import type { LinkId } from "@/content/registry-types";
 
-export function Header() {
+export function Header({ activeLinkId = "home" }: { activeLinkId?: LinkId }) {
   return (
     <header className="site-header">
       <div className="site-header-inner page-container">
@@ -17,15 +18,20 @@ export function Header() {
           <span className="brand-wordmark">BAO MINH</span>
         </ConfiguredLink>
         <nav className="desktop-navigation" aria-label="Main navigation">
-          {homeContent.navigation.map((item) => (
-            <ConfiguredLink key={item.linkId} linkId={item.linkId}>
+          {siteContent.navigation.map((item) => (
+            <ConfiguredLink
+              key={item.linkId}
+              linkId={item.linkId}
+              ariaCurrent={activeLinkId === item.linkId ? "page" : undefined}
+              className={activeLinkId === item.linkId ? "nav-current" : ""}
+            >
               {item.label}
             </ConfiguredLink>
           ))}
         </nav>
         <div className="desktop-actions">
           <div className="language-links" aria-label="Languages">
-            {homeContent.languages.map((item) => (
+            {siteContent.languages.map((item) => (
               <ConfiguredLink key={item.linkId} linkId={item.linkId}>
                 {item.label}
               </ConfiguredLink>
@@ -35,7 +41,7 @@ export function Header() {
             ORDER
           </ConfiguredLink>
         </div>
-        <MobileNavigation />
+        <MobileNavigation activeLinkId={activeLinkId} />
       </div>
     </header>
   );

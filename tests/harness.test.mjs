@@ -65,3 +65,27 @@ test("passing requires evidence, active requires passed dependencies, blocked re
     [],
   );
 });
+
+test("Product IDs extend the schema without adding a done status or relaxing dependencies", () => {
+  assert.deepEqual(validate(makeFeature("PRODUCT-01")), []);
+  assert.ok(
+    validate(makeFeature("CATALOG-01")).some((error) => error.includes("Invalid feature id")),
+  );
+  assert.ok(
+    validate({ ...makeFeature("PRODUCT-01"), status: "done" }).some((error) =>
+      error.includes("invalid status"),
+    ),
+  );
+  assert.ok(
+    validate({ ...makeFeature("PRODUCT-01"), depends_on: ["PRODUCT-99"] }).some((error) =>
+      error.includes("missing dependency"),
+    ),
+  );
+  assert.ok(
+    validate(makeFeature("HOME-06"), {
+      ...makeFeature("PRODUCT-01"),
+      status: "active",
+      depends_on: ["HOME-06"],
+    }).some((error) => error.includes("not passing")),
+  );
+});

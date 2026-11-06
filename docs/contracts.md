@@ -4,7 +4,7 @@
 
 - [assets.ts](../src/content/assets.ts): image/font source, alt, decorative, metadata thực.
 - [links.ts](../src/content/links.ts): href thật và reservedPath tương lai.
-- src/content/home.ts (HOME-01 sẽ tạo): text, thứ tự section và ID tham chiếu registry.
+- src/content/home.ts (đã có): text, thứ tự section và ID tham chiếu registry.
 
 Không gắn URL ảnh/nút rải rác trong component, CSS hoặc content Home. Next.js quản lý assets build và CSS imports; không hardcode _next URL vào UI. Font source cũng nằm registry; khi được cung cấp, loader tạo @font-face một lần hoặc tạo stylesheet được ghi nhận cùng manifest, không dùng Google Fonts bên ngoài tự ý.
 
@@ -41,3 +41,7 @@ heroComposite dự kiến là artwork không chữ, có nền ruộng + người
 ## React/TypeScript/Next
 
 Types ở src/content/types.ts; content/props có kiểu rõ, không any. AssetImage và ConfiguredLink trả JSX; không DOM renderer thủ công. Handler onError nằm client island nhỏ. Không truyền src=null vào next/image. Ảnh local đủ metadata có thể dùng next/image; remote chưa cấp URL không mở wildcard remotePatterns. Nếu cần img cho error/placeholder wrapper phải ghi lý do và xử lý lint cục bộ, không tắt toàn bộ rule. Font thật có thể dùng next/font/local sau khi nhận file; không tải font ngoài ở build.
+
+## Product contracts dự kiến
+
+[Product implementation](product-implementation.md) sở hữu tên IDs/data/interfaces dự kiến. Registry hiện tại không bị sửa ở lượt harness. Product route và collection links/ảnh vẫn chờ implementation/tài nguyên; null policy chung giữ nguyên. Không copyProduct link vàoHome hoặc dùng reservedPath như href tự động.

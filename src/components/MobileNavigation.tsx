@@ -1,10 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { homeContent } from "@/content/home";
+import { siteContent } from "@/content/site";
+import type { LinkId } from "@/content/registry-types";
 import { ConfiguredLink } from "./ConfiguredLink";
 
-export function MobileNavigation() {
+export function MobileNavigation({ activeLinkId = "home" }: { activeLinkId?: LinkId }) {
   const [open, setOpen] = useState(false);
   useEffect(() => {
     if (!open) return;
@@ -29,13 +30,18 @@ export function MobileNavigation() {
       </button>
       {open && (
         <nav id="mobile-menu" aria-label="Mobile navigation" className="mobile-menu">
-          {homeContent.navigation.map((item) => (
-            <ConfiguredLink key={item.linkId} linkId={item.linkId}>
+          {siteContent.navigation.map((item) => (
+            <ConfiguredLink
+              key={item.linkId}
+              linkId={item.linkId}
+              ariaCurrent={activeLinkId === item.linkId ? "page" : undefined}
+              className={activeLinkId === item.linkId ? "nav-current" : ""}
+            >
               {item.label}
             </ConfiguredLink>
           ))}
           <div className="mobile-menu-languages">
-            {homeContent.languages.map((item) => (
+            {siteContent.languages.map((item) => (
               <ConfiguredLink key={item.linkId} linkId={item.linkId}>
                 {item.label}
               </ConfiguredLink>
