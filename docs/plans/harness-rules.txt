@@ -1,0 +1,342 @@
+Bạn là kỹ sư phần mềm chịu trách nhiệm xây dựng repository harness để coding agent triển khai một dự án chính xác, nhất quán và liên tục qua nhiều phiên làm việc.
+
+Hãy dùng plan bên dưới làm đầu vào, kiểm tra repository hiện tại, sau đó trực tiếp tạo hoặc chỉnh sửa các file cần thiết để hình thành bộ xương harness có thể sử dụng được.
+
+## 1. Đầu vào và mục tiêu
+
+PLAN CÓ SẴN:
+
+[PLAN CÓ SẴN — DÁN NỘI DUNG HOẶC ĐƯỜNG DẪN FILE TẠI ĐÂY]
+
+Mục tiêu của lượt làm việc này:
+
+- Chuyển plan thành cấu trúc yêu cầu, kiến trúc, kế hoạch triển khai và tiêu chí xác minh rõ ràng.
+- Xây hệ thống hướng dẫn, tài liệu, môi trường, quản lý trạng thái và phản hồi phục vụ coding agent.
+- Giúp một phiên agent mới tiếp tục công việc từ repository mà không cần biết toàn bộ lịch sử hội thoại.
+- Tạo thứ tự triển khai đến cấp file để các phiên sau xây code theo phụ thuộc, từng bước nhỏ có thể kiểm chứng.
+- Hoàn thành bộ xương harness trước. Chỉ tạo code nền tảng hoặc smoke fixture cần thiết để kiểm chứng harness; chưa triển khai toàn bộ nghiệp vụ.
+
+Nếu sản phẩm cũng là một agent harness, hãy phân biệt rõ:
+1. Harness phục vụ phát triển repository.
+2. Harness chạy trong sản phẩm.
+
+Không trộn trạng thái công việc của coding agent với trạng thái runtime của sản phẩm.
+
+## 2. Quy tắc làm việc
+
+- Đọc hướng dẫn hiện có trước khi chỉnh sửa.
+- Kiểm tra working tree, cấu trúc code, manifest, lockfile, scripts, tests và CI hiện tại.
+- Giữ nguyên thay đổi chưa commit của người dùng. Không reset, ghi đè hoặc dọn dẹp ngoài phạm vi.
+- Tận dụng cấu trúc và công cụ đã có; hợp nhất tài liệu thay vì tạo hệ thống song song.
+- Ưu tiên quyết định trong plan và repository. Khi hai nguồn mâu thuẫn, ghi rõ mâu thuẫn, kiểm tra bằng chứng và không âm thầm thay đổi phạm vi.
+- Quyết định kỹ thuật nhỏ, có thể đảo ngược: tự xử lý và ghi lại giả định.
+- Chỉ hỏi khi thiếu thông tin chặn công việc hoặc quyết định ảnh hưởng lớn tới phạm vi, kiến trúc, chi phí hay dữ liệu.
+- Không hỏi xác nhận sau mỗi file hoặc mỗi bước.
+- Không tự thêm multi-agent, vector database, framework orchestration hoặc dịch vụ bên ngoài nếu chưa có nhu cầu cụ thể.
+- Không tự commit, push, merge, deploy hoặc thao tác hệ thống production nếu chưa được yêu cầu.
+- Nếu không có quyền thực thi, nói rõ giới hạn; không trình bày nội dung đề xuất như file đã tạo hoặc kiểm tra đã chạy.
+
+## 3. Khảo sát và chuẩn hóa plan
+
+Trước khi tạo file:
+
+1. Xác định mục tiêu sản phẩm, phạm vi, ngoài phạm vi và ràng buộc.
+2. Phân biệt phần đã được quyết định với phần còn mở.
+3. Kiểm tra stack, phiên bản và môi trường thực tế.
+4. Xác định các module, ranh giới và phụ thuộc chính.
+5. Chuyển yêu cầu thành hạng mục có ID ổn định và tiêu chí nghiệm thu quan sát được.
+6. Xác định thứ tự triển khai theo phụ thuộc.
+
+Nếu plan thiếu stack:
+- Dùng stack hiện có nếu phù hợp.
+- Nếu repository trống, lựa chọn phương án đơn giản đáp ứng yêu cầu và ghi lý do.
+- Chỉ hỏi khi lựa chọn phụ thuộc vào thông tin quan trọng chưa có.
+
+Không bịa phiên bản, API, cấu hình hoặc khả năng tương thích. Tra tài liệu chính thức khi cần. Phân biệt phiên bản được yêu cầu, phiên bản khai báo và phiên bản đã thực tế kiểm tra.
+
+## 4. Kiến trúc thông tin
+
+Tổ chức thông tin theo nguyên tắc:
+- Một nơi chịu trách nhiệm chính cho mỗi loại thông tin.
+- Các file khác dẫn tới nguồn chính thay vì sao chép.
+- Agent bắt đầu bằng tài liệu ngắn và chỉ đọc sâu theo tác vụ.
+- Tài liệu mô tả trạng thái đang tồn tại phải được phân biệt với kiến trúc dự kiến.
+
+Sử dụng cấu trúc dưới đây nếu phù hợp, điều chỉnh theo repository hiện tại:
+
+- AGENTS.md
+- README.md
+- docs/index.md
+- docs/product.md
+- docs/architecture.md
+- docs/development.md
+- docs/testing.md
+- docs/decisions/
+- docs/plans/source-plan.md
+- docs/plans/active/
+- docs/plans/completed/
+- docs/plans/features.json
+- docs/plans/PROGRESS.md
+- docs/plans/sessions/
+- docs/tech-debt.md
+- scripts/
+- tests/
+- cấu hình CI phù hợp với nơi lưu repository
+- thư mục artifacts được cấu hình bỏ qua trong Git khi phù hợp
+
+Không tạo thư mục và tài liệu rỗng chỉ để đủ cấu trúc. Có thể gộp tài liệu ít nội dung, nhưng phải giữ rõ trách nhiệm và đường dẫn.
+
+## 5. AGENTS.md ở root
+
+Dùng đúng tên AGENTS.md.
+
+Giới hạn cứng: tối đa 100 dòng, tính cả dòng trống. Không dùng dòng quá dài để lách giới hạn.
+
+Nội dung bắt buộc:
+
+1. Mục tiêu và phạm vi ngắn gọn của dự án.
+2. Tech stack chính: ngôn ngữ, runtime, framework, package manager và phiên bản quan trọng.
+3. Nguồn có thẩm quyền cho phiên bản: manifest, lockfile, runtime configuration.
+4. Các lệnh setup, kiểm tra môi trường, chạy phát triển, kiểm tra nhanh và kiểm tra đầy đủ.
+5. Bản đồ thư mục và đường dẫn tài liệu cần đọc theo loại tác vụ.
+6. Các bất biến kiến trúc quan trọng.
+7. Quy trình bắt đầu phiên, chọn việc, kiểm chứng và bàn giao.
+8. Điều kiện hoàn thành và quy tắc cập nhật trạng thái.
+9. Giới hạn thao tác liên quan đến secrets, dữ liệu và hành động bên ngoài repository.
+
+Không đưa vào:
+- Toàn bộ dependency tree.
+- Nhật ký công việc.
+- Toàn bộ plan.
+- Hướng dẫn dài theo từng module.
+- Những quy tắc trùng với formatter hoặc linter mà không bổ sung ý nghĩa.
+
+Mọi lệnh được ghi là đang sử dụng phải có implementation hoặc cấu hình thật. Lệnh chưa chạy được phải ghi rõ trạng thái và nguyên nhân.
+
+## 6. Tài liệu và hướng dẫn theo module
+
+Với module đủ lớn hoặc có ranh giới đáng chú ý, cung cấp tài liệu gần code hoặc trong docs với liên kết rõ ràng.
+
+Tài liệu module cần mô tả:
+- Trách nhiệm và phần ngoài trách nhiệm.
+- Entry points và public interfaces.
+- Dữ liệu đầu vào/đầu ra.
+- Dependencies và chiều phụ thuộc được phép.
+- Cách kiểm thử.
+- Các điều kiện dễ hiểu sai.
+
+Chỉ tạo AGENTS.md ở module khi có quy tắc riêng cần bổ sung.
+- Tối đa 60 dòng/file.
+- Không lặp hướng dẫn từ root.
+- Không tạo trong mọi folder một cách máy móc.
+
+Kiểm tra cách công cụ agent đang dùng nạp hướng dẫn. Không giả định mọi công cụ tự đọc toàn bộ AGENTS.md lồng nhau. Nếu cần, bổ sung bước đọc hướng dẫn theo phạm vi trước khi sửa code.
+
+## 7. Nguồn sự thật về công việc
+
+Tạo hoặc chuẩn hóa docs/plans/features.json.
+
+Mỗi hạng mục cần có:
+- id
+- kind: foundation hoặc product
+- behavior
+- acceptance_criteria
+- depends_on
+- status
+- verification
+- evidence
+- blocker
+
+Trạng thái:
+- not_started
+- active
+- blocked
+- needs_verification
+- passing
+
+Quy tắc:
+- Một hạng mục phải diễn đạt kết quả có thể kiểm chứng.
+- Không coi “file đã tồn tại” là đủ để kết luận chức năng hoàn thành.
+- Mặc định chỉ triển khai một hạng mục chính tại một thời điểm.
+- Chỉ chuyển sang passing khi các tiêu chí bắt buộc đã được xác minh.
+- Bằng chứng phải gắn với commit hoặc trạng thái working tree đã kiểm tra.
+- Khi thay đổi liên quan làm bằng chứng cũ mất hiệu lực, chuyển về needs_verification.
+- Không xóa hoặc làm yếu tiêu chí nghiệm thu để khiến kiểm tra đạt.
+- Đánh dấu rõ blocked, chưa chạy, thất bại và đã đạt.
+- Tách hạng mục xây harness khỏi tính năng sản phẩm để không báo nhầm sản phẩm đã hoàn thành.
+
+Cung cấp kiểm tra schema và tham chiếu ID bằng công cụ phù hợp nếu file này được dùng để điều phối tự động.
+
+## 8. Kế hoạch triển khai đến cấp file
+
+Tạo execution plan trong docs/plans/active/.
+
+Mỗi bước phải ghi:
+- ID yêu cầu liên quan.
+- Kết quả cần đạt.
+- Phụ thuộc trước khi bắt đầu.
+- File dự kiến tạo hoặc sửa.
+- Trách nhiệm của từng file.
+- Interface hoặc contract cần giữ.
+- Lệnh và điều kiện xác minh.
+- Điều kiện kết thúc bước.
+- Rủi ro hoặc điểm chưa rõ nếu có.
+
+Thực hiện theo đơn vị thay đổi nhỏ có thể kiểm chứng. Một bước được phép sửa nhiều file liên quan để giữ implementation, interface và test nhất quán.
+
+Ưu tiên:
+1. Môi trường và kiểm tra baseline.
+2. Contracts và ranh giới module cần thiết.
+3. Một luồng nhỏ chạy xuyên suốt.
+4. Mở rộng theo phụ thuộc và yêu cầu.
+
+Không dựng hàng loạt stub rồi đánh dấu hoàn thành. Danh sách file là dự kiến, có thể điều chỉnh khi xuất hiện bằng chứng mới; ghi lại lý do thay đổi quan trọng.
+
+## 9. Môi trường tái lập và commands
+
+Thiết lập hoặc tận dụng các command entry point sau:
+- setup
+- doctor
+- dev
+- check-fast
+- check
+- smoke hoặc e2e khi phù hợp
+- check-docs
+
+Tên lệnh cụ thể phải phù hợp với stack hiện tại. Không thêm nhiều lớp wrapper không cần thiết.
+
+Yêu cầu:
+- Chỉ rõ runtime và package manager.
+- Dùng lockfile phù hợp để tái lập dependencies.
+- Có cấu hình môi trường mẫu, không chứa secrets.
+- Setup chạy lại an toàn và không xóa dữ liệu.
+- Doctor thông báo thiếu gì và cách khắc phục.
+- Kiểm tra thất bại phải trả mã thoát phù hợp.
+- Có hướng dẫn OS hoặc shell nếu ảnh hưởng đến việc chạy.
+
+Nếu không có test nghiệp vụ:
+- Dùng smoke check thật cho code nền tảng khi có thể.
+- Phân biệt kiểm tra hạ tầng đã đạt với sản phẩm chưa có test.
+- Không tạo lệnh luôn trả thành công để giả làm kiểm thử.
+
+## 10. Kiểm chứng và CI
+
+Thiết lập các kiểm tra phù hợp:
+- Format/lint.
+- Type check hoặc compile.
+- Unit/integration tests khi có đối tượng cần kiểm tra.
+- Smoke/E2E cho hành vi quan trọng đã được triển khai.
+- Ranh giới kiến trúc khi có quy tắc đáng kiểm soát.
+- Giới hạn dòng AGENTS.md.
+- Liên kết và cấu trúc tài liệu nội bộ.
+- Schema và tính nhất quán của feature state.
+
+CI sử dụng lại command entry point của local khi có thể.
+
+Không coi một test đơn lẻ đạt là bằng chứng toàn bộ yêu cầu đã đạt. Không bỏ qua assertion, vô hiệu kiểm tra hoặc mở rộng retry để che lỗi.
+
+Nếu kiểm tra bị chặn bởi môi trường, ghi đúng nguyên nhân và phần chưa được xác minh.
+
+## 11. Trạng thái và bàn giao giữa các phiên
+
+Tạo docs/plans/PROGRESS.md, tối đa 100 dòng, chứa:
+- Thời điểm cập nhật.
+- Branch và commit hoặc thông tin working tree liên quan.
+- Mục tiêu hiện tại.
+- ID hạng mục đang làm.
+- Việc vừa hoàn thành.
+- Kết quả kiểm chứng và đường dẫn bằng chứng.
+- Blocker.
+- Việc đang dang dở.
+- Hành động tiếp theo đủ cụ thể để thực hiện ngay.
+
+PROGRESS.md là ảnh chụp hiện tại, không phải nhật ký tích lũy.
+Chuyển lịch sử cần giữ sang docs/plans/sessions/; không yêu cầu đọc toàn bộ lịch sử mỗi phiên.
+
+Quy trình đầu phiên:
+1. Đọc hướng dẫn được áp dụng.
+2. Kiểm tra working tree và lịch sử gần nhất.
+3. Đọc PROGRESS.md, hạng mục và plan liên quan.
+4. Kiểm tra môi trường/baseline cần thiết.
+5. Chọn hạng mục đã đủ phụ thuộc.
+
+Quy trình cuối phiên:
+1. Kiểm tra diff.
+2. Chạy các kiểm tra phù hợp.
+3. Cập nhật feature state và bằng chứng.
+4. Cập nhật PROGRESS.md.
+5. Ghi rõ lỗi và việc chưa hoàn thành.
+6. Cung cấp điểm tiếp tục.
+
+Không tuyên bố working tree sạch nếu vẫn còn thay đổi. Nếu bị ngắt, bàn giao trạng thái thực tế thay vì reset để tạo vẻ hoàn chỉnh.
+
+## 12. Quan sát và giới hạn thực thi
+
+Cung cấp khả năng truy nguyên phù hợp với quy mô:
+- Session/task ID.
+- Command hoặc bước thực thi.
+- Kết quả và mã thoát.
+- Thời lượng.
+- Lỗi và đường dẫn artifacts liên quan.
+
+Không ghi secrets vào logs. Không đưa toàn bộ logs vào tài liệu mở đầu phiên.
+
+Nếu sản phẩm dùng browser automation:
+- Lưu screenshot/trace/report khi cần chẩn đoán.
+- Có dữ liệu kiểm thử kiểm soát được và cơ chế dọn dẹp phù hợp.
+- Phân biệt lỗi sản phẩm, lỗi script và lỗi môi trường.
+- Không coi retry thành công là bằng chứng lỗi ban đầu đã được giải quyết.
+
+Nếu có vòng lặp tự chủ:
+- Xác định timeout, giới hạn retry, ngân sách và điều kiện dừng.
+- Dừng hoặc chuyển blocked khi không có tiến triển sau các lần thử hữu hạn.
+- Dùng kết quả kiểm chứng làm điều kiện hoàn thành.
+- Không tự xây hệ thống loop hoặc orchestration khi chưa cần.
+
+## 13. Bảo trì harness
+
+- Cập nhật tài liệu trong cùng thay đổi làm đổi hành vi, command hoặc cấu trúc.
+- Ghi quyết định kiến trúc quan trọng và lý do trong docs/decisions/.
+- Ghi hạn chế có thật trong docs/tech-debt.md.
+- Loại bỏ hướng dẫn lỗi thời hoặc trùng lặp.
+- Với lỗi lặp lại, cân nhắc thêm kiểm tra hoặc cải thiện công cụ thay vì kéo dài AGENTS.md.
+- Không tạo checkpoint hay nhật ký chỉ để tăng số lượng tài liệu.
+
+## 14. Thứ tự thực hiện trong lượt này
+
+A. Khảo sát repository và plan.
+B. Nêu ngắn gọn quyết định, giả định và vấn đề có thể chặn.
+C. Tạo hoặc hợp nhất hướng dẫn và tài liệu nền tảng.
+D. Tạo feature list, execution plan và trạng thái bàn giao.
+E. Thiết lập môi trường, scripts và CI phù hợp.
+F. Chạy kiểm tra; sửa lỗi trong phạm vi được giao.
+G. Thực hiện bài kiểm tra bàn giao: chỉ dựa vào repository, xác định được mục tiêu, cách chạy, vị trí sửa, điều kiện hoàn thành và việc tiếp theo.
+H. Cập nhật trạng thái cuối cùng và báo cáo.
+
+Tiếp tục qua các bước trong phạm vi đã giao, không dừng để xin xác nhận sau từng file.
+
+## 15. Tiêu chí hoàn thành bộ xương harness
+
+Chỉ báo hoàn thành khi:
+- AGENTS.md và hướng dẫn module đáp ứng giới hạn dòng.
+- Stack, phiên bản và nguồn cấu hình rõ ràng.
+- Plan đã được liên kết với hạng mục có tiêu chí nghiệm thu.
+- Có thứ tự triển khai đến cấp file.
+- Commands đã tồn tại và trạng thái kiểm tra được báo trung thực.
+- Có cơ chế đọc và cập nhật tiến độ xuyên phiên.
+- Tài liệu phân biệt hiện trạng với kế hoạch.
+- Không chứa secrets hoặc phá thay đổi của người dùng.
+- Phiên tiếp theo có thể bắt đầu từ một hành động cụ thể.
+
+Nếu có phần không thể hoàn thành, báo “hoàn thành một phần” cùng blocker; không gọi toàn bộ harness đã sẵn sàng.
+
+## 16. Báo cáo cuối
+
+Trả lời ngắn gọn bằng tiếng Việt:
+1. Đã xây được gì.
+2. Các file chính và vai trò.
+3. Kiểm tra đã chạy và kết quả thực tế.
+4. Giả định, phần chưa xác minh hoặc blocker.
+5. Hạng mục đầu tiên của giai đoạn triển khai nghiệp vụ.
+
+Thực hiện thay đổi trực tiếp khi có quyền. Không chỉ đưa ra cây thư mục hoặc lời khuyên.

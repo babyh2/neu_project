@@ -1,0 +1,371 @@
+{
+  "session_id": "2026-11-06T12-26-35-394Z-fast",
+  "mode": "fast",
+  "checked_at": "2026-11-06T12:26:44.490Z",
+  "duration_ms": 9096,
+  "runtime": {
+    "node": "24.22.2",
+    "platform": "win32"
+  },
+  "result": "passed",
+  "steps": [
+    {
+      "name": "doctor",
+      "command": "node scripts/doctor.mjs",
+      "exit_code": 0,
+      "duration_ms": 382,
+      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/doctor.log"
+    },
+    {
+      "name": "dependency-tree",
+      "command": "node C:\\BaiTap\\NEU\\neu_project\\artifacts\\runtime\\node-v24.22.2-win-x64\\node_modules\\npm\\bin\\npm-cli.js ls --all --omit=optional",
+      "exit_code": 0,
+      "duration_ms": 864,
+      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/dependency-tree.log"
+    },
+    {
+      "name": "format",
+      "command": "node node_modules/prettier/bin/prettier.cjs --check AGENTS.md README.md docs scripts src/app src/components src/content tests public/assets .github package.json tsconfig.json next.config.ts eslint.config.mjs .prettierrc.json",
+      "exit_code": 0,
+      "duration_ms": 857,
+      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/format.log"
+    },
+    {
+      "name": "docs",
+      "command": "node scripts/check-docs.mjs",
+      "exit_code": 0,
+      "duration_ms": 178,
+      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/docs.log"
+    },
+    {
+      "name": "harness-syntax",
+      "command": "node scripts/check-code.mjs",
+      "exit_code": 0,
+      "duration_ms": 1730,
+      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/harness-syntax.log"
+    },
+    {
+      "name": "lint",
+      "command": "node node_modules/eslint/bin/eslint.js src scripts tests next.config.ts eslint.config.mjs",
+      "exit_code": 0,
+      "duration_ms": 2823,
+      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/lint.log"
+    },
+    {
+      "name": "route-types",
+      "command": "node node_modules/next/dist/bin/next typegen",
+      "exit_code": 0,
+      "duration_ms": 706,
+      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/route-types.log"
+    },
+    {
+      "name": "typecheck",
+      "command": "node node_modules/typescript/bin/tsc --noEmit",
+      "exit_code": 0,
+      "duration_ms": 1150,
+      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/typecheck.log"
+    },
+    {
+      "name": "contract-tests",
+      "command": "node --test tests/contracts.test.mjs tests/harness.test.mjs",
+      "exit_code": 0,
+      "duration_ms": 404,
+      "log": "artifacts/2026-11-06T12-26-35-394Z-fast/contract-tests.log"
+    }
+  ],
+  "snapshot": {
+    "algorithm": "sha256",
+    "digest": "a5a82a76dfe73066d662094fce65a5423b0002f200717d9d2f0ed88260a74d87",
+    "entries": [
+      {
+        "path": ".env.example",
+        "sha256": "e2b2da0ec433535e3d721e584d114a92beee18992a96f9d482032588ea0affba"
+      },
+      {
+        "path": ".github/workflows/check.yml",
+        "sha256": "c5bd25193f6233ed7f5e26a5b042c6d0b42162c30b2944ca84b8a5dbd44e2d28"
+      },
+      {
+        "path": ".gitignore",
+        "sha256": "ac406d50f4322a84303159e1d6670b2d883ce77c6406894e8c3bae0ef839a5af"
+      },
+      {
+        "path": ".node-version",
+        "sha256": "9185b9f67843cabfa8054f65ce47ce0b52036b0bfe07ae5a6b834d97cc127140"
+      },
+      {
+        "path": ".npmrc",
+        "sha256": "280f9216da91ef0ae6d4b783762cc5f2b6bf041323bcf3f6f3972c9ffd462dcc"
+      },
+      {
+        "path": ".prettierignore",
+        "sha256": "7d497672278507587ff923b1e0764cad0a1fc42e9f689540ca82ae4aadafdc24"
+      },
+      {
+        "path": ".prettierrc.json",
+        "sha256": "d05fd09a810c16e389d86c8e44c635085f5cd26bc867e361b6e2eb8a0c41e459"
+      },
+      {
+        "path": "AGENTS.md",
+        "sha256": "a89d2bee359f30995f3d31509fca1684aa9b59852efebe5e0f8c40df004c3f48"
+      },
+      {
+        "path": "docs/architecture.md",
+        "sha256": "e4ca9cf111e3321d2270286ba35424b993ff2e4923d1e190cf3e4b40cd25af70"
+      },
+      {
+        "path": "docs/contracts.md",
+        "sha256": "1303a9b5f9c9e04f7d73327a68126226032888b0e35ab6c5d6a00a601ed59fc3"
+      },
+      {
+        "path": "docs/decisions/001-static-monolith.md",
+        "sha256": "9be5a8b17ee1043893c3b78e277905dff0980724b95b1fcaa32268a2ced8d2f3"
+      },
+      {
+        "path": "docs/decisions/002-next-react-typescript.md",
+        "sha256": "1b3ce7d1cfd8ea5dc193fd23c122b2d41265fb4491117ff9f1c2cf49cf1086be"
+      },
+      {
+        "path": "docs/decisions/003-existing-neu-repository.md",
+        "sha256": "2e93c001746f2d9202adc3492794860f2966118756d0a971fb5c645da82ec335"
+      },
+      {
+        "path": "docs/design/home.md",
+        "sha256": "313115874eadfe645fba060468b687dd74b1949065b14058bfc63ff0ee134adf"
+      },
+      {
+        "path": "docs/development.md",
+        "sha256": "0a296c515a2c113d788fba7899d5ca54623522318051719cc8d2b7531284a703"
+      },
+      {
+        "path": "docs/index.md",
+        "sha256": "977f61cd27fea9dbb580df9cfbc20f39a69cf4e11e982718876d6dd110bb38ef"
+      },
+      {
+        "path": "docs/plans/active/home.md",
+        "sha256": "e56bcb458bbed0661ee3b1b05ecde82df2a81f5deaf97b0f59264f27f2a999a8"
+      },
+      {
+        "path": "docs/plans/features.json",
+        "sha256": "ea784c9341313f20801cbe9d5c21c51d10b7c68b48782b5d0e5f3b25ec9def06"
+      },
+      {
+        "path": "docs/plans/harness-rules.txt",
+        "sha256": "065cfe01480806457a8c74f0ec2d5cbf2409b733dea1676c9e70a7b0d14195aa"
+      },
+      {
+        "path": "docs/plans/source-plan.md",
+        "sha256": "47b41123aea4d05fb7a3bd9d6ecf96c1fc3c458798c2a6015fac2b1ee8a1f9f2"
+      },
+      {
+        "path": "docs/product.md",
+        "sha256": "436cf1cd4dd14767ed1ea3928770af2efa0f020cee5eec67d802b8186ef81522"
+      },
+      {
+        "path": "docs/prompts/resume.md",
+        "sha256": "8e776ed4c2e84bd2147da1baf679d9b7c6eab04cc773b145d08535795c95ef15"
+      },
+      {
+        "path": "docs/prompts/session-1.md",
+        "sha256": "72167e4d6e198b4aa7a53f784393c59410a42c5438833be654d40ac1ef0a3694"
+      },
+      {
+        "path": "docs/prompts/session-2.md",
+        "sha256": "7b8c482990c0a0b73ac42e1b52f4cb4198885fa24d74dda3763528d791ec9b57"
+      },
+      {
+        "path": "docs/prompts/session-3.md",
+        "sha256": "3989b3a1d2f7db10da6795fef1a883f479eabc1939ce3bec6afcf23032d8d81f"
+      },
+      {
+        "path": "docs/reference/home-current.png",
+        "sha256": "17d302e2600800770599f5db07f5e53d18fdba1c2aa3c116942f0eeb38c1baf5"
+      },
+      {
+        "path": "docs/tech-debt.md",
+        "sha256": "55265c9623d08f3027b1f77b8eaac6eb1bd347157bf46073d4c1201f2278f9d2"
+      },
+      {
+        "path": "docs/testing.md",
+        "sha256": "af7261e65e52a50c252157d4b2d1eae5b5f98116c18ac609e8557fe249532687"
+      },
+      {
+        "path": "eslint.config.mjs",
+        "sha256": "9cd3999bc72e18b725a1de6c92cba6271a40457e70f1f1301a4a09f60859eff4"
+      },
+      {
+        "path": "next.config.ts",
+        "sha256": "17145a9822ec351b92b8a5f8d3a709a531c8690ed92d397a4405ae084ea9acc7"
+      },
+      {
+        "path": "package-lock.json",
+        "sha256": "8f30a89362a90599aeec838374ab42e6345c8cfefc7e7f6d47945e76b20403e3"
+      },
+      {
+        "path": "package.json",
+        "sha256": "58b8fa8d77fd131b8d65085acc580f1714ecc1c6af45a06674bcff477d80993f"
+      },
+      {
+        "path": "public/assets/README.md",
+        "sha256": "e82ad1a05abaa50958b99363cd57bcdebbec6abd215e24cf8a477eb35fa451f4"
+      },
+      {
+        "path": "public/file.svg",
+        "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4"
+      },
+      {
+        "path": "public/globe.svg",
+        "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf"
+      },
+      {
+        "path": "public/next.svg",
+        "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc"
+      },
+      {
+        "path": "public/vercel.svg",
+        "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4"
+      },
+      {
+        "path": "public/window.svg",
+        "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1"
+      },
+      {
+        "path": "README.md",
+        "sha256": "0c4f7a3d12bdcd9a47f2a8eb24285bd4c3b51eec5af9bb6adeb3983991349627"
+      },
+      {
+        "path": "scripts/check-code.mjs",
+        "sha256": "46e86a72fba49799770019cbd3a9c96b818f6522b8e7747d92c048d49009a756"
+      },
+      {
+        "path": "scripts/check-docs.mjs",
+        "sha256": "893390605c9b7480dfd4575eef646dccc9b13e1a86902f9ae0dbfc46a75c2c91"
+      },
+      {
+        "path": "scripts/check.mjs",
+        "sha256": "31c59151c408d95c83c9c047cf2a408bb5000a358d75c872679e2081efddef1f"
+      },
+      {
+        "path": "scripts/doctor.mjs",
+        "sha256": "aed13c5e4a1c3340414503721ecd5c8207e8f6bde640497efb6928129d6f6be3"
+      },
+      {
+        "path": "scripts/feature-state.mjs",
+        "sha256": "941afcd172f9ee3e0a6883909c76d5fef7f589bc153d972917a5caba4fb43633"
+      },
+      {
+        "path": "scripts/lib.mjs",
+        "sha256": "6bdf26b5c166dda08a1e4c721c7760824bfe4dd90f1980e9b021a3f9f9798c6b"
+      },
+      {
+        "path": "scripts/setup.mjs",
+        "sha256": "231085c6f032cc23cf0e6c147a55a954d43a502bddd69fa0d7f8f18ce337ef8e"
+      },
+      {
+        "path": "scripts/snapshot.mjs",
+        "sha256": "54e4d9e39c3a40d7049d9fa8b79c4c4557bc33b00df31d46b5b8b4c2dcaf21bf"
+      },
+      {
+        "path": "src/app/favicon.ico",
+        "sha256": "c28fdd2a4f31e2dc64f653962286da5c82a4cdfc518b242d32812c624e9a19a4"
+      },
+      {
+        "path": "src/app/globals.css",
+        "sha256": "66a86a1a6559dcb752acd314d2ef4221fe69e658a21a6e97382120c6c7ff798a"
+      },
+      {
+        "path": "src/app/layout.tsx",
+        "sha256": "24417d9f7eb07389812e27a5a6f7e81a29c464434cf560e4511f9337e9a7060b"
+      },
+      {
+        "path": "src/app/page.tsx",
+        "sha256": "7f6bcd19bd607925b13a02c8ce447f2983b9598e11ab1c0aa339975dce7449ed"
+      },
+      {
+        "path": "src/components/AssetImage.tsx",
+        "sha256": "57d16e61e44cba4e3c26b830de3ac8fc40428db186b47ab91a84c20cade7d455"
+      },
+      {
+        "path": "src/components/ConfiguredLink.tsx",
+        "sha256": "cec68c2c6462c7b0abe1f2000044c967531ccd3c8e7c61b9145b5518b0d7bfca"
+      },
+      {
+        "path": "src/components/Footer.tsx",
+        "sha256": "774deb42241ee336adfdb88a33ceb9764f70c880857fa6e5b0fc44da99cefe79"
+      },
+      {
+        "path": "src/components/Header.tsx",
+        "sha256": "f32dd51dee968bf16d25ac35ca7c183be8e3a631126fe4f16c790b91309c5a36"
+      },
+      {
+        "path": "src/components/home/Business.tsx",
+        "sha256": "4a224c19c61314c53c22bcd6fe594789dba6aae752b6fee03eb3c08ad1ba5ea4"
+      },
+      {
+        "path": "src/components/home/Hero.tsx",
+        "sha256": "e2039caf120a27a2c41d6b46366db90d81e11616e60cad559c5de43a2da048e1"
+      },
+      {
+        "path": "src/components/home/HomePage.tsx",
+        "sha256": "e1ac35a5948c86f82575eb1075a816a0ea13be8066535c2300e7783843320db4"
+      },
+      {
+        "path": "src/components/home/Origins.tsx",
+        "sha256": "3666a45c8385563d810e8b586965e628b704a66e1efa57014efd8f6f323dbaf4"
+      },
+      {
+        "path": "src/components/home/Products.tsx",
+        "sha256": "ce1350299ef8011d95ddb6625d49f55e591f941ae9444c89672d7897f1f14cc9"
+      },
+      {
+        "path": "src/components/home/Stats.tsx",
+        "sha256": "354bd7c649c44fba9b18adabe28bf73af1b4daf2681f7fb815c0ebb4dcfaa4f1"
+      },
+      {
+        "path": "src/components/home/Stories.tsx",
+        "sha256": "ff1bb89f1e73615181469b233336ffe1254cdb13eb29e8524efb5fcb89f9beac"
+      },
+      {
+        "path": "src/components/home/Story.tsx",
+        "sha256": "7620e681864801301e75a834ae9e66ca1b52b0d56f2ae5645b3a3411d78ae0cd"
+      },
+      {
+        "path": "src/components/MobileNavigation.tsx",
+        "sha256": "4faeeccc71a0a8a6239c0a899b62075a098963e022896940b5a57af18b2deb73"
+      },
+      {
+        "path": "src/content/assets.ts",
+        "sha256": "5ca33c965d81c33aac70b1ec53fa826da5b7ff4ba7839cea7cad4670e0fab765"
+      },
+      {
+        "path": "src/content/home.ts",
+        "sha256": "57bef8de309810818ea84d70e97acb4c507d5545d6e17cccd72ad3de697a6227"
+      },
+      {
+        "path": "src/content/links.ts",
+        "sha256": "8468386072d0efa437fe12a3e5110c27ce86fa88f81bbb6d35855d4c207da184"
+      },
+      {
+        "path": "src/content/types.ts",
+        "sha256": "71c615f146d5920155932f3f6506e8d080b7cbde5ea5cdcdd1fd458faf840528"
+      },
+      {
+        "path": "tests/contracts.test.mjs",
+        "sha256": "23cdf43acffbee118aac32d43788af644c2d33ba44978e121544162b86153707"
+      },
+      {
+        "path": "tests/harness.test.mjs",
+        "sha256": "85d167f7ae2e2bec281d69efbeb5597861855341077f2d0cd7d5571b099baa41"
+      },
+      {
+        "path": "tests/next-server.test.mjs",
+        "sha256": "ff98e86e9461978d6045876bd5d3c1c53acd00a06a7e84877454db510ad6f5e7"
+      },
+      {
+        "path": "tsconfig.json",
+        "sha256": "96bcbb1ef0993afc8bdadcde68ec461bf33c8f5d7b67cb907cf72d1e7d2bf701"
+      }
+    ]
+  },
+  "limitation": "Infrastructure checks only. Product visual/accessibility acceptance remains manual."
+}

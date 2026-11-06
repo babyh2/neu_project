@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-11-06T11:49:37.628Z",
+  "result": "passed",
+  "git_index_before": "c1a488fa220218296013a31b7efa5e66e1d9c31f25a7c55368225ac3c74dd22f",
+  "git_index_after": "c1a488fa220218296013a31b7efa5e66e1d9c31f25a7c55368225ac3c74dd22f",
+  "original_files_unchanged": {
+    "next.config.ts": "17145a9822ec351b92b8a5f8d3a709a531c8690ed92d397a4405ae084ea9acc7",
+    "src/app/page.tsx": "5a51fdb3f4c514f83e3415b8568d481455656afec2167d61167181c6483c62ff",
+    "src/app/globals.css": "769edf77bd0d101a2d26e6c5656defba8cd885ff37d92279fa293a2756fe5651"
+  },
+  "original_dependency_versions": "Next 16.4.5, React/React DOM 19.3.0, TS 5.9.3, Tailwind/adapter 4.3.4, ESLint 9.39.5 retained from original lockfile.",
+  "permitted_edits": [
+    "AGENTS/README",
+    "package scripts, runtime engines and Prettier",
+    "lockfile Prettier entry",
+    "tsconfig includes/TS imports",
+    "eslint scope",
+    ".gitignore artifacts and env example",
+    "layout remove Google font fetch only"
+  ],
+  "local_skills": ".agent excluded from all harness tools; no writes to user skill files.",
+  "snapshot": "112d3112c93eea0dd3bafc30ab6a11896ac620a0d895295c6f733fef75982a6d"
+}

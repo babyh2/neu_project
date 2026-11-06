@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "features": [
+    {
+      "id": "HARNESS-01",
+      "kind": "foundation",
+      "behavior": "Phiên mới có thể chạy fixture, xác minh môi trường và chọn bước triển khai từ repository.",
+      "acceptance_criteria": [
+        "AGENTS và PROGRESS không quá 100 dòng; mọi command có implementation và tài liệu nội bộ không có file link hỏng.",
+        "Node/npm đúng pin, lockfile tái lập; setup chạy lại và doctor báo lỗi đúng khi runtime sai.",
+        "Check đầy đủ đạt format, schema/reference, lint, TypeScript strict, Next production build, contract/negative tests và HTTP smoke trên Next server thật.",
+        "Product scope, contracts, file-level plan và prompts phân biệt fixture với Home chưa triển khai.",
+        "Report chứa command, exit code, duration, session ID và working-tree snapshot; handoff audit đủ điểm tiếp tục.",
+        "Stack bắt buộc Next.js App Router + React + TypeScript được khóa phiên bản, có layout/page TSX thật; không còn entry HTML/JS thuần hoặc custom app server.",
+        "Git index giữ nguyên SHA-256; Next config, page và globals.css scaffold không bị đổi nội dung; .agent được loại khỏi tools."
+      ],
+      "depends_on": [],
+      "status": "passing",
+      "verification": [
+        "npm run setup (hai lần)",
+        "npm run check",
+        "Đọc docs/evidence/handoff-audit.md"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/full-check.json",
+          "checked_at": "2026-11-06T11:48:29.996Z",
+          "snapshot": "112d3112c93eea0dd3bafc30ab6a11896ac620a0d895295c6f733fef75982a6d",
+          "result": "Fresh setup and all check steps passed in this repository, including Next production build and six tests. Product Home remains not_started."
+        },
+        {
+          "path": "docs/evidence/preservation.json",
+          "checked_at": "2026-11-06T11:48:29.996Z",
+          "snapshot": "112d3112c93eea0dd3bafc30ab6a11896ac620a0d895295c6f733fef75982a6d",
+          "result": "Original Git index SHA-256 and next.config.ts/page.tsx/globals.css hashes unchanged; application dependency versions retained."
+        },
+        {
+          "path": "docs/evidence/handoff-audit.md",
+          "checked_at": "2026-11-06T11:48:29.996Z",
+          "snapshot": "112d3112c93eea0dd3bafc30ab6a11896ac620a0d895295c6f733fef75982a6d",
+          "result": "Entry points, task dependencies and three prompts adapted to actual Next/React/TS/Tailwind scaffold. Audit by current agent, not independent/browser QA."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-01",
+      "kind": "product",
+      "behavior": "Home có nền giao diện, header và hero dùng contracts tài nguyên/liên kết thực.",
+      "acceptance_criteria": [
+        "Header đúng logo, HOME/PRODUCT/PARTNERS/INSIGHT/CONTACT, EN/SE và ORDER; hero có đúng H1 và dòng nghiêng, không thêm CTA.",
+        "Tạo typed homeContent và React components, dùng assets/links registry; URL null không render link giả, ảnh null/error có placeholder giữ tỷ lệ.",
+        "Thay một asset và href bằng fixture kiểm soát được làm UI đổi mà không sửa renderer; có kiểm tra khôi phục registry về null.",
+        "Tokens ước lượng ghi rõ; CSS hero/container co được, không overflow tại 1440 và 390; browser screenshot và keyboard check được lưu."
+      ],
+      "depends_on": ["HARNESS-01"],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Browser 1440/390",
+        "Registry fixture + null/error link/image tests"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-01.md",
+          "checked_at": "2026-11-06T12:07:00Z",
+          "snapshot": "1328c6eef34f5bfb90e94d15d4ebf56227d09b3f7b4b4c39f3249f564222fca2",
+          "result": "Production browser at 1440/390, keyboard menu, registry true/null/error fixture restored, and full check passed; imagery/font pending."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-02",
+      "kind": "product",
+      "behavior": "Dải số liệu và Our Story truyền tải đúng nội dung thiết kế.",
+      "acceptance_criteria": [
+        "Có bốn số liệu 30+, 30+, 8,000+, VN, đúng chú thích và màu/đường chia theo design spec.",
+        "Our Story ảnh trái chữ phải ở desktop, đủ hai đoạn và quote tiếng Việt, không thêm Meet Bao Minh.",
+        "Mobile stack dễ đọc, ảnh placeholder không nhảy bố cục; xem browser 1440/390, không overflow."
+      ],
+      "depends_on": ["HOME-01"],
+      "status": "passing",
+      "verification": ["npm run check", "Browser 1440/390; đối chiếu design/home.md"],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-02.md",
+          "checked_at": "2026-11-06T12:10:14Z",
+          "snapshot": "fb2fb69adbaaacd3da19d59be201883a932ec3eedf35b29bec8308eb307c4b93",
+          "result": "Production Chromium 1440/390 confirmed stats, Story content and responsive stack; full check passed with media/font placeholders."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-03",
+      "kind": "product",
+      "behavior": "Section sản phẩm có ba thẻ và liên kết cấu hình được.",
+      "acceptance_criteria": [
+        "Nền nâu, tiêu đề hai màu, ba thẻ trắng bo góc đúng tên/mô tả và View all products căn giữa.",
+        "Ảnh và vùng click dùng đúng IDs, không anchor lồng, không giá hoặc hành vi mua hàng tự thêm.",
+        "Có bằng chứng browser desktop/mobile; tên dài không tràn, placeholder giữ tỷ lệ, link null/true đúng contract."
+      ],
+      "depends_on": ["HOME-02"],
+      "status": "passing",
+      "verification": ["npm run check", "Browser 1440/390; test card link states"],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-03.md",
+          "checked_at": "2026-11-06T12:21:22Z",
+          "snapshot": "a5a82a76dfe73066d662094fce65a5423b0002f200717d9d2f0ed88260a74d87",
+          "result": "Production Chromium 1440/390 screenshots and DOM, nullable/fixture/error behavior, full check; owner media and final fonts pending."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-04",
+      "kind": "product",
+      "behavior": "Vùng trồng và lời mời hợp tác đúng bố cục Home hiện tại.",
+      "acceptance_criteria": [
+        "Vùng trồng chữ trái/ảnh phải desktop, đủ bốn chip địa danh và nội dung; không tự dựng map/filter.",
+        "CTA olive, tiêu đề hai màu và Contact now dùng link contact; không form hoặc side effect mạng.",
+        "Không thêm Connected by care hay Rice Identity Card; browser 1440/390 xác minh stack và placeholder."
+      ],
+      "depends_on": ["HOME-03"],
+      "status": "passing",
+      "verification": ["npm run check", "Browser 1440/390"],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-04.md",
+          "checked_at": "2026-11-06T12:21:22Z",
+          "snapshot": "a5a82a76dfe73066d662094fce65a5423b0002f200717d9d2f0ed88260a74d87",
+          "result": "Production Chromium 1440/390 screenshots and DOM, nullable/fixture/error behavior, full check; owner media and final fonts pending."
+        },
+        {
+          "path": "docs/evidence/home-acceptance.md",
+          "checked_at": "2026-11-06T12:32:14Z",
+          "snapshot": "79b68a1531c2ae97d63c0a1e68c84a3db45216182f13a6fa39360febca51f8cd",
+          "result": "Production Chromium matrix, responsive screenshots, keyboard, contrast, registry fixture/error and full check passed for placeholder Home; owner media and release content pending."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-05",
+      "kind": "product",
+      "behavior": "Bài viết và footer giữ nội dung thiết kế, có chỗ thay ảnh/link sau.",
+      "acceptance_criteria": [
+        "Stories có ba thẻ thân nâu, ảnh trên, đúng title/description/OUR STORY và Read insight/Read story.",
+        "Footer trắng có logo, contact, bốn social, hai cột Policies và hai placeholder certification; không bịa chứng nhận hoặc policy.",
+        "Mọi vùng điều hướng dùng registry; phone/email chỉ thành link khi được điền; ảnh lỗi/null không vỡ.",
+        "Desktop/mobile và keyboard được xem; footer không đè cột hoặc cắt nội dung."
+      ],
+      "depends_on": ["HOME-04"],
+      "status": "passing",
+      "verification": ["npm run check", "Browser 1440/390; kiểm tra footer links"],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-05.md",
+          "checked_at": "2026-11-06T12:21:22Z",
+          "snapshot": "a5a82a76dfe73066d662094fce65a5423b0002f200717d9d2f0ed88260a74d87",
+          "result": "Production Chromium 1440/390 screenshots and DOM, nullable/fixture/error behavior, full check; owner media and final fonts pending."
+        },
+        {
+          "path": "docs/evidence/home-acceptance.md",
+          "checked_at": "2026-11-06T12:32:14Z",
+          "snapshot": "79b68a1531c2ae97d63c0a1e68c84a3db45216182f13a6fa39360febca51f8cd",
+          "result": "Production Chromium matrix, responsive screenshots, keyboard, contrast, registry fixture/error and full check passed for placeholder Home; owner media and release content pending."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HOME-06",
+      "kind": "product",
+      "behavior": "Home tích hợp được nghiệm thu cấu trúc, responsive và accessibility với tài nguyên đang có.",
+      "acceptance_criteria": [
+        "Đủ chín vùng đúng thứ tự design; có report đối chiếu 1440 với snapshot, nêu sai khác do placeholder/font.",
+        "Browser tại 1440/1024/768/390/320 không overflow, chữ đè hoặc nút bị cắt; screenshots bền vững theo viewport.",
+        "Menu mobile hoạt động bàn phím, Escape và aria-expanded; heading, alt, focus-visible và tương phản đạt testing.md.",
+        "Registry thử tài nguyên/href thật và null/error đạt; không có dead anchor, fake route hoặc request ngoài chưa được phép.",
+        "Full check đạt; feature evidence ánh xạ tiêu chí; PROGRESS bàn giao tài nguyên thiếu và trạng thái chưa phát hành trung thực."
+      ],
+      "depends_on": ["HOME-05"],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Browser matrix và report theo docs/testing.md",
+        "Rà toàn bộ acceptance HOME-01..06"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/home-acceptance.md",
+          "checked_at": "2026-11-06T12:32:14Z",
+          "snapshot": "79b68a1531c2ae97d63c0a1e68c84a3db45216182f13a6fa39360febca51f8cd",
+          "result": "Production Chromium matrix, responsive screenshots, keyboard, contrast, registry fixture/error and full check passed for placeholder Home; owner media and release content pending."
+        }
+      ],
+      "blocker": null
+    }
+  ]
+}
