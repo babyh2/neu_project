@@ -9,8 +9,8 @@ export function Hero() {
           <h1 id="hero-title">{homeContent.hero.heading}</h1>
           <p>{homeContent.hero.subheading}</p>
         </div>
-        <AssetImage assetId={homeContent.hero.imageId} className="hero-art" eager />
       </div>
+      <AssetImage assetId={homeContent.hero.imageId} className="hero-art" eager />
     </section>
   );
 }

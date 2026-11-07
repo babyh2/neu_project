@@ -1,0 +1,247 @@
+.insight-page {
+  background: var(--background);
+  color: #4d351b;
+}
+.insight-hero {
+  position: relative;
+  min-height: 650px;
+  overflow: clip;
+}
+.insight-hero-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 74px;
+}
+.insight-eyebrow {
+  margin: 0 0 16px;
+  font: 600 13px/1.4 var(--font-body);
+}
+.insight-hero h1 {
+  max-width: 760px;
+  margin: 0;
+  color: #677032;
+  font: 700 clamp(46px, 5.55vw, 80px)/1.05 var(--font-heading);
+  overflow-wrap: anywhere;
+}
+.insight-hero-description {
+  max-width: 570px;
+  font: 500 16px/1.5 var(--font-body);
+}
+.insight-artwork {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  display: flex;
+  width: 1600px;
+  height: 440px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.insight-artwork-image {
+  flex: 1 0 25%;
+  height: 100%;
+}
+.insight-artwork-image .asset-placeholder {
+  border: 0;
+  background: transparent;
+}
+.insight-artwork-image img {
+  object-fit: contain;
+  object-position: center bottom;
+}
+.insight-featured {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1090px;
+  margin: -80px auto 100px;
+}
+.insight-featured-media {
+  min-height: 357px;
+  background: #d9d9d9;
+}
+.insight-featured-copy {
+  padding: 52px;
+  background: #4d351b;
+  color: #fff;
+}
+.insight-featured-copy h2 {
+  margin: 0 0 20px;
+  color: #dc9721;
+  font: 700 clamp(30px, 3vw, 44px)/1.1 var(--font-heading);
+}
+.insight-featured-copy p {
+  font: 400 15px/1.5 var(--font-body);
+}
+.insight-explore {
+  display: inline-block;
+  margin-top: 18px;
+  border-bottom: 2px solid #dc9721;
+  color: white;
+  font: 700 13px/1.5 var(--font-body);
+}
+.insight-page .insight-explore .pending-label {
+  color: #fff;
+  font-size: 12px;
+}
+.insight-topics {
+  max-width: 1090px;
+  padding-bottom: 100px;
+}
+.insight-topics h2 {
+  margin: 0 0 50px;
+  font: 700 clamp(36px, 4vw, 56px)/1.1 var(--font-heading);
+}
+.insight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 80px 38px;
+}
+.insight-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.insight-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 338 / 190;
+}
+.insight-card-image img {
+  object-fit: cover;
+}
+.insight-card-copy {
+  flex: 1;
+  padding: 24px;
+  background: #4d351b;
+  color: white;
+}
+.insight-card-copy h3 {
+  margin: 0 0 12px;
+  color: #dc9721;
+  font: 700 25px/1.1 var(--font-heading);
+  overflow-wrap: anywhere;
+}
+.insight-card-copy p {
+  font: 400 14px/1.5 var(--font-body);
+}
+@media (max-width: 900px) {
+  .insight-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 24px;
+  }
+}
+@media (max-width: 600px) {
+  .insight-grid {
+    grid-template-columns: 1fr;
+  }
+  .insight-topics {
+    padding-bottom: 60px;
+  }
+  .insight-hero {
+    min-height: 570px;
+  }
+  .insight-hero-content {
+    padding-top: 50px;
+  }
+  .insight-artwork {
+    height: 270px;
+    width: 1000px;
+  }
+  .insight-featured {
+    grid-template-columns: 1fr;
+    margin-bottom: 60px;
+  }
+  .insight-featured-media {
+    min-height: 220px;
+  }
+  .insight-featured-copy {
+    padding: 30px 24px;
+  }
+}
+
+.insight-page {
+  background-image: var(--paper-body-texture);
+  background-size: 1440px auto;
+  background-position: center top;
+}
+.insight-hero {
+  min-height: 560px;
+  background-image: var(--paper-texture);
+  background-size: 1440px auto;
+  background-position: center -90px;
+}
+.insight-artwork {
+  inset: auto 0 0;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1440 / 381;
+  transform: none;
+  overflow: hidden;
+}
+.insight-artwork-image {
+  position: absolute;
+  inset: 0;
+  flex: none;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1440 / 648;
+}
+.insight-artwork-image img {
+  height: auto;
+  object-fit: contain;
+}
+.insight-hero h1 {
+  font-size: clamp(46px, 5vw, 72px);
+}
+.insight-featured {
+  margin: 100px auto;
+}
+.insight-featured-media {
+  position: relative;
+  min-width: 0;
+}
+.insight-featured-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.insight-featured-image img {
+  object-fit: contain;
+  padding: 16px;
+}
+.insight-card-image img {
+  object-fit: contain;
+  background: #fff;
+}
+@media (max-width: 850px) {
+  .insight-hero {
+    min-height: 0;
+  }
+  .insight-hero-content {
+    padding-top: 54px;
+  }
+  .insight-hero h1 {
+    font-size: clamp(40px, 7vw, 62px);
+  }
+  .insight-artwork {
+    position: relative;
+    margin-top: 0;
+  }
+}
+@media (max-width: 600px) {
+  .insight-artwork {
+    margin-top: 0;
+    height: auto;
+    aspect-ratio: 1440 / 381;
+  }
+  .insight-featured {
+    margin: 48px auto 60px;
+  }
+  .insight-featured-media {
+    min-height: 0;
+    aspect-ratio: 476 / 258;
+  }
+}

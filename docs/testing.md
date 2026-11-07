@@ -36,4 +36,42 @@ Mở repo như phiên mới, chỉ đọc AGENTS → README → PROGRESS → fea
 
 Theo [Product plan](plans/active/product.md), smoke `/products` trả 200, Home trả 200 và private/missing trả 404. `tests/product-contracts.test.mjs` nằm trong contract-tests của `scripts/check.mjs`; không để test mới ngoài full check. HARNESS-02 đã mở rộng schema PRODUCT mà không đổi status enum.
 
-Product visual:5 viewports,2profiles×5rows,5cards/CTA states, grid3+2, no-footer. Shared refactor cần Home1440/390 + keyboard/text/sectioncount. Chỉ invalidate bằng chứng Home liên quan đến thay đổi code có ảnh hưởng; docs/snapshot đổi mà src không đổi không tự phủ nhận QA trước.
+Product visual:5 viewports,2profiles×5rows,5cards/CTA states, grid3+2; no-footer là baseline lịch sử, được PRODUCT-05 thay theo ADR005. Shared refactor cần Home1440/390 + keyboard/text/sectioncount. Chỉ invalidate bằng chứng Home liên quan đến thay đổi code có ảnh hưởng; docs/snapshot đổi mà src không đổi không tự phủ nhận QA trước.
+
+## Gate footer/Rice Origins
+
+Theo [plan mới](plans/active/footer-origins.md): PRODUCT-05 đổi assertion no-footer cùng implementation thành parity/đúng một footer sau main với Home; giữ tất cả kiểm tra cũ khác. ORIGINS-01 tạo contract test mới và thêm vào explicit list scripts/check.mjs, smoke route200 và giữ private/missing/detail404. Không thêm smoke luôn pass cho route chưa có ở lượt harness.
+
+ORIGINS-04 cần browser1440/1024/768/390/320, zoom200%, keyboard/menu/Escape/aria-current đúng (không có Rice Origins nav item), headings/alt/focus/contrast; map/card/factors và Footer không cắt hoặc overflow. Baseline tĩnh không kiểm tabs giả. Product/Home regression1440/390 và footer parity; fixture local src true/null/error và footer href true/null có hash backup/restore byte-for-byte. Report phải ánh xạ criteria, snapshot/time, ảnh bền, lệnh/exit/log; automated pass không chứng minh visual. Chưa browser → needs_verification. Thay shared footer/data làm HOME-05/06 hoặc Product QA mất hiệu lực phải ghi phạm vi và reverify; chỉ đổi docs/schema không tự invalidate UI.
+
+## Nghiệm thu ba trang cuối và toàn sáu page
+
+[Plan](plans/active/remaining-pages.md), [contract](remaining-pages-implementation.md), [ADR006](decisions/006-remaining-pages-harness.md) mở phạm vi local demo form, không backend. Mỗi gate -00 phải có Figma high-fidelity context+screenshot thật; XML không chứng minh màu/crop/interactions. Quota còn lỗi giữ blocked, không miễn gate để UI passing.
+
+### Ma trận SITE-01 bắt buộc
+
+| Đối tượng       | Automated khi đã implement                                           | Browser/evidence                                                                                                     |
+| --------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| / Home          | 200, metadata/H1/copy/sections cũ giữ                                | 1440/1024/768/390/320, hero/9vùng/menu/footer regression                                                             |
+| /products       | 200,2profiles×5rows,5collections,1footer sau main                    | 5viewports, desktop3+2, CTA states và shared footer parity                                                           |
+| /rice-origins   | 200,H1,3regions+3factors                                             | 5viewports, map illustration fallback/reading order, no fake selector                                                |
+| /partners       | 200,H1,3capabilities+4models+4steps+3buyer cards,9fields             | 5viewports, form empty→errors→correct→demo, keyboard/select/focus/no network                                         |
+| /insights       | 200,H1,featured riêng+6cards                                         | 5viewports, featured/grid3×2→stack, long text/CTA/asset states                                                       |
+| /contact        | 200,H1/contact copy/4fields                                          | 5viewports, contact long text/labels/no-submit, no invented map/button                                               |
+| Missing/private | article/region/product detail chưa duyệt và private files404         | Không redirect giả về listing hoặc link href="#"/javascript:                                                         |
+| Shared chrome   | Một header/main/footer mỗi page, Footer ngoài main, same data/markup | Header/logo/nav/languages/order/footer parity ở cùng viewport; active page đúng, Origins không đánh Home/Product sai |
+
+SITE-01 cần **6×5=30** tổ hợp page/viewport, screenshots bền và kết quả riêng; zoom200% kiểm trên cả6page ở desktop/viewport phù hợp, không coi screenshot matrix tự chứng minh zoom. Mỗi page kiểm headings/alt/current/menu/Escape/tab order/focus visible không che/contrast normal4.5:1,large3:1 và keyboard native controls. Nếu browser unavailable ghi chưa kiểm, không passing.
+
+### Fixtures và hành vi form
+
+- Ảnh true/null/error theo các slot khác hành vi, CTA/href true/null của registry; fixture local kiểm soát được, backup và restore bytes/hash. Không bật registry thật hoặc bịa đích. Giữ logs/artifacts không chứa dữ liệu cá nhân.
+- Partner required6/optional3, whitespace/email invalid → aria errors/first invalid focus → sửa → demo-only result; Enter không GET/navigation, browser Network không request submit/API/email/CRM; reload không persist dữ liệu. Không dùng thông tin thật để thử.
+- Contact4controls accessible labels/input types, Enter không gửi hoặc đưa dữ liệu vào URL; không submit tự thêm từ suy đoán. No storage và notice demo phải được xem.
+- Contract tests page mới phải thêm vào explicit list scripts/check.mjs khi file/module tồn tại. Full runner hiện tại không import module chưa code. Không source-regex test thay browser interaction.
+
+### Báo cáo cuối
+
+docs/evidence/site-acceptance.md phải có: runtime/browser/version/commit+snapshot/time; row per-page/per-criterion với pass/fail/blocked, viewport/image path, commands/exit/log; desktop Figma comparison và khác biệt có chủ đích; fixture backup/restore hashes/no-network observations; invalidation/reverification phạm vi shared; danh sách src/href/font/copy còn pending và release limitation. Không dùng build-pass để gọi tất cả product features passing.
+
+Nếu shared code đổi trong lúc QA, snapshot cũ chỉ cho phạm vi cũ; chuyển needs_verification chuỗi phụ thuộc rồi verify lại theo dependency order. Không thay acceptance criteria để chữa lỗi trừ scope change chủ dự án có ADR/evidence trace. SOURCE đang thay đổi từ phiên khác phải ghi rõ; không sửa/format nguồn người dùng chỉ để full check xanh trong lượt harness.

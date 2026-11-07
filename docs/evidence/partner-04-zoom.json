@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-11-07T04:50:48.566Z",
+  "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.80",
+    "revision": "@fb096c0011f9d50f0a264a9376420cdea9c421e3",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75.27"
+  },
+  "mode": "200% browser-zoom-equivalent reflow: 720x450 CSS viewport at DPR2 (1440x900 physical equivalent), not Chrome UI zoom",
+  "before": {
+    "innerWidth": 720,
+    "innerHeight": 450,
+    "devicePixelRatio": 2,
+    "scrollWidth": 705,
+    "sections": 6,
+    "fields": 9
+  },
+  "invalid": {
+    "active": "partner-companyName",
+    "invalid": 6,
+    "alert": "Please correct the highlighted fields.",
+    "outline": "3px"
+  },
+  "headers": [
+    {
+      "width": 1440,
+      "shot": "docs/evidence/visual/partner-04-header-1440.png"
+    },
+    {
+      "width": 1024,
+      "shot": "docs/evidence/visual/partner-04-header-1024.png"
+    },
+    {
+      "width": 768,
+      "shot": "docs/evidence/visual/partner-04-header-768.png"
+    },
+    {
+      "width": 390,
+      "shot": "docs/evidence/visual/partner-04-header-390.png"
+    },
+    {
+      "width": 320,
+      "shot": "docs/evidence/visual/partner-04-header-320.png"
+    }
+  ],
+  "shots": [
+    "docs/evidence/visual/partner-04-zoom-real-layout-0.png",
+    "docs/evidence/visual/partner-04-zoom-real-layout-1.png",
+    "docs/evidence/visual/partner-04-zoom-real-layout-2.png",
+    "docs/evidence/visual/partner-04-zoom-real-layout-3.png",
+    "docs/evidence/visual/partner-04-zoom-real-layout-4.png",
+    "docs/evidence/visual/partner-04-zoom-real-layout-5.png",
+    "docs/evidence/visual/partner-04-zoom-real-layout-6.png"
+  ],
+  "result": "passed"
+}

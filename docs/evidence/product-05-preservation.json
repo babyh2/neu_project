@@ -1,0 +1,67 @@
+{
+  "checked_at": "2026-11-06T23:55:51.450Z",
+  "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+  "head": "6cbb740a7e9d7da2cfeece3af74495344179c30a",
+  "staged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "initial_file_count": 116,
+  "changed_initial_files": [
+    "AGENTS.md",
+    "docs/architecture.md",
+    "docs/contracts.md",
+    "docs/index.md",
+    "docs/plans/features.json",
+    "docs/plans/PROGRESS.md",
+    "docs/plans/source-plan.md",
+    "docs/product.md",
+    "docs/prompts/resume.md",
+    "docs/tech-debt.md",
+    "README.md",
+    "scripts/feature-state.mjs",
+    "src/app/globals.css",
+    "src/components/Footer.tsx",
+    "src/components/product/ProductPage.tsx",
+    "src/content/home.ts",
+    "src/content/site.ts",
+    "tests/harness.test.mjs",
+    "tests/next-server.test.mjs",
+    "tests/product-contracts.test.mjs"
+  ],
+  "unrelated_initial_files_preserved": false,
+  "registries": {
+    "assets": {
+      "before": "afdea17fd00c8f8010568d1df980cbdea55f86e4c99b5b9295fb1349e8a1e553",
+      "after": "afdea17fd00c8f8010568d1df980cbdea55f86e4c99b5b9295fb1349e8a1e553"
+    },
+    "links": {
+      "before": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173",
+      "after": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173"
+    }
+  },
+  "fixture_removed": true,
+  "final_working_tree_snapshot": "2fff64ce1a7aa0dc07ba6b966db3a3c6e0e2934fbfd9fc4412b2ab58d969c82c",
+  "concurrent_changes_outside_implementation": [
+    "AGENTS.md",
+    "docs/architecture.md",
+    "docs/contracts.md",
+    "docs/index.md",
+    "docs/plans/source-plan.md",
+    "docs/product.md",
+    "docs/prompts/resume.md",
+    "docs/tech-debt.md",
+    "README.md",
+    "scripts/feature-state.mjs",
+    "tests/harness.test.mjs"
+  ],
+  "app_public_config_dependencies_preserved_except_authorized_footer_scope": true,
+  "criteria_only_three_authorized_supersessions": true,
+  "latest_check": {
+    "path": "docs/evidence/product-05-final-check.json",
+    "session_id": "2026-11-06T23-54-24-946Z-full",
+    "result": "failed",
+    "failed_steps": [
+      "format",
+      "docs"
+    ]
+  },
+  "note": "The earlier preservation audit passed before another writer changed existing harness/docs and added remaining-pages features. This session did not write those files or remove appended features. Current app/public still match the last checked entries; new harness/docs changes require their own full check. PRODUCT-05 remains needs_verification."
+}

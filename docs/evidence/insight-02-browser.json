@@ -1,0 +1,363 @@
+{
+  "checked_at": "2026-11-07T05:10:44.217Z",
+  "snapshot": "14d325d37865e91c887fd24b41ebbd15da58f45189551abdc6f8c528df01fe80",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.80",
+    "revision": "@fb096c0011f9d50f0a264a9376420cdea9c421e3",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75.27"
+  },
+  "cases": [
+    {
+      "width": 1440,
+      "data": {
+        "width": 1440,
+        "scroll": 1425,
+        "cards": [
+          {
+            "title": "Bring Vietnamese rice heritage to the word",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 187.5,
+              "y": 1262.78125
+            },
+            "nested": 0
+          },
+          {
+            "title": "ST25 Ruộng Rươi: a story from Hai Phong",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 550.15625,
+              "y": 1262.78125
+            },
+            "nested": 0
+          },
+          {
+            "title": "Developing the organic rice value chain in Dong Phu",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 912.828125,
+              "y": 1262.78125
+            },
+            "nested": 0
+          },
+          {
+            "title": "Sharing Vietnamese agricultural products in Indonesia",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 187.5,
+              "y": 1783.28125
+            },
+            "nested": 0
+          },
+          {
+            "title": "Digital transformation and food safety",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 550.15625,
+              "y": 1783.28125
+            },
+            "nested": 0
+          },
+          {
+            "title": "Queen Rice: specialty grains with a story",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 912.828125,
+              "y": 1783.28125
+            },
+            "nested": 0
+          }
+        ],
+        "headings": [
+          "Stories from the fields and beyond.",
+          "Thirty years with Vietnamese rice.",
+          "Knowledge rooted in the land."
+        ],
+        "columns": "324.656px 324.672px 324.656px"
+      },
+      "screenshot": "docs/evidence/visual/insight-02-1440.png"
+    },
+    {
+      "width": 1024,
+      "data": {
+        "width": 1024,
+        "scroll": 1009,
+        "cards": [
+          {
+            "title": "Bring Vietnamese rice heritage to the word",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 24,
+              "y": 1246.234375
+            },
+            "nested": 0
+          },
+          {
+            "title": "ST25 Ruộng Rươi: a story from Hai Phong",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 357,
+              "y": 1246.234375
+            },
+            "nested": 0
+          },
+          {
+            "title": "Developing the organic rice value chain in Dong Phu",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 690,
+              "y": 1246.234375
+            },
+            "nested": 0
+          },
+          {
+            "title": "Sharing Vietnamese agricultural products in Indonesia",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 24,
+              "y": 1771.0625
+            },
+            "nested": 0
+          },
+          {
+            "title": "Digital transformation and food safety",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 357,
+              "y": 1771.0625
+            },
+            "nested": 0
+          },
+          {
+            "title": "Queen Rice: specialty grains with a story",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 690,
+              "y": 1771.0625
+            },
+            "nested": 0
+          }
+        ],
+        "headings": [
+          "Stories from the fields and beyond.",
+          "Thirty years with Vietnamese rice.",
+          "Knowledge rooted in the land."
+        ],
+        "columns": "295px 295px 295px"
+      },
+      "screenshot": "docs/evidence/visual/insight-02-1024.png"
+    },
+    {
+      "width": 768,
+      "data": {
+        "width": 768,
+        "scroll": 753,
+        "cards": [
+          {
+            "title": "Bring Vietnamese rice heritage to the word",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 24,
+              "y": 1282.28125
+            },
+            "nested": 0
+          },
+          {
+            "title": "ST25 Ruộng Rươi: a story from Hai Phong",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 388.5,
+              "y": 1282.28125
+            },
+            "nested": 0
+          },
+          {
+            "title": "Developing the organic rice value chain in Dong Phu",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 24,
+              "y": 1744.171875
+            },
+            "nested": 0
+          },
+          {
+            "title": "Sharing Vietnamese agricultural products in Indonesia",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 388.5,
+              "y": 1744.171875
+            },
+            "nested": 0
+          },
+          {
+            "title": "Digital transformation and food safety",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 24,
+              "y": 2233.5625
+            },
+            "nested": 0
+          },
+          {
+            "title": "Queen Rice: specialty grains with a story",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 388.5,
+              "y": 2233.5625
+            },
+            "nested": 0
+          }
+        ],
+        "headings": [
+          "Stories from the fields and beyond.",
+          "Thirty years with Vietnamese rice.",
+          "Knowledge rooted in the land."
+        ],
+        "columns": "340.5px 340.5px"
+      },
+      "screenshot": "docs/evidence/visual/insight-02-768.png"
+    },
+    {
+      "width": 390,
+      "data": {
+        "width": 390,
+        "scroll": 375,
+        "cards": [
+          {
+            "title": "Bring Vietnamese rice heritage to the word",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 1271.375
+            },
+            "nested": 0
+          },
+          {
+            "title": "ST25 Ruộng Rươi: a story from Hai Phong",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 1732.421875
+            },
+            "nested": 0
+          },
+          {
+            "title": "Developing the organic rice value chain in Dong Phu",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 2172.46875
+            },
+            "nested": 0
+          },
+          {
+            "title": "Sharing Vietnamese agricultural products in Indonesia",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 2661.015625
+            },
+            "nested": 0
+          },
+          {
+            "title": "Digital transformation and food safety",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 3128.5625
+            },
+            "nested": 0
+          },
+          {
+            "title": "Queen Rice: specialty grains with a story",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 3596.109375
+            },
+            "nested": 0
+          }
+        ],
+        "headings": [
+          "Stories from the fields and beyond.",
+          "Thirty years with Vietnamese rice.",
+          "Knowledge rooted in the land."
+        ],
+        "columns": "339px"
+      },
+      "screenshot": "docs/evidence/visual/insight-02-390.png"
+    },
+    {
+      "width": 320,
+      "data": {
+        "width": 320,
+        "scroll": 305,
+        "cards": [
+          {
+            "title": "Bring Vietnamese rice heritage to the word",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 1399.46875
+            },
+            "nested": 0
+          },
+          {
+            "title": "ST25 Ruộng Rươi: a story from Hai Phong",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 1897.171875
+            },
+            "nested": 0
+          },
+          {
+            "title": "Developing the organic rice value chain in Dong Phu",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 2367.375
+            },
+            "nested": 0
+          },
+          {
+            "title": "Sharing Vietnamese agricultural products in Indonesia",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 2844.078125
+            },
+            "nested": 0
+          },
+          {
+            "title": "Digital transformation and food safety",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 3327.28125
+            },
+            "nested": 0
+          },
+          {
+            "title": "Queen Rice: specialty grains with a story",
+            "cta": "EXPLORE\nComing soon",
+            "rect": {
+              "x": 18,
+              "y": 3776.484375
+            },
+            "nested": 0
+          }
+        ],
+        "headings": [
+          "Stories from the fields and beyond.",
+          "Thirty years with Vietnamese rice.",
+          "Knowledge rooted in the land."
+        ],
+        "columns": "269px"
+      },
+      "screenshot": "docs/evidence/visual/insight-02-320.png"
+    }
+  ]
+}

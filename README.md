@@ -1,8 +1,18 @@
-# Bảo Minh website — Home và Product
+# Bảo Minh website — harness sáu page
 
 Monolith trong repository này dùng Next.js App Router, React, TypeScript strict và Tailwind 4 hiện có. **Home và Product đã QA cấu trúc với placeholder**: [Home acceptance](docs/evidence/home-acceptance.md), [Product acceptance](docs/evidence/product-acceptance.md). PRODUCT-01..04 passing cho route `/products`, Header/hero, hai hồ sơ gạo và năm collections. Ảnh/font/business href vẫn pending; chưa sẵn sàng phát hành.
 
-## Bắt đầu phiên Product
+## Hoàn tất website theo harness hiện có
+
+Ba trang còn lại và QA6page đã có [plan](docs/plans/active/remaining-pages.md), [contracts](docs/remaining-pages-implementation.md), [specs/nguồn](docs/decisions/006-remaining-pages-harness.md), [prompts implementation](docs/prompts/remaining-pages/README.md). Không mở phiên để xây lại harness. PRODUCT-05 đã reverify passing; tiếp theo ORIGINS-01..04 khi được giao, sau đó Partner → Insight → Contact → SITE-01. Ba frame đã lấy context đầy đủ, metadata và PNG sau nâng gói; cả3task -00 đã passing với [evidence/checks](docs/evidence/design-gates-completion.md). UI tiếp tục đúng dependency, không phải triển khai lại harness.
+
+Product footer và HOME-05/06/Product regression đã reverify passing; full check sau harness đạt11/11, source/55ảnh QA giữ nguyên. [Report PRODUCT-05](docs/evidence/product-05.md), [full check mới](docs/evidence/product-05-recheck.json). features.json là trạng thái hiện hành; QA giới hạn cấu trúc placeholder.
+
+## Footer/Rice Origins — kế hoạch trước
+
+Product footer giống Home đã hoàn tất; tiếp theo trang Rice Origins. Đọc [plan hiện hành](docs/plans/active/footer-origins.md), [prompt index](docs/prompts/expansion/README.md), [spec Rice Origins](docs/design/rice-origins.md), [contract](docs/rice-origins-implementation.md), [ADR005](docs/decisions/005-shared-footer-rice-origins.md). Khi được giao tiếp tục [phiên2 ORIGINS-01](docs/prompts/expansion/session-2.md), chỉ chuyển phiên khi dependencies passing. Các prompt harness và [phiên1 PRODUCT-05](docs/prompts/expansion/session-1.md) giữ làm lịch sử; không chạy lại feature đã passing.
+
+## Product trước đây — prompts lịch sử
 
 Đọc [AGENTS](AGENTS.md), [PROGRESS](docs/plans/PROGRESS.md), [features](docs/plans/features.json), [Product plan](docs/plans/active/product.md). Mở chat mới trong chính repository và dán:
 
@@ -24,4 +34,4 @@ Check bao gồm schema/docs, format/lint/types, unit/contracts, production build
 
 ## Git và phạm vi
 
-Tại thời điểm chuyển Product: main có commit 7b6cef2 (base and home page). Kiểm tra Git thực tế mỗi phiên, không áp dụng mô tả “chưa có commit/17 staged” từ lịch sử bootstrap. Không tự stage/commit/push/deploy hoặc sửa .agent. [Home plan hoàn tất](docs/plans/completed/home.md), [ADR Product](docs/decisions/004-product-harness.md), [chỉ mục](docs/index.md).
+Đầu lượt mở footer/Rice Origins: main HEAD 6cbb740 (custom product), working tree sạch trước thay đổi harness. Kiểm tra Git thực tế mỗi phiên, không áp dụng mô tả “chưa có commit/17 staged” từ lịch sử bootstrap. Không tự stage/commit/push/deploy hoặc sửa .agent. [Home plan hoàn tất](docs/plans/completed/home.md), [ADR Product](docs/decisions/004-product-harness.md), [chỉ mục](docs/index.md).

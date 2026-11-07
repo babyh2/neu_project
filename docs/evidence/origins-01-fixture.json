@@ -1,0 +1,198 @@
+{
+  "checked_at": "2026-11-07T00:32:33.829Z",
+  "finished_at": "2026-11-07T00:32:46.667Z",
+  "snapshot": "6c053670f0f55e211db41f3eaa8320d2c9f872e2b18755df5d601f11c0cd2e4e",
+  "backup": "artifacts/origins01/",
+  "restored": {
+    "assets_before": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+    "assets_after": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+    "links_before": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173",
+    "links_after": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173"
+  },
+  "results": [
+    {
+      "state": "true",
+      "width": 1440,
+      "hero": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 545
+      },
+      "artwork": {
+        "x": 0,
+        "y": 413,
+        "width": 1425,
+        "height": 210
+      },
+      "heading": {
+        "x": 187.5,
+        "y": 194.59375,
+        "width": 690,
+        "height": 186.625
+      },
+      "ariaHidden": "true",
+      "img": {
+        "loaded": true,
+        "alt": "",
+        "src": "/assets/qa-origins01.svg"
+      },
+      "placeholder": false,
+      "phone": "0906325885",
+      "disabled": 14,
+      "scroll": 1425,
+      "screenshot": "docs/evidence/visual/origins-01-fixture-true-1440.png",
+      "events": []
+    },
+    {
+      "state": "true",
+      "width": 390,
+      "hero": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 562
+      },
+      "artwork": {
+        "x": 0,
+        "y": 432,
+        "width": 375,
+        "height": 190
+      },
+      "heading": {
+        "x": 18,
+        "y": 158.796875,
+        "width": 339,
+        "height": 154.453125
+      },
+      "ariaHidden": "true",
+      "img": {
+        "loaded": true,
+        "alt": "",
+        "src": "/assets/qa-origins01.svg"
+      },
+      "placeholder": false,
+      "phone": "0906325885",
+      "disabled": 14,
+      "scroll": 375,
+      "screenshot": "docs/evidence/visual/origins-01-fixture-true-390.png",
+      "events": []
+    },
+    {
+      "state": "null",
+      "width": 1440,
+      "hero": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 545
+      },
+      "artwork": {
+        "x": 0,
+        "y": 413,
+        "width": 1425,
+        "height": 210
+      },
+      "heading": {
+        "x": 187.5,
+        "y": 194.59375,
+        "width": 690,
+        "height": 186.625
+      },
+      "ariaHidden": "true",
+      "img": null,
+      "placeholder": true,
+      "disabled": 15,
+      "scroll": 1425,
+      "screenshot": "docs/evidence/visual/origins-01-fixture-null-1440.png",
+      "events": []
+    },
+    {
+      "state": "null",
+      "width": 390,
+      "hero": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 562
+      },
+      "artwork": {
+        "x": 0,
+        "y": 432,
+        "width": 375,
+        "height": 190
+      },
+      "heading": {
+        "x": 18,
+        "y": 158.796875,
+        "width": 339,
+        "height": 154.453125
+      },
+      "ariaHidden": "true",
+      "img": null,
+      "placeholder": true,
+      "disabled": 15,
+      "scroll": 375,
+      "screenshot": "docs/evidence/visual/origins-01-fixture-null-390.png",
+      "events": []
+    },
+    {
+      "state": "error",
+      "width": 1440,
+      "hero": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 545
+      },
+      "artwork": {
+        "x": 0,
+        "y": 413,
+        "width": 1425,
+        "height": 210
+      },
+      "heading": {
+        "x": 187.5,
+        "y": 194.59375,
+        "width": 690,
+        "height": 186.625
+      },
+      "ariaHidden": "true",
+      "img": null,
+      "placeholder": true,
+      "disabled": 15,
+      "scroll": 1425,
+      "screenshot": "docs/evidence/visual/origins-01-fixture-error-1440.png",
+      "events": []
+    },
+    {
+      "state": "error",
+      "width": 390,
+      "hero": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 562
+      },
+      "artwork": {
+        "x": 0,
+        "y": 432,
+        "width": 375,
+        "height": 190
+      },
+      "heading": {
+        "x": 18,
+        "y": 158.796875,
+        "width": 339,
+        "height": 154.453125
+      },
+      "ariaHidden": "true",
+      "img": null,
+      "placeholder": true,
+      "disabled": 15,
+      "scroll": 375,
+      "screenshot": "docs/evidence/visual/origins-01-fixture-error-390.png",
+      "events": []
+    }
+  ]
+}

@@ -81,3 +81,7 @@ Nền nâu full width, title trắng “BAO MINH” giữa với hai nét vàng 
 ## Chưa chốt
 
 Ảnh/font/crop/URL thật; ý nghĩa EN/SE; exact tokens; typo nhãn Flavor; bản mobile; chủ đích cuối trang không footer. Các điểm này không chặn dựng cấu trúc placeholder; chúng chặn khẳng định pixel-perfect hoặc production-ready.
+
+## Supersession: footer ngày 2026-11-07
+
+Các quan sát no-footer ở trên mô tả snapshot cũ 1440×3422. Yêu cầu mới và Figma hiện tại 1440×3851 có footer `2122:799`; [PNG mới](../reference/product-footer-current.png), [XML mới](../reference/product-footer-metadata.xml). Không ghi đè snapshot cũ hoặc lấy những thay đổi collection/artwork khác vào scope. [ADR005](../decisions/005-shared-footer-rice-origins.md) và [contract mới](../rice-origins-implementation.md) thay quy tắc no-footer cho PRODUCT-05: dùng Footer giống Home hiện tại.

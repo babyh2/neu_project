@@ -1,0 +1,1639 @@
+{
+  "checked_at": "2026-11-07T00:54:36.674Z",
+  "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.80",
+    "revision": "@fb096c0011f9d50f0a264a9376420cdea9c421e3",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75.27"
+  },
+  "zoomMethod": "Chrome settingsPrivate.setDefaultZoom(2), CSS viewport 720 at physical 1440 and devicePixelRatio 2 asserted; original default restored",
+  "results": [
+    {
+      "physicalWidth": 1440,
+      "zoom": 1,
+      "width": 1440,
+      "dpr": 1,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "eyebrow": "- WHAT MAKES A PLACE",
+      "h2": "Land shapes the grains.",
+      "intro": "For each growing area, the website should connect verifiable geographic information with the product’s sensory identity.",
+      "sectionRect": {
+        "x": 0,
+        "y": 1554.265625,
+        "width": 1425,
+        "height": 520.171875
+      },
+      "sectionStyle": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(104, 117, 60)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px"
+      },
+      "cards": [
+        {
+          "heading": "Natural conditions",
+          "description": "Document soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "id": "factor-natural-conditions-title",
+          "rect": {
+            "x": 187.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        },
+        {
+          "heading": "Local knowledge",
+          "description": "Show the farmers, cooperative and traditional practices that are part of each growing story",
+          "id": "factor-local-knowledge-title",
+          "rect": {
+            "x": 545.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        },
+        {
+          "heading": "Rice character",
+          "description": "Explain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "id": "factor-rice-character-title",
+          "rect": {
+            "x": 903.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        }
+      ],
+      "contrast": [
+        {
+          "text": "- WHAT MAKES A PLACE",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "lineHeight": "19.6px",
+          "ratio": 5.001934071074135
+        },
+        {
+          "text": "Land shapes the grains.",
+          "color": "rgb(255, 242, 189)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "46px",
+          "fontWeight": "700",
+          "lineHeight": "52.9px",
+          "ratio": 4.451167991563646
+        },
+        {
+          "text": "For each growing area, the website should connect verifiable geographic information with the product’s sensory identity.",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "ratio": 5.001934071074135
+        },
+        {
+          "text": "Natural conditions",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Document soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        },
+        {
+          "text": "Local knowledge",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Show the farmers, cooperative and traditional practices that are part of each growing story",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        },
+        {
+          "text": "Rice character",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Explain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        }
+      ],
+      "overflow": [],
+      "interactive": 0,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Every grain has a place of origin."
+        },
+        {
+          "tag": "H2",
+          "text": "Three stories. Distinctive landscapes."
+        },
+        {
+          "tag": "H3",
+          "text": "Chi Minh - Hai Phong"
+        },
+        {
+          "tag": "H3",
+          "text": "Lao Cai - Dien Bien"
+        },
+        {
+          "tag": "H3",
+          "text": "DONG PHU - HA NOI"
+        },
+        {
+          "tag": "H2",
+          "text": "Land shapes the grains."
+        },
+        {
+          "tag": "H3",
+          "text": "Natural conditions"
+        },
+        {
+          "tag": "H3",
+          "text": "Local knowledge"
+        },
+        {
+          "tag": "H3",
+          "text": "Rice character"
+        }
+      ],
+      "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+      "heroRect": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 545
+      },
+      "regions": "<section class=\"rice-origins-regions\" aria-labelledby=\"origins-regions-title\"><div class=\"page-container\"><div class=\"rice-origins-regions-intro\"><div><p class=\"rice-origins-regions-eyebrow\">- EXPLORE THE MAP</p><h2 id=\"origins-regions-title\">Three stories. Distinctive landscapes.</h2></div><p>Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.</p></div><div class=\"rice-origins-regions-layout\"><span class=\"asset-frame rice-origins-regions-map\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending\"><span>Map image pending</span></span></span><ul class=\"rice-origins-regions-list\"><li><article class=\"rice-origins-region\" aria-labelledby=\"region-hai-phong-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Chi Minh - Hai Phong — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">COASTAL FIELDS</p><h3 id=\"region-hai-phong-title\">Chi Minh - Hai Phong</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->ST25 Ruộng Rươi</p><p>Rice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.</p></div></article></li><li><article class=\"rice-origins-region\" aria-labelledby=\"region-northwest-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Lao Cai - Dien Bien — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">NORTHWEST HIGHLANDS</p><h3 id=\"region-northwest-title\">Lao Cai - Dien Bien</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->Séng Cù Khoáng</p><p>A highland rice story shaped by local varieties and traditional farming practices.</p></div></article></li><li><article class=\"rice-origins-region\" aria-labelledby=\"region-dong-phu-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Dong Phu - Ha Noi — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">ORGANIC GROWING AREA</p><h3 id=\"region-dong-phu-title\">DONG PHU - HA NOI</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->Organic Japonica</p><p>A growing-area collaboration and an organic rice story to document in more detail.</p></div></article></li></ul></div></div></section>",
+      "sections": 3,
+      "previousSection": {
+        "title": "Rice Origins | Bao Minh",
+        "h1": "Every grain has a place of origin.",
+        "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+        "heroRect": {
+          "x": 0,
+          "y": 90,
+          "width": 1425,
+          "height": 545
+        },
+        "heading": "Three stories. Distinctive landscapes.",
+        "intro": "Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.",
+        "cards": [
+          {
+            "id": "region-hai-phong-title",
+            "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+            "rect": {
+              "x": 692.984375,
+              "y": 927.265625,
+              "width": 544.5,
+              "height": 173
+            },
+            "heading": "Chi Minh - Hai Phong"
+          },
+          {
+            "id": "region-northwest-title",
+            "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+            "rect": {
+              "x": 692.984375,
+              "y": 1116.265625,
+              "width": 544.5,
+              "height": 173
+            },
+            "heading": "Lao Cai - Dien Bien"
+          },
+          {
+            "id": "region-dong-phu-title",
+            "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+            "rect": {
+              "x": 692.984375,
+              "y": 1305.265625,
+              "width": 544.5,
+              "height": 173
+            },
+            "heading": "DONG PHU - HA NOI"
+          }
+        ],
+        "map": {
+          "x": 187.5,
+          "y": 927.265625,
+          "width": 473.484375,
+          "height": 424.78125
+        },
+        "images": [
+          {
+            "rect": {
+              "x": 187.5,
+              "y": 927.265625,
+              "width": 473.484375,
+              "height": 424.78125
+            },
+            "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 712.984375,
+              "y": 947.265625,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 712.984375,
+              "y": 1136.265625,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 712.984375,
+              "y": 1325.265625,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+            "loaded": false,
+            "placeholder": true
+          }
+        ],
+        "interactive": 0,
+        "sections": 3,
+        "width": 1440,
+        "clientWidth": 1425,
+        "scrollWidth": 1425,
+        "overflow": [],
+        "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+        "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>"
+      },
+      "screenshot": "docs/evidence/visual/origins-03-1440.png",
+      "sectionScreenshot": "docs/evidence/visual/origins-03-1440-section.png",
+      "events": []
+    },
+    {
+      "physicalWidth": 768,
+      "zoom": 1,
+      "width": 768,
+      "dpr": 1,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "eyebrow": "- WHAT MAKES A PLACE",
+      "h2": "Land shapes the grains.",
+      "intro": "For each growing area, the website should connect verifiable geographic information with the product’s sensory identity.",
+      "sectionRect": {
+        "x": 0,
+        "y": 2076.265625,
+        "width": 753,
+        "height": 883.96875
+      },
+      "sectionStyle": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(104, 117, 60)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px"
+      },
+      "cards": [
+        {
+          "heading": "Natural conditions",
+          "description": "Document soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "id": "factor-natural-conditions-title",
+          "rect": {
+            "x": 24,
+            "y": 2317.84375,
+            "width": 705,
+            "height": 180.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        },
+        {
+          "heading": "Local knowledge",
+          "description": "Show the farmers, cooperative and traditional practices that are part of each growing story",
+          "id": "factor-local-knowledge-title",
+          "rect": {
+            "x": 24,
+            "y": 2522.640625,
+            "width": 705,
+            "height": 156.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        },
+        {
+          "heading": "Rice character",
+          "description": "Explain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "id": "factor-rice-character-title",
+          "rect": {
+            "x": 24,
+            "y": 2703.4375,
+            "width": 705,
+            "height": 180.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        }
+      ],
+      "contrast": [
+        {
+          "text": "- WHAT MAKES A PLACE",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "lineHeight": "19.6px",
+          "ratio": 5.001934071074135
+        },
+        {
+          "text": "Land shapes the grains.",
+          "color": "rgb(255, 242, 189)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "32px",
+          "fontWeight": "700",
+          "lineHeight": "36.8px",
+          "ratio": 4.451167991563646
+        },
+        {
+          "text": "For each growing area, the website should connect verifiable geographic information with the product’s sensory identity.",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "ratio": 5.001934071074135
+        },
+        {
+          "text": "Natural conditions",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Document soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        },
+        {
+          "text": "Local knowledge",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Show the farmers, cooperative and traditional practices that are part of each growing story",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        },
+        {
+          "text": "Rice character",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Explain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        }
+      ],
+      "overflow": [],
+      "interactive": 0,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Every grain has a place of origin."
+        },
+        {
+          "tag": "H2",
+          "text": "Three stories. Distinctive landscapes."
+        },
+        {
+          "tag": "H3",
+          "text": "Chi Minh - Hai Phong"
+        },
+        {
+          "tag": "H3",
+          "text": "Lao Cai - Dien Bien"
+        },
+        {
+          "tag": "H3",
+          "text": "DONG PHU - HA NOI"
+        },
+        {
+          "tag": "H2",
+          "text": "Land shapes the grains."
+        },
+        {
+          "tag": "H3",
+          "text": "Natural conditions"
+        },
+        {
+          "tag": "H3",
+          "text": "Local knowledge"
+        },
+        {
+          "tag": "H3",
+          "text": "Rice character"
+        }
+      ],
+      "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+      "heroRect": {
+        "x": 0,
+        "y": 90,
+        "width": 753,
+        "height": 545
+      },
+      "regions": "<section class=\"rice-origins-regions\" aria-labelledby=\"origins-regions-title\"><div class=\"page-container\"><div class=\"rice-origins-regions-intro\"><div><p class=\"rice-origins-regions-eyebrow\">- EXPLORE THE MAP</p><h2 id=\"origins-regions-title\">Three stories. Distinctive landscapes.</h2></div><p>Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.</p></div><div class=\"rice-origins-regions-layout\"><span class=\"asset-frame rice-origins-regions-map\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending\"><span>Map image pending</span></span></span><ul class=\"rice-origins-regions-list\"><li><article class=\"rice-origins-region\" aria-labelledby=\"region-hai-phong-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Chi Minh - Hai Phong — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">COASTAL FIELDS</p><h3 id=\"region-hai-phong-title\">Chi Minh - Hai Phong</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->ST25 Ruộng Rươi</p><p>Rice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.</p></div></article></li><li><article class=\"rice-origins-region\" aria-labelledby=\"region-northwest-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Lao Cai - Dien Bien — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">NORTHWEST HIGHLANDS</p><h3 id=\"region-northwest-title\">Lao Cai - Dien Bien</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->Séng Cù Khoáng</p><p>A highland rice story shaped by local varieties and traditional farming practices.</p></div></article></li><li><article class=\"rice-origins-region\" aria-labelledby=\"region-dong-phu-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Dong Phu - Ha Noi — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">ORGANIC GROWING AREA</p><h3 id=\"region-dong-phu-title\">DONG PHU - HA NOI</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->Organic Japonica</p><p>A growing-area collaboration and an organic rice story to document in more detail.</p></div></article></li></ul></div></div></section>",
+      "sections": 3,
+      "previousSection": {
+        "title": "Rice Origins | Bao Minh",
+        "h1": "Every grain has a place of origin.",
+        "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+        "heroRect": {
+          "x": 0,
+          "y": 90,
+          "width": 753,
+          "height": 545
+        },
+        "heading": "Three stories. Distinctive landscapes.",
+        "intro": "Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.",
+        "cards": [
+          {
+            "id": "region-hai-phong-title",
+            "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+            "rect": {
+              "x": 24,
+              "y": 1449.265625,
+              "width": 705,
+              "height": 173
+            },
+            "heading": "Chi Minh - Hai Phong"
+          },
+          {
+            "id": "region-northwest-title",
+            "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+            "rect": {
+              "x": 24,
+              "y": 1638.265625,
+              "width": 705,
+              "height": 173
+            },
+            "heading": "Lao Cai - Dien Bien"
+          },
+          {
+            "id": "region-dong-phu-title",
+            "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+            "rect": {
+              "x": 24,
+              "y": 1827.265625,
+              "width": 705,
+              "height": 173
+            },
+            "heading": "DONG PHU - HA NOI"
+          }
+        ],
+        "map": {
+          "x": 76.5,
+          "y": 878.984375,
+          "width": 600,
+          "height": 538.28125
+        },
+        "images": [
+          {
+            "rect": {
+              "x": 76.5,
+              "y": 878.984375,
+              "width": 600,
+              "height": 538.28125
+            },
+            "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 44,
+              "y": 1469.265625,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 44,
+              "y": 1658.265625,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 44,
+              "y": 1847.265625,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+            "loaded": false,
+            "placeholder": true
+          }
+        ],
+        "interactive": 0,
+        "sections": 3,
+        "width": 768,
+        "clientWidth": 753,
+        "scrollWidth": 753,
+        "overflow": [],
+        "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+        "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>"
+      },
+      "screenshot": "docs/evidence/visual/origins-03-768.png",
+      "sectionScreenshot": "docs/evidence/visual/origins-03-768-section.png",
+      "events": []
+    },
+    {
+      "physicalWidth": 390,
+      "zoom": 1,
+      "width": 390,
+      "dpr": 1,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "eyebrow": "- WHAT MAKES A PLACE",
+      "h2": "Land shapes the grains.",
+      "intro": "For each growing area, the website should connect verifiable geographic information with the product’s sensory identity.",
+      "sectionRect": {
+        "x": 0,
+        "y": 2363.265625,
+        "width": 375,
+        "height": 994.359375
+      },
+      "sectionStyle": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(104, 117, 60)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px"
+      },
+      "cards": [
+        {
+          "heading": "Natural conditions",
+          "description": "Document soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "id": "factor-natural-conditions-title",
+          "rect": {
+            "x": 18,
+            "y": 2647.234375,
+            "width": 339,
+            "height": 204.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        },
+        {
+          "heading": "Local knowledge",
+          "description": "Show the farmers, cooperative and traditional practices that are part of each growing story",
+          "id": "factor-local-knowledge-title",
+          "rect": {
+            "x": 18,
+            "y": 2876.03125,
+            "width": 339,
+            "height": 204.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        },
+        {
+          "heading": "Rice character",
+          "description": "Explain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "id": "factor-rice-character-title",
+          "rect": {
+            "x": 18,
+            "y": 3104.828125,
+            "width": 339,
+            "height": 204.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        }
+      ],
+      "contrast": [
+        {
+          "text": "- WHAT MAKES A PLACE",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "lineHeight": "19.6px",
+          "ratio": 5.001934071074135
+        },
+        {
+          "text": "Land shapes the grains.",
+          "color": "rgb(255, 242, 189)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "32px",
+          "fontWeight": "700",
+          "lineHeight": "36.8px",
+          "ratio": 4.451167991563646
+        },
+        {
+          "text": "For each growing area, the website should connect verifiable geographic information with the product’s sensory identity.",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "ratio": 5.001934071074135
+        },
+        {
+          "text": "Natural conditions",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Document soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        },
+        {
+          "text": "Local knowledge",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Show the farmers, cooperative and traditional practices that are part of each growing story",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        },
+        {
+          "text": "Rice character",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Explain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        }
+      ],
+      "overflow": [],
+      "interactive": 0,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Every grain has a place of origin."
+        },
+        {
+          "tag": "H2",
+          "text": "Three stories. Distinctive landscapes."
+        },
+        {
+          "tag": "H3",
+          "text": "Chi Minh - Hai Phong"
+        },
+        {
+          "tag": "H3",
+          "text": "Lao Cai - Dien Bien"
+        },
+        {
+          "tag": "H3",
+          "text": "DONG PHU - HA NOI"
+        },
+        {
+          "tag": "H2",
+          "text": "Land shapes the grains."
+        },
+        {
+          "tag": "H3",
+          "text": "Natural conditions"
+        },
+        {
+          "tag": "H3",
+          "text": "Local knowledge"
+        },
+        {
+          "tag": "H3",
+          "text": "Rice character"
+        }
+      ],
+      "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+      "heroRect": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 562
+      },
+      "regions": "<section class=\"rice-origins-regions\" aria-labelledby=\"origins-regions-title\"><div class=\"page-container\"><div class=\"rice-origins-regions-intro\"><div><p class=\"rice-origins-regions-eyebrow\">- EXPLORE THE MAP</p><h2 id=\"origins-regions-title\">Three stories. Distinctive landscapes.</h2></div><p>Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.</p></div><div class=\"rice-origins-regions-layout\"><span class=\"asset-frame rice-origins-regions-map\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending\"><span>Map image pending</span></span></span><ul class=\"rice-origins-regions-list\"><li><article class=\"rice-origins-region\" aria-labelledby=\"region-hai-phong-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Chi Minh - Hai Phong — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">COASTAL FIELDS</p><h3 id=\"region-hai-phong-title\">Chi Minh - Hai Phong</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->ST25 Ruộng Rươi</p><p>Rice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.</p></div></article></li><li><article class=\"rice-origins-region\" aria-labelledby=\"region-northwest-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Lao Cai - Dien Bien — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">NORTHWEST HIGHLANDS</p><h3 id=\"region-northwest-title\">Lao Cai - Dien Bien</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->Séng Cù Khoáng</p><p>A highland rice story shaped by local varieties and traditional farming practices.</p></div></article></li><li><article class=\"rice-origins-region\" aria-labelledby=\"region-dong-phu-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Dong Phu - Ha Noi — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">ORGANIC GROWING AREA</p><h3 id=\"region-dong-phu-title\">DONG PHU - HA NOI</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->Organic Japonica</p><p>A growing-area collaboration and an organic rice story to document in more detail.</p></div></article></li></ul></div></div></section>",
+      "sections": 3,
+      "previousSection": {
+        "title": "Rice Origins | Bao Minh",
+        "h1": "Every grain has a place of origin.",
+        "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+        "heroRect": {
+          "x": 0,
+          "y": 72,
+          "width": 375,
+          "height": 562
+        },
+        "heading": "Three stories. Distinctive landscapes.",
+        "intro": "Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.",
+        "cards": [
+          {
+            "id": "region-hai-phong-title",
+            "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+            "rect": {
+              "x": 18,
+              "y": 1306.484375,
+              "width": 339,
+              "height": 325.59375
+            },
+            "heading": "Chi Minh - Hai Phong"
+          },
+          {
+            "id": "region-northwest-title",
+            "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+            "rect": {
+              "x": 18,
+              "y": 1648.078125,
+              "width": 339,
+              "height": 325.59375
+            },
+            "heading": "Lao Cai - Dien Bien"
+          },
+          {
+            "id": "region-dong-phu-title",
+            "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+            "rect": {
+              "x": 18,
+              "y": 1989.671875,
+              "width": 339,
+              "height": 325.59375
+            },
+            "heading": "DONG PHU - HA NOI"
+          }
+        ],
+        "map": {
+          "x": 18,
+          "y": 970.359375,
+          "width": 339,
+          "height": 304.125
+        },
+        "images": [
+          {
+            "rect": {
+              "x": 18,
+              "y": 970.359375,
+              "width": 339,
+              "height": 304.125
+            },
+            "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 38,
+              "y": 1326.484375,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 38,
+              "y": 1668.078125,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 38,
+              "y": 2009.671875,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+            "loaded": false,
+            "placeholder": true
+          }
+        ],
+        "interactive": 0,
+        "sections": 3,
+        "width": 390,
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "overflow": [],
+        "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+        "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>"
+      },
+      "screenshot": "docs/evidence/visual/origins-03-390.png",
+      "sectionScreenshot": "docs/evidence/visual/origins-03-390-section.png",
+      "events": []
+    },
+    {
+      "physicalWidth": 320,
+      "zoom": 1,
+      "width": 320,
+      "dpr": 1,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "eyebrow": "- WHAT MAKES A PLACE",
+      "h2": "Land shapes the grains.",
+      "intro": "For each growing area, the website should connect verifiable geographic information with the product’s sensory identity.",
+      "sectionRect": {
+        "x": 0,
+        "y": 2444.25,
+        "width": 305,
+        "height": 1096.75
+      },
+      "sectionStyle": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(104, 117, 60)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px"
+      },
+      "cards": [
+        {
+          "heading": "Natural conditions",
+          "description": "Document soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "id": "factor-natural-conditions-title",
+          "rect": {
+            "x": 18,
+            "y": 2753.8125,
+            "width": 269,
+            "height": 257.59375
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        },
+        {
+          "heading": "Local knowledge",
+          "description": "Show the farmers, cooperative and traditional practices that are part of each growing story",
+          "id": "factor-local-knowledge-title",
+          "rect": {
+            "x": 18,
+            "y": 3035.40625,
+            "width": 269,
+            "height": 204.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        },
+        {
+          "heading": "Rice character",
+          "description": "Explain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "id": "factor-rice-character-title",
+          "rect": {
+            "x": 18,
+            "y": 3264.203125,
+            "width": 269,
+            "height": 228.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        }
+      ],
+      "contrast": [
+        {
+          "text": "- WHAT MAKES A PLACE",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "lineHeight": "19.6px",
+          "ratio": 5.001934071074135
+        },
+        {
+          "text": "Land shapes the grains.",
+          "color": "rgb(255, 242, 189)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "32px",
+          "fontWeight": "700",
+          "lineHeight": "36.8px",
+          "ratio": 4.451167991563646
+        },
+        {
+          "text": "For each growing area, the website should connect verifiable geographic information with the product’s sensory identity.",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "ratio": 5.001934071074135
+        },
+        {
+          "text": "Natural conditions",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Document soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        },
+        {
+          "text": "Local knowledge",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Show the farmers, cooperative and traditional practices that are part of each growing story",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        },
+        {
+          "text": "Rice character",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Explain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        }
+      ],
+      "overflow": [],
+      "interactive": 0,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Every grain has a place of origin."
+        },
+        {
+          "tag": "H2",
+          "text": "Three stories. Distinctive landscapes."
+        },
+        {
+          "tag": "H3",
+          "text": "Chi Minh - Hai Phong"
+        },
+        {
+          "tag": "H3",
+          "text": "Lao Cai - Dien Bien"
+        },
+        {
+          "tag": "H3",
+          "text": "DONG PHU - HA NOI"
+        },
+        {
+          "tag": "H2",
+          "text": "Land shapes the grains."
+        },
+        {
+          "tag": "H3",
+          "text": "Natural conditions"
+        },
+        {
+          "tag": "H3",
+          "text": "Local knowledge"
+        },
+        {
+          "tag": "H3",
+          "text": "Rice character"
+        }
+      ],
+      "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+      "heroRect": {
+        "x": 0,
+        "y": 72,
+        "width": 305,
+        "height": 562
+      },
+      "regions": "<section class=\"rice-origins-regions\" aria-labelledby=\"origins-regions-title\"><div class=\"page-container\"><div class=\"rice-origins-regions-intro\"><div><p class=\"rice-origins-regions-eyebrow\">- EXPLORE THE MAP</p><h2 id=\"origins-regions-title\">Three stories. Distinctive landscapes.</h2></div><p>Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.</p></div><div class=\"rice-origins-regions-layout\"><span class=\"asset-frame rice-origins-regions-map\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending\"><span>Map image pending</span></span></span><ul class=\"rice-origins-regions-list\"><li><article class=\"rice-origins-region\" aria-labelledby=\"region-hai-phong-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Chi Minh - Hai Phong — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">COASTAL FIELDS</p><h3 id=\"region-hai-phong-title\">Chi Minh - Hai Phong</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->ST25 Ruộng Rươi</p><p>Rice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.</p></div></article></li><li><article class=\"rice-origins-region\" aria-labelledby=\"region-northwest-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Lao Cai - Dien Bien — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">NORTHWEST HIGHLANDS</p><h3 id=\"region-northwest-title\">Lao Cai - Dien Bien</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->Séng Cù Khoáng</p><p>A highland rice story shaped by local varieties and traditional farming practices.</p></div></article></li><li><article class=\"rice-origins-region\" aria-labelledby=\"region-dong-phu-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Dong Phu - Ha Noi — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">ORGANIC GROWING AREA</p><h3 id=\"region-dong-phu-title\">DONG PHU - HA NOI</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->Organic Japonica</p><p>A growing-area collaboration and an organic rice story to document in more detail.</p></div></article></li></ul></div></div></section>",
+      "sections": 3,
+      "previousSection": {
+        "title": "Rice Origins | Bao Minh",
+        "h1": "Every grain has a place of origin.",
+        "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+        "heroRect": {
+          "x": 0,
+          "y": 72,
+          "width": 305,
+          "height": 562
+        },
+        "heading": "Three stories. Distinctive landscapes.",
+        "intro": "Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.",
+        "cards": [
+          {
+            "id": "region-hai-phong-title",
+            "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+            "rect": {
+              "x": 18,
+              "y": 1269.28125,
+              "width": 269,
+              "height": 374.1875
+            },
+            "heading": "Chi Minh - Hai Phong"
+          },
+          {
+            "id": "region-northwest-title",
+            "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+            "rect": {
+              "x": 18,
+              "y": 1659.46875,
+              "width": 269,
+              "height": 346.59375
+            },
+            "heading": "Lao Cai - Dien Bien"
+          },
+          {
+            "id": "region-dong-phu-title",
+            "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+            "rect": {
+              "x": 18,
+              "y": 2022.0625,
+              "width": 269,
+              "height": 374.1875
+            },
+            "heading": "DONG PHU - HA NOI"
+          }
+        ],
+        "map": {
+          "x": 18,
+          "y": 995.953125,
+          "width": 269,
+          "height": 241.328125
+        },
+        "images": [
+          {
+            "rect": {
+              "x": 18,
+              "y": 995.953125,
+              "width": 269,
+              "height": 241.328125
+            },
+            "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 38,
+              "y": 1289.28125,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 38,
+              "y": 1679.46875,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 38,
+              "y": 2042.0625,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+            "loaded": false,
+            "placeholder": true
+          }
+        ],
+        "interactive": 0,
+        "sections": 3,
+        "width": 320,
+        "clientWidth": 305,
+        "scrollWidth": 305,
+        "overflow": [],
+        "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+        "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>"
+      },
+      "screenshot": "docs/evidence/visual/origins-03-320.png",
+      "sectionScreenshot": "docs/evidence/visual/origins-03-320-section.png",
+      "events": []
+    },
+    {
+      "physicalWidth": 1440,
+      "zoom": 2,
+      "width": 720,
+      "dpr": 2,
+      "clientWidth": 712,
+      "scrollWidth": 712,
+      "eyebrow": "- WHAT MAKES A PLACE",
+      "h2": "Land shapes the grains.",
+      "intro": "For each growing area, the website should connect verifiable geographic information with the product’s sensory identity.",
+      "sectionRect": {
+        "x": 0,
+        "y": 2076.2734375,
+        "width": 712.5,
+        "height": 907.96875
+      },
+      "sectionStyle": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(104, 117, 60)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px"
+      },
+      "cards": [
+        {
+          "heading": "Natural conditions",
+          "description": "Document soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "id": "factor-natural-conditions-title",
+          "rect": {
+            "x": 24,
+            "y": 2317.8515625,
+            "width": 664.5,
+            "height": 180.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        },
+        {
+          "heading": "Local knowledge",
+          "description": "Show the farmers, cooperative and traditional practices that are part of each growing story",
+          "id": "factor-local-knowledge-title",
+          "rect": {
+            "x": 24,
+            "y": 2522.6484375,
+            "width": 664.5,
+            "height": 180.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        },
+        {
+          "heading": "Rice character",
+          "description": "Explain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "id": "factor-rice-character-title",
+          "rect": {
+            "x": 24,
+            "y": 2727.4453125,
+            "width": 664.5,
+            "height": 180.796875
+          },
+          "style": {
+            "color": "rgb(81, 55, 31)",
+            "background": "rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          }
+        }
+      ],
+      "contrast": [
+        {
+          "text": "- WHAT MAKES A PLACE",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "lineHeight": "19.6px",
+          "ratio": 5.001934071074135
+        },
+        {
+          "text": "Land shapes the grains.",
+          "color": "rgb(255, 242, 189)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "32px",
+          "fontWeight": "700",
+          "lineHeight": "36.8px",
+          "ratio": 4.451167991563646
+        },
+        {
+          "text": "For each growing area, the website should connect verifiable geographic information with the product’s sensory identity.",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(104, 117, 60)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "ratio": 5.001934071074135
+        },
+        {
+          "text": "Natural conditions",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Document soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        },
+        {
+          "text": "Local knowledge",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Show the farmers, cooperative and traditional practices that are part of each growing story",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        },
+        {
+          "text": "Rice character",
+          "color": "rgb(134, 86, 0)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28.8px",
+          "ratio": 6.278436292893911
+        },
+        {
+          "text": "Explain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "color": "rgb(81, 55, 31)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "ratio": 10.959606382657846
+        }
+      ],
+      "overflow": [],
+      "interactive": 0,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Every grain has a place of origin."
+        },
+        {
+          "tag": "H2",
+          "text": "Three stories. Distinctive landscapes."
+        },
+        {
+          "tag": "H3",
+          "text": "Chi Minh - Hai Phong"
+        },
+        {
+          "tag": "H3",
+          "text": "Lao Cai - Dien Bien"
+        },
+        {
+          "tag": "H3",
+          "text": "DONG PHU - HA NOI"
+        },
+        {
+          "tag": "H2",
+          "text": "Land shapes the grains."
+        },
+        {
+          "tag": "H3",
+          "text": "Natural conditions"
+        },
+        {
+          "tag": "H3",
+          "text": "Local knowledge"
+        },
+        {
+          "tag": "H3",
+          "text": "Rice character"
+        }
+      ],
+      "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+      "heroRect": {
+        "x": 0,
+        "y": 90,
+        "width": 712.5,
+        "height": 545
+      },
+      "regions": "<section class=\"rice-origins-regions\" aria-labelledby=\"origins-regions-title\"><div class=\"page-container\"><div class=\"rice-origins-regions-intro\"><div><p class=\"rice-origins-regions-eyebrow\">- EXPLORE THE MAP</p><h2 id=\"origins-regions-title\">Three stories. Distinctive landscapes.</h2></div><p>Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.</p></div><div class=\"rice-origins-regions-layout\"><span class=\"asset-frame rice-origins-regions-map\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending\"><span>Map image pending</span></span></span><ul class=\"rice-origins-regions-list\"><li><article class=\"rice-origins-region\" aria-labelledby=\"region-hai-phong-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Chi Minh - Hai Phong — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">COASTAL FIELDS</p><h3 id=\"region-hai-phong-title\">Chi Minh - Hai Phong</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->ST25 Ruộng Rươi</p><p>Rice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.</p></div></article></li><li><article class=\"rice-origins-region\" aria-labelledby=\"region-northwest-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Lao Cai - Dien Bien — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">NORTHWEST HIGHLANDS</p><h3 id=\"region-northwest-title\">Lao Cai - Dien Bien</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->Séng Cù Khoáng</p><p>A highland rice story shaped by local varieties and traditional farming practices.</p></div></article></li><li><article class=\"rice-origins-region\" aria-labelledby=\"region-dong-phu-title\"><span class=\"asset-frame rice-origins-region-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Rice growing area in Dong Phu - Ha Noi — Image pending\"><span>Image pending</span></span></span><div class=\"rice-origins-region-copy\"><p class=\"rice-origins-region-category\">ORGANIC GROWING AREA</p><h3 id=\"region-dong-phu-title\">DONG PHU - HA NOI</h3><p class=\"rice-origins-region-rice\"><strong>Featured rice:</strong> <!-- -->Organic Japonica</p><p>A growing-area collaboration and an organic rice story to document in more detail.</p></div></article></li></ul></div></div></section>",
+      "sections": 3,
+      "previousSection": {
+        "title": "Rice Origins | Bao Minh",
+        "h1": "Every grain has a place of origin.",
+        "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+        "heroRect": {
+          "x": 0,
+          "y": 90,
+          "width": 712.5,
+          "height": 545
+        },
+        "heading": "Three stories. Distinctive landscapes.",
+        "intro": "Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.",
+        "cards": [
+          {
+            "id": "region-hai-phong-title",
+            "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+            "rect": {
+              "x": 24,
+              "y": 1449.2734375,
+              "width": 664.5,
+              "height": 173
+            },
+            "heading": "Chi Minh - Hai Phong"
+          },
+          {
+            "id": "region-northwest-title",
+            "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+            "rect": {
+              "x": 24,
+              "y": 1638.2734375,
+              "width": 664.5,
+              "height": 173
+            },
+            "heading": "Lao Cai - Dien Bien"
+          },
+          {
+            "id": "region-dong-phu-title",
+            "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+            "rect": {
+              "x": 24,
+              "y": 1827.2734375,
+              "width": 664.5,
+              "height": 173
+            },
+            "heading": "DONG PHU - HA NOI"
+          }
+        ],
+        "map": {
+          "x": 56.25,
+          "y": 878.984375,
+          "width": 600,
+          "height": 538.2890625
+        },
+        "images": [
+          {
+            "rect": {
+              "x": 56.25,
+              "y": 878.984375,
+              "width": 600,
+              "height": 538.2890625
+            },
+            "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 44,
+              "y": 1469.2734375,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 44,
+              "y": 1658.2734375,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+            "loaded": false,
+            "placeholder": true
+          },
+          {
+            "rect": {
+              "x": 44,
+              "y": 1847.2734375,
+              "width": 135,
+              "height": 133
+            },
+            "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+            "loaded": false,
+            "placeholder": true
+          }
+        ],
+        "interactive": 0,
+        "sections": 3,
+        "width": 720,
+        "clientWidth": 712,
+        "scrollWidth": 712,
+        "overflow": [],
+        "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+        "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>"
+      },
+      "screenshot": "docs/evidence/visual/origins-03-1440-zoom200.png",
+      "sectionScreenshot": "docs/evidence/visual/origins-03-1440-zoom200-section.png",
+      "events": []
+    }
+  ]
+}

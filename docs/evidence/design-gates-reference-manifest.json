@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-11-07T00:24:35.625Z",
+  "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+  "file_key": "DIheyYC86d4X7oJ9LxJWrt",
+  "references": [
+    {
+      "name": "partner",
+      "node_id": "2004:100",
+      "path": "docs/reference/partner-current.png",
+      "width": 1440,
+      "height": 4137,
+      "sha256": "0a2c033cbb5da636ec62590543b202de0f5b728ec540df40ad787be7fc22fa6c",
+      "bytes": 3889875,
+      "context_nodes": 156,
+      "context_sparse": false,
+      "visual_review": "Context screenshot and downloaded native PNG opened and visually compared by current agent. No browser UI implementation QA claim."
+    },
+    {
+      "name": "insight",
+      "node_id": "2004:113",
+      "path": "docs/reference/insight-current.png",
+      "width": 1440,
+      "height": 2749,
+      "sha256": "703fa7f8ae115cf479bbb696e38fbb033a50934bf2f4b29a27b8f3da8de824a5",
+      "bytes": 4307958,
+      "context_nodes": 108,
+      "context_sparse": false,
+      "visual_review": "Context screenshot and downloaded native PNG opened and visually compared by current agent. No browser UI implementation QA claim."
+    },
+    {
+      "name": "contact",
+      "node_id": "2004:78",
+      "path": "docs/reference/contact-current.png",
+      "width": 1440,
+      "height": 1651,
+      "sha256": "3967362e6e0b9b2fc699a6ea656358fbac2f6d479fd7f45d922a7d3ad0636ec4",
+      "bytes": 1039191,
+      "context_nodes": 60,
+      "context_sparse": false,
+      "visual_review": "Context screenshot and downloaded native PNG opened and visually compared by current agent. No browser UI implementation QA claim."
+    }
+  ],
+  "asset_policy": "Only reference PNGs and sanitized prototype context stored; business assets/fonts still supplied by owner. No temporary URLs or screenshots in app."
+}

@@ -1,0 +1,135 @@
+{
+  "started_at": "2026-11-06T23:47:36.118Z",
+  "checked_at": "2026-11-06T23:47:42.703Z",
+  "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+  "results": [
+    {
+      "path": "/",
+      "width": 1440,
+      "footerFocus": [
+        {
+          "tag": "A",
+          "text": "Image pendingBAO MINH",
+          "footer": true,
+          "disabled": null,
+          "href": "/",
+          "outline": "solid",
+          "outlineWidth": "3px",
+          "visible": true,
+          "html": "<a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a>"
+        }
+      ],
+      "nullStates": {
+        "anchors": 1,
+        "pending": 15,
+        "current": [
+          "HOME"
+        ]
+      },
+      "menu": null
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "footerFocus": [
+        {
+          "tag": "A",
+          "text": "Image pendingBAO MINH",
+          "footer": true,
+          "disabled": null,
+          "href": "/",
+          "outline": "solid",
+          "outlineWidth": "3px",
+          "visible": true,
+          "html": "<a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a>"
+        }
+      ],
+      "nullStates": {
+        "anchors": 1,
+        "pending": 15,
+        "current": [
+          "HOME"
+        ]
+      },
+      "menu": {
+        "open": {
+          "expanded": "true",
+          "nav": true,
+          "current": [
+            "HOME"
+          ]
+        },
+        "closed": "false"
+      }
+    },
+    {
+      "path": "/products",
+      "width": 1440,
+      "footerFocus": [
+        {
+          "tag": "A",
+          "text": "Image pendingBAO MINH",
+          "footer": true,
+          "disabled": null,
+          "href": "/",
+          "outline": "solid",
+          "outlineWidth": "3px",
+          "visible": true,
+          "html": "<a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a>"
+        }
+      ],
+      "nullStates": {
+        "anchors": 1,
+        "pending": 15,
+        "current": [
+          "PRODUCTComing soon"
+        ]
+      },
+      "menu": null
+    },
+    {
+      "path": "/products",
+      "width": 390,
+      "footerFocus": [
+        {
+          "tag": "A",
+          "text": "Image pendingBAO MINH",
+          "footer": true,
+          "disabled": null,
+          "href": "/",
+          "outline": "solid",
+          "outlineWidth": "3px",
+          "visible": true,
+          "html": "<a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a>"
+        }
+      ],
+      "nullStates": {
+        "anchors": 1,
+        "pending": 15,
+        "current": [
+          "PRODUCTComing soon"
+        ]
+      },
+      "menu": {
+        "open": {
+          "expanded": "true",
+          "nav": true,
+          "current": [
+            "PRODUCTComing soon"
+          ]
+        },
+        "closed": "false"
+      }
+    }
+  ],
+  "restored": {
+    "assets": {
+      "before": "afdea17fd00c8f8010568d1df980cbdea55f86e4c99b5b9295fb1349e8a1e553",
+      "after": "afdea17fd00c8f8010568d1df980cbdea55f86e4c99b5b9295fb1349e8a1e553"
+    },
+    "links": {
+      "before": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173",
+      "after": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173"
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "checked_at": "2026-11-07T01:14:20.138Z",
+  "head": "6cbb740a7e9d7da2cfeece3af74495344179c30a",
+  "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+  "feature": "PARTNER-00",
+  "result": "passing design-reference audit; no UI acceptance",
+  "runtime": {
+    "node": "24.22.2",
+    "npm": "11.19.1"
+  },
+  "references": [
+    {
+      "path": "docs/reference/partner-current.png",
+      "sha256": "0a2c033cbb5da636ec62590543b202de0f5b728ec540df40ad787be7fc22fa6c"
+    },
+    {
+      "path": "docs/reference/partner-metadata.xml",
+      "sha256": "4a00b5ea94838feee471363ea7ea254e4f1f333d99f5878310f01d481c07b0eb"
+    },
+    {
+      "path": "docs/reference/partner-design-context.txt",
+      "sha256": "30e0821451f3b3a89c175a6ea5d6016ad732d1df08e913d958280f02a0486fe7"
+    },
+    {
+      "path": "docs/design/partner.md",
+      "sha256": "47af08dbb6547202e20afb6f1ae3ea4580f1f966f4c8eee80f076b7b4b15f6dd"
+    },
+    {
+      "path": "docs/remaining-pages-implementation.md",
+      "sha256": "c05ca15f02afe0e631abfad493572854f68ac7fd40840bda83b1fbac12b09321"
+    }
+  ],
+  "png": {
+    "width": 1440,
+    "height": 4137,
+    "bytes": 3889875,
+    "manifest_hash_matches": true,
+    "opened_with": "view_image; entire image reviewed at tool display scale"
+  },
+  "context": {
+    "unique_node_ids": 156,
+    "sparse": false,
+    "source": "existing sanitized context; no new Figma call"
+  },
+  "criteria": {
+    "context_screenshot": "Existing original evidence retained; local PNG reopened and context/XML/spec compared.",
+    "spec_contract": "Copy/layout/colors/artwork/interactions/mobile assumptions and layer mapping retained; no new design or business resource.",
+    "report_no_ui": "Audit/check/preservation recorded; no UI changes; quota resolved in original evidence."
+  },
+  "commands": [
+    {
+      "command": "npm run doctor",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run check-fast",
+      "exit_code": 0,
+      "report": "docs/evidence/partner-00-reaudit-baseline.json"
+    },
+    {
+      "command": "python .../search.py \"inline validation field errors\" --domain ux",
+      "exit_code": 1,
+      "note": "python command unavailable; retried using py -3"
+    },
+    {
+      "command": "py -3 .../search.py \"inline validation field errors\" --domain ux",
+      "exit_code": 0,
+      "note": "Verified Forms Error Placement match; no design/token change"
+    },
+    {
+      "command": "initial node --input-type=module -e capture",
+      "exit_code": 1,
+      "note": "PowerShell stripped quotes; corrected with file script before documentation edits"
+    },
+    {
+      "command": "npm run check (first attempt)",
+      "exit_code": 1,
+      "report": "docs/evidence/partner-00-reaudit-check-initial.json",
+      "reason": "Docs link pointed to not-yet-created audit check file; destination created before rerun. Other ten steps passed."
+    },
+    {
+      "command": "npm run check (final)",
+      "exit_code": 0,
+      "report": "docs/evidence/partner-00-reaudit-check.json",
+      "steps": 11
+    }
+  ],
+  "browser": {
+    "performed": false,
+    "reason": "Design-reference gate only; Partner UI unimplemented. Product browser acceptance remains in PARTNER-01..04."
+  },
+  "fixtures": {
+    "performed": false,
+    "reason": "No registry changes; preservation verifies assets.ts/links.ts hashes."
+  },
+  "preservation": {
+    "baseline_taken_at": "2026-11-07T01:13:17.768Z",
+    "baseline_scope": "After doctor/check-fast, before documentation edits; initial fast-check report refreshed by check-fast before capture. Full-check original backed up and restored byte-for-byte.",
+    "head_unchanged": true,
+    "index_sha256_before": "235e4cac0ef9143571ab436701bac3ce5c7a48431f7abede8de5ab3e4a8a9f3d",
+    "index_sha256_after": "235e4cac0ef9143571ab436701bac3ce5c7a48431f7abede8de5ab3e4a8a9f3d",
+    "index_unchanged": true,
+    "snapshot_before": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+    "snapshot_after": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+    "changed_existing_paths": [
+      "docs/evidence/partner-00.md",
+      "docs/plans/features.json",
+      "docs/plans/PROGRESS.md"
+    ],
+    "unexpected_changed_paths": [],
+    "unrelated_feature_records_unchanged": true,
+    "source_public_config_dependency_reference_files_unchanged": true,
+    "registry_hashes": [
+      {
+        "path": "src/content/assets.ts",
+        "before": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+        "after": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6"
+      },
+      {
+        "path": "src/content/links.ts",
+        "before": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173",
+        "after": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173"
+      }
+    ],
+    "full_check_original_restored": true,
+    "new_files": [
+      "docs/evidence/partner-00-reaudit.json",
+      "docs/evidence/partner-00-reaudit-baseline.json",
+      "docs/evidence/partner-00-reaudit-check-initial.json",
+      "docs/evidence/partner-00-reaudit-check.json"
+    ]
+  },
+  "next": {
+    "feature": "PARTNER-01",
+    "status": "not_started",
+    "depends_on": [
+      "PARTNER-00",
+      "ORIGINS-04"
+    ],
+    "action": "Only begin when assigned; read docs/prompts/remaining-pages/partner-01.md and bundled Next guides before code."
+  },
+  "completed_at": "2026-11-07T01:15:20.986Z"
+}

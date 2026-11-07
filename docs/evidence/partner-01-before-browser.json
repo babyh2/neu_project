@@ -1,0 +1,518 @@
+{
+  "checked_at": "2026-11-07T01:18:18.299Z",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.80",
+    "revision": "@fb096c0011f9d50f0a264a9376420cdea9c421e3",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75.27"
+  },
+  "results": [
+    {
+      "path": "/",
+      "width": 1440,
+      "screenshot": "docs/evidence/visual/partner-01-before-home-1440.png",
+      "title": "Bao Minh — Vietnamese rice",
+      "url": "http://localhost:3101/",
+      "scrollWidth": 1425,
+      "headerRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 90
+      },
+      "mainRect": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 4472.3125
+      },
+      "footerRect": {
+        "x": 0,
+        "y": 4562.3125,
+        "width": 1425,
+        "height": 488.890625
+      },
+      "h1": [
+        "The story of Vietnamese rice,"
+      ],
+      "sections": 7,
+      "images": [],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "The story of Vietnamese rice,"
+        },
+        {
+          "tag": "H2",
+          "text": "More than rice.A sense of place"
+        },
+        {
+          "tag": "H2",
+          "text": "Grains with a story to tell."
+        },
+        {
+          "tag": "H2",
+          "text": "Every grain has a place."
+        },
+        {
+          "tag": "H2",
+          "text": "Bring Vietnamese rice to your market."
+        },
+        {
+          "tag": "H2",
+          "text": "Stories worth sharing"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "CERTIFICATION"
+        }
+      ],
+      "current": [
+        {
+          "text": "HOME",
+          "current": "page"
+        }
+      ],
+      "headerHash": "b1c01e3675fa1ffe861f13a136fed74b9248abdd5c87592be848cccaa50bd6dd",
+      "mainHash": "88460288164cb0c0ff68799473084dc1249a7edfb7f994c8d46ae41d4ae1e1e3",
+      "footerHash": "f4797716c62e113db4e3da45711c820b09a648d4a5d1b7ac1ccb86bf050e53ca"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "screenshot": "docs/evidence/visual/partner-01-before-home-390.png",
+      "title": "Bao Minh — Vietnamese rice",
+      "url": "http://localhost:3101/",
+      "scrollWidth": 375,
+      "headerRect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 72
+      },
+      "mainRect": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 6397.6875
+      },
+      "footerRect": {
+        "x": 0,
+        "y": 6469.6875,
+        "width": 375,
+        "height": 860.15625
+      },
+      "h1": [
+        "The story of Vietnamese rice,"
+      ],
+      "sections": 7,
+      "images": [],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "The story of Vietnamese rice,"
+        },
+        {
+          "tag": "H2",
+          "text": "More than rice.A sense of place"
+        },
+        {
+          "tag": "H2",
+          "text": "Grains with a story to tell."
+        },
+        {
+          "tag": "H2",
+          "text": "Every grain has a place."
+        },
+        {
+          "tag": "H2",
+          "text": "Bring Vietnamese rice to your market."
+        },
+        {
+          "tag": "H2",
+          "text": "Stories worth sharing"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "CERTIFICATION"
+        }
+      ],
+      "current": [
+        {
+          "text": "HOME",
+          "current": "page"
+        }
+      ],
+      "headerHash": "b1c01e3675fa1ffe861f13a136fed74b9248abdd5c87592be848cccaa50bd6dd",
+      "mainHash": "88460288164cb0c0ff68799473084dc1249a7edfb7f994c8d46ae41d4ae1e1e3",
+      "footerHash": "f4797716c62e113db4e3da45711c820b09a648d4a5d1b7ac1ccb86bf050e53ca"
+    },
+    {
+      "path": "/products",
+      "width": 1440,
+      "screenshot": "docs/evidence/visual/partner-01-before-products-1440.png",
+      "title": "Product | Bao Minh",
+      "url": "http://localhost:3101/products",
+      "scrollWidth": 1425,
+      "headerRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 90
+      },
+      "mainRect": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 3363.59375
+      },
+      "footerRect": {
+        "x": 0,
+        "y": 3453.59375,
+        "width": 1425,
+        "height": 488.890625
+      },
+      "h1": [
+        "Discover the character of Vietnamese rice."
+      ],
+      "sections": 4,
+      "images": [],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Discover the character of Vietnamese rice."
+        },
+        {
+          "tag": "H2",
+          "text": "ST25Ruộng Rươi"
+        },
+        {
+          "tag": "H2",
+          "text": "Séng CùKhoáng"
+        },
+        {
+          "tag": "H2",
+          "text": "BAO MINH"
+        },
+        {
+          "tag": "H3",
+          "text": "Queen Rice Collection"
+        },
+        {
+          "tag": "H3",
+          "text": "Luxury Collection"
+        },
+        {
+          "tag": "H3",
+          "text": "High-Quality Collection"
+        },
+        {
+          "tag": "H3",
+          "text": "Aroma Collection"
+        },
+        {
+          "tag": "H3",
+          "text": "OCOP Specialties – 63 Provinces"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "CERTIFICATION"
+        }
+      ],
+      "current": [
+        {
+          "text": "PRODUCTComing soon",
+          "current": "page"
+        }
+      ],
+      "headerHash": "b5083e3ac3ce3e411f1c73b0f283fe9db3180bae15d9b67b4521138c00fee5d4",
+      "mainHash": "92b05354046bbf8e5e1ddfdcc3960cbbb8f4afd36e43baf1a12de7bb703c09b2",
+      "footerHash": "f4797716c62e113db4e3da45711c820b09a648d4a5d1b7ac1ccb86bf050e53ca"
+    },
+    {
+      "path": "/products",
+      "width": 390,
+      "screenshot": "docs/evidence/visual/partner-01-before-products-390.png",
+      "title": "Product | Bao Minh",
+      "url": "http://localhost:3101/products",
+      "scrollWidth": 375,
+      "headerRect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 72
+      },
+      "mainRect": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 5163.546875
+      },
+      "footerRect": {
+        "x": 0,
+        "y": 5235.546875,
+        "width": 375,
+        "height": 860.15625
+      },
+      "h1": [
+        "Discover the character of Vietnamese rice."
+      ],
+      "sections": 4,
+      "images": [],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Discover the character of Vietnamese rice."
+        },
+        {
+          "tag": "H2",
+          "text": "ST25Ruộng Rươi"
+        },
+        {
+          "tag": "H2",
+          "text": "Séng CùKhoáng"
+        },
+        {
+          "tag": "H2",
+          "text": "BAO MINH"
+        },
+        {
+          "tag": "H3",
+          "text": "Queen Rice Collection"
+        },
+        {
+          "tag": "H3",
+          "text": "Luxury Collection"
+        },
+        {
+          "tag": "H3",
+          "text": "High-Quality Collection"
+        },
+        {
+          "tag": "H3",
+          "text": "Aroma Collection"
+        },
+        {
+          "tag": "H3",
+          "text": "OCOP Specialties – 63 Provinces"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "CERTIFICATION"
+        }
+      ],
+      "current": [
+        {
+          "text": "PRODUCTComing soon",
+          "current": "page"
+        }
+      ],
+      "headerHash": "b5083e3ac3ce3e411f1c73b0f283fe9db3180bae15d9b67b4521138c00fee5d4",
+      "mainHash": "92b05354046bbf8e5e1ddfdcc3960cbbb8f4afd36e43baf1a12de7bb703c09b2",
+      "footerHash": "f4797716c62e113db4e3da45711c820b09a648d4a5d1b7ac1ccb86bf050e53ca"
+    },
+    {
+      "path": "/rice-origins",
+      "width": 1440,
+      "screenshot": "docs/evidence/visual/partner-01-before-rice-origins-1440.png",
+      "title": "Rice Origins | Bao Minh",
+      "url": "http://localhost:3101/rice-origins",
+      "scrollWidth": 1425,
+      "headerRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 90
+      },
+      "mainRect": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 1984.4375
+      },
+      "footerRect": {
+        "x": 0,
+        "y": 2074.4375,
+        "width": 1425,
+        "height": 488.890625
+      },
+      "h1": [
+        "Every grain has a place of origin."
+      ],
+      "sections": 3,
+      "images": [],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Every grain has a place of origin."
+        },
+        {
+          "tag": "H2",
+          "text": "Three stories. Distinctive landscapes."
+        },
+        {
+          "tag": "H3",
+          "text": "Chi Minh - Hai Phong"
+        },
+        {
+          "tag": "H3",
+          "text": "Lao Cai - Dien Bien"
+        },
+        {
+          "tag": "H3",
+          "text": "DONG PHU - HA NOI"
+        },
+        {
+          "tag": "H2",
+          "text": "Land shapes the grains."
+        },
+        {
+          "tag": "H3",
+          "text": "Natural conditions"
+        },
+        {
+          "tag": "H3",
+          "text": "Local knowledge"
+        },
+        {
+          "tag": "H3",
+          "text": "Rice character"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "CERTIFICATION"
+        }
+      ],
+      "current": [],
+      "headerHash": "8b0a33223a40aae9333b4d4fe188cc12f8fdc0183eb50d3386e96380c8df23c1",
+      "mainHash": "f6712d0eddd757df02594a40ec60fcb84fd7e56ab010d6c43df0bc64ae2e1c46",
+      "footerHash": "f4797716c62e113db4e3da45711c820b09a648d4a5d1b7ac1ccb86bf050e53ca"
+    },
+    {
+      "path": "/rice-origins",
+      "width": 390,
+      "screenshot": "docs/evidence/visual/partner-01-before-rice-origins-390.png",
+      "title": "Rice Origins | Bao Minh",
+      "url": "http://localhost:3101/rice-origins",
+      "scrollWidth": 375,
+      "headerRect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 72
+      },
+      "mainRect": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 3285.625
+      },
+      "footerRect": {
+        "x": 0,
+        "y": 3357.625,
+        "width": 375,
+        "height": 860.15625
+      },
+      "h1": [
+        "Every grain has a place of origin."
+      ],
+      "sections": 3,
+      "images": [],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Every grain has a place of origin."
+        },
+        {
+          "tag": "H2",
+          "text": "Three stories. Distinctive landscapes."
+        },
+        {
+          "tag": "H3",
+          "text": "Chi Minh - Hai Phong"
+        },
+        {
+          "tag": "H3",
+          "text": "Lao Cai - Dien Bien"
+        },
+        {
+          "tag": "H3",
+          "text": "DONG PHU - HA NOI"
+        },
+        {
+          "tag": "H2",
+          "text": "Land shapes the grains."
+        },
+        {
+          "tag": "H3",
+          "text": "Natural conditions"
+        },
+        {
+          "tag": "H3",
+          "text": "Local knowledge"
+        },
+        {
+          "tag": "H3",
+          "text": "Rice character"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "POLICIES"
+        },
+        {
+          "tag": "H2",
+          "text": "CERTIFICATION"
+        }
+      ],
+      "current": [],
+      "headerHash": "8b0a33223a40aae9333b4d4fe188cc12f8fdc0183eb50d3386e96380c8df23c1",
+      "mainHash": "f6712d0eddd757df02594a40ec60fcb84fd7e56ab010d6c43df0bc64ae2e1c46",
+      "footerHash": "f4797716c62e113db4e3da45711c820b09a648d4a5d1b7ac1ccb86bf050e53ca"
+    }
+  ]
+}

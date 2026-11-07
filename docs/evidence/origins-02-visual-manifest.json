@@ -1,0 +1,102 @@
+{
+  "checked_at": "2026-11-07T00:47:00.024Z",
+  "snapshot": "55c3c49d352a72070bab680301bb518c8cc3215aa44675c6cd5420b499d6ba3b",
+  "images": [
+    {
+      "path": "docs/evidence/visual/origins-02-1440.png",
+      "width": 1425,
+      "height": 2043,
+      "sha256": "ec7f0d5ddbdb8a24320ce08e18f934934ba16ef41d75cc1e8badc6529221625a"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-320.png",
+      "width": 305,
+      "height": 3324,
+      "sha256": "bd8fe1211eecf4f2737e3435b2df1e4b200127c7de13aa69ab164123a56775dd"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-390.png",
+      "width": 375,
+      "height": 3223,
+      "sha256": "cf0099773e19a858c859ea5bd9630fdd90b71c783cab1d9c06c382b504d151f4"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-768.png",
+      "width": 753,
+      "height": 2715,
+      "sha256": "a461533d342620b9e75319b8688fd8971dbfa8fb675f310903f6edf73f38b2ba"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-error-1440.png",
+      "width": 1425,
+      "height": 2043,
+      "sha256": "ac19a67b3c86fb822f2ed340858a40924c8d8200a1862e6548ac32b62b1f7f94"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-error-320.png",
+      "width": 305,
+      "height": 3324,
+      "sha256": "f0190d5bf9606fb3f1c0f7c57bf69deb23f7beb4f52840087e3bdea7f80b0900"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-error-390.png",
+      "width": 375,
+      "height": 3223,
+      "sha256": "901edf747462f33f532946b19201f6bf4b419d7c402d273103b8cca9140e2e1f"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-error-768.png",
+      "width": 753,
+      "height": 2715,
+      "sha256": "da24d58c50243ea71e839771d13f6792188e5ec0fce705b70a81be9054a30ade"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-null-1440.png",
+      "width": 1425,
+      "height": 2043,
+      "sha256": "ac19a67b3c86fb822f2ed340858a40924c8d8200a1862e6548ac32b62b1f7f94"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-null-320.png",
+      "width": 305,
+      "height": 3324,
+      "sha256": "f0190d5bf9606fb3f1c0f7c57bf69deb23f7beb4f52840087e3bdea7f80b0900"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-null-390.png",
+      "width": 375,
+      "height": 3223,
+      "sha256": "901edf747462f33f532946b19201f6bf4b419d7c402d273103b8cca9140e2e1f"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-null-768.png",
+      "width": 753,
+      "height": 2715,
+      "sha256": "da24d58c50243ea71e839771d13f6792188e5ec0fce705b70a81be9054a30ade"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-true-1440.png",
+      "width": 1425,
+      "height": 2043,
+      "sha256": "02ab4050fec10ddf6278e528fcc6e51ad4adb9061e8f2d132144add74e2e3cc2"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-true-320.png",
+      "width": 305,
+      "height": 3324,
+      "sha256": "7a79bc7d30b98e49dfd3dae104eeeb7be819ca0de504af1018cf8533d1ee6008"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-true-390.png",
+      "width": 375,
+      "height": 3223,
+      "sha256": "c5c3f152ce273880f5d3de3cb163b110af3a5fcb6e59b405371964b7649fd0b8"
+    },
+    {
+      "path": "docs/evidence/visual/origins-02-fixture-true-768.png",
+      "width": 753,
+      "height": 2715,
+      "sha256": "1b6aff97aad018b66c044bbc067767929849fdd1559d8d87f275018cebc67d93"
+    }
+  ]
+}

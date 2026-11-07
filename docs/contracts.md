@@ -1,3 +1,14 @@
+# Cập nhật tài nguyên đã được chủ dự án cấp — 2026-11-07
+
+Yêu cầu trực tiếp của chủ dự án ngày 2026-11-07 thay thế các giới hạn placeholder bên dưới cho phạm vi đã được cấp:
+
+- Sáu đích điều hướng Home, Products, Rice Origins, Partners, Insight và Contact đã được xác nhận; Rice Origins có mục menu riêng.
+- Ảnh từ `image/` được sao chép vào `public/assets/supplied/`, giữ riêng ảnh Home/Product và tham chiếu qua assets registry. Width/height là metadata PNG thật.
+- Hai texture giấy được tải từ asset export của Figma Home 2001:11; không dùng screenshot thiết kế làm UI. URL runtime chỉ là đường dẫn nội bộ.
+- Footer chung có năm social icons, hai cột nội dung và hai ảnh chứng nhận theo yêu cầu chủ dự án. Social/policy/order/language URLs chưa cấp vẫn null.
+- Hero giữ tỷ lệ và khoảng trong suốt của ảnh xuất; riêng dải lúa Product/Insight được đặt trong khung clip để bỏ phần canvas trống phía dưới, không sửa file ảnh.
+- Báo cáo đối chiếu và kiểm thử: [layout resources](evidence/layout-resources.md). Những mục bên dưới mô tả contract placeholder ban đầu và tiếp tục áp dụng cho tài nguyên/đích chưa cấp.
+
 # Contracts ảnh và liên kết
 
 ## Nguồn duy nhất
@@ -45,3 +56,11 @@ Types ở src/content/types.ts; content/props có kiểu rõ, không any. AssetI
 ## Product contracts dự kiến
 
 [Product implementation](product-implementation.md) sở hữu tên IDs/data/interfaces dự kiến. Registry hiện tại không bị sửa ở lượt harness. Product route và collection links/ảnh vẫn chờ implementation/tài nguyên; null policy chung giữ nguyên. Không copyProduct link vàoHome hoặc dùng reservedPath như href tự động.
+
+## Contract mở rộng hiện hành
+
+Product contracts phần trên đã triển khai; registry vẫn pending resources. [Footer/Rice Origins contract](rice-origins-implementation.md) sở hữu năm ImageIds dự kiến và shared Footer data. `/rice-origins` được duyệt làm route kỹ thuật, `links.riceOrigins.href` vẫn null và reservedPath không dùng làm href. Không thêm URL/thẻ bấm hoặc map coordinates từ suy đoán.
+
+## Ba trang cuối
+
+[Remaining-pages contract](remaining-pages-implementation.md) sở hữu field IDs/form demo/image/link IDs dự kiến. Giữ partners/insights/contact.href null ngay cả khi route đã implement; reservedPath không fallback href. Partner submit demo và Contact fields không gửi/store dữ liệu, không tự tạo tel/mailto/map/article links.

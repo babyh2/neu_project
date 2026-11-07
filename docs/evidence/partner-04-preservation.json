@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-11-07T04:54:56.435Z",
+  "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+  "head": "6cbb740",
+  "index_sha256": "235e4cac0ef9143571ab436701bac3ce5c7a48431f7abede8de5ab3e4a8a9f3d",
+  "index_unchanged": true,
+  "changed_source_files": [
+    "src/components/partner/PartnerHero.tsx",
+    "tests/next-server.test.mjs"
+  ],
+  "other_snapshot_files_unchanged": true,
+  "registries": [
+    {
+      "path": "src/content/assets.ts",
+      "backup": "artifacts/partner04/assets.ts.backup",
+      "sha256": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "byte_equal": true
+    },
+    {
+      "path": "src/content/links.ts",
+      "backup": "artifacts/partner04/links.ts.backup",
+      "sha256": "7f690070c1d30daf02e4fbc9d1418433942efbd42d5b9bbffc05c8e6727ca6f7",
+      "byte_equal": true
+    }
+  ],
+  "fixture_removed": true,
+  "shared_code_changed": false,
+  "result": "passed"
+}

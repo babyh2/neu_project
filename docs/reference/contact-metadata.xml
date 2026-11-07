@@ -1,0 +1,63 @@
+<frame id="2004:78" name="Contact" x="20457" y="-1161" width="1440" height="1651">
+  <rounded-rectangle id="2063:347" name="Brochure Căn Cước Hạt Gạo 1" x="0" y="-16" width="1448" height="1021" />
+  <text id="2063:348" name="HOME" x="479" y="37" width="103" height="34" />
+  <text id="2063:349" name="PRODUCT" x="591" y="37" width="103" height="34" />
+  <text id="2063:350" name="PARTNERS" x="703" y="37" width="103" height="34" />
+  <text id="2063:351" name="INSIGHT" x="815" y="38" width="103" height="30" />
+  <text id="2063:352" name="CONTACT" x="912" y="38" width="103" height="30" />
+  <frame id="2063:353" name="Group 1" x="1174" y="27" width="103" height="53">
+    <rounded-rectangle id="2063:354" name="Rectangle 2" x="1174" y="27" width="103" height="53" />
+    <text id="2063:355" name="ORDER" x="1174" y="37" width="103" height="30" />
+  </frame>
+  <text id="2063:356" name="EN/SE" x="1071" y="44" width="103" height="20" />
+  <rounded-rectangle id="2063:357" name="Artboard 15 2" x="152" y="-16" width="282" height="139" />
+  <rounded-rectangle id="2113:355" name="Brochure Căn Cước Hạt Gạo (1) 12" x="0" y="921" width="1504" height="888" />
+  <rounded-rectangle id="2113:356" name="Brochure Căn Cước Hạt Gạo (1) 13" x="-28" y="1755" width="1504" height="888" />
+  <rounded-rectangle id="2118:769" name="Rectangle 85" x="77" y="195" width="1276" height="928" />
+  <text id="2118:770" name="BAO MINH COMPANY" x="163" y="228" width="394" height="40" />
+  <text id="2118:772" name="Address: 123 Pho Dinh Cong Ha, Dinh COng Ward, Hoang Mai District, Hanoi, Vietnam" x="163" y="315" width="419" height="78" />
+  <text id="2120:776" name="Hotline: (+84) 906 325 885" x="163" y="429.88092041015625" width="589" height="26" />
+  <text id="2120:777" name="Email: bm@gaobaominh.vn" x="163" y="497.88092041015625" width="589" height="26" />
+  <rounded-rectangle id="2120:778" name="Rectangle 86" x="162" y="566" width="422" height="508" />
+  <text id="2120:779" name="CONTACT US" x="193" y="588" width="291" height="30" />
+  <rounded-rectangle id="2120:780" name="Rectangle 87" x="196" y="643" width="348" height="58" />
+  <rounded-rectangle id="2120:782" name="Rectangle 88" x="196" y="726" width="348" height="58" />
+  <rounded-rectangle id="2120:783" name="Rectangle 89" x="196" y="809" width="348" height="58" />
+  <rounded-rectangle id="2120:784" name="Rectangle 90" x="196" y="885" width="348" height="165" />
+  <text id="2120:785" name="Full name" x="223" y="659" width="220" height="26" />
+  <text id="2120:786" name="Email" x="223" y="743" width="220" height="26" />
+  <text id="2120:788" name="Phone number" x="223" y="825" width="220" height="26" />
+  <text id="2120:787" name="Message" x="224" y="904" width="220" height="26" />
+  <frame id="2122:1011" name="Group 20" x="0" y="1187" width="1440" height="476">
+    <rounded-rectangle id="2122:1012" name="Rectangle 15" x="0" y="1196" width="1440" height="467" />
+    <text id="2122:1013" name="Address: 123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam" x="224" y="1326" width="371" height="51" />
+    <text id="2122:1014" name="Điện thoại: 0906325885" x="224" y="1391" width="371" height="17" />
+    <text id="2122:1015" name="Privacy Policy" x="652" y="1318" width="371" height="17" />
+    <text id="2122:1016" name="Shopping Guide" x="868" y="1318" width="371" height="17" />
+    <text id="2122:1017" name="Shipping Policy" x="652" y="1347" width="371" height="17" />
+    <text id="2122:1018" name="Paymet Guide" x="868" y="1347" width="371" height="17" />
+    <text id="2122:1019" name="Return &amp; Exchage Policy" x="652" y="1376" width="203" height="34" />
+    <text id="2122:1020" name="Delivery Guide" x="868" y="1376" width="371" height="17" />
+    <text id="2122:1021" name="Terms of Use" x="652" y="1421" width="371" height="22" />
+    <text id="2122:1022" name="Terms of Service" x="868" y="1405" width="371" height="17" />
+    <text id="2122:1023" name="CSKH: 1900558863" x="224" y="1437" width="371" height="17" />
+    <text id="2122:1024" name="Email: bm@gaobaominh.vn" x="224" y="1483" width="371" height="17" />
+    <text id="2122:1025" name="POLICIES" x="679" y="1276" width="70" height="31" />
+    <text id="2122:1026" name="Customer Guide" x="895" y="1276" width="125" height="31" />
+    <text id="2122:1027" name="CERTIFICATION" x="1083" y="1276" width="117" height="31" />
+    <rounded-rectangle id="2122:1028" name="Fanpage BM (1) 1" x="979" y="1250" width="240" height="240" />
+    <rounded-rectangle id="2122:1029" name="Fanpage BM (2) 1" x="1142" y="1266" width="172" height="172" />
+    <rounded-rectangle id="2122:1030" name="Artboard 15 3" x="206" y="1187" width="317" height="156" />
+    <instance id="2122:1031" name="location_on" x="189" y="1323" width="24" height="24" />
+    <instance id="2122:1032" name="Phone call" x="188" y="1388" width="26" height="26" />
+    <instance id="2122:1033" name="Phone call" x="188" y="1433" width="26" height="26" />
+    <instance id="2122:1034" name="mark_email_unread" x="188" y="1478" width="27" height="27" />
+    <rounded-rectangle id="2122:1035" name="10 1" x="174" y="1484" width="112" height="112" />
+    <rounded-rectangle id="2122:1036" name="13 1" x="318" y="1498" width="87" height="87" />
+    <rounded-rectangle id="2122:1037" name="14 1" x="405" y="1509" width="66" height="66" />
+    <rounded-rectangle id="2122:1038" name="12 1" x="466" y="1500" width="88" height="88" />
+    <instance id="2122:1039" name="XR/Building Blocks/Surface high/Icon button toggleable" x="635" y="1268" width="48" height="48" />
+    <instance id="2122:1040" name="XR/Building Blocks/Surface high/Icon button toggleable" x="851" y="1268" width="48" height="48" />
+    <instance id="2122:1041" name="XR/Building Blocks/Surface high/Icon button toggleable" x="1039" y="1268" width="48" height="48" />
+  </frame>
+</frame>

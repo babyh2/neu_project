@@ -11,8 +11,8 @@ export function CollectionHero() {
           <h1 id="product-hero-title">{hero.heading}</h1>
           <p className="product-hero-description">{hero.description}</p>
         </div>
-        <AssetImage assetId={hero.artworkId} className="product-hero-art" eager />
       </div>
+      <AssetImage assetId={hero.artworkId} className="product-hero-art" eager />
     </section>
   );
 }

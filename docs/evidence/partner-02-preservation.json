@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-11-07T01:39:41.460Z",
+  "head": "6cbb740a7e9d7da2cfeece3af74495344179c30a",
+  "index_before": "a3ad2db6681bc2ca4b66c4b3210aec9f58030747004667ce50e5cedc5d8949a5",
+  "index_after": "a3ad2db6681bc2ca4b66c4b3210aec9f58030747004667ce50e5cedc5d8949a5",
+  "snapshot_before": "60137c23bd005f097fc2dd20f0b36ebd6876a9c39ecf9fb69fc754a55e5e87dc",
+  "snapshot_after": "cbf33362f09283bf1ceded8b344e3ffab601267142b11cd8c99564bb5c580a26",
+  "changed_source": [
+    "src/components/partner/BuyerInformation.tsx",
+    "src/components/partner/PartnerPage.tsx",
+    "src/components/partner/PartnershipModels.tsx",
+    "src/components/partner/SupplyConnections.tsx",
+    "src/components/partner/partner.css",
+    "src/content/partner.ts",
+    "tests/next-server.test.mjs",
+    "tests/partner-contracts.test.mjs"
+  ],
+  "removed_source": [],
+  "unexpected_source_changes": [],
+  "shared_modules_globals_config_dependencies_unchanged": true,
+  "registry_restore": {
+    "assets": {
+      "before": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "after": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "byte_equal": true
+    },
+    "links": {
+      "before": "7f690070c1d30daf02e4fbc9d1418433942efbd42d5b9bbffc05c8e6727ca6f7",
+      "after": "7f690070c1d30daf02e4fbc9d1418433942efbd42d5b9bbffc05c8e6727ca6f7",
+      "byte_equal": true
+    }
+  },
+  "previous_partner_sections_and_chrome_parity": [
+    {
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "width": 768,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "passed": true
+    }
+  ],
+  "invalidation": "Only PARTNER-02 source added. Existing scoped selectors and shared source untouched; PARTNER-01 hero/capabilities/chrome rechecked at four viewports. Existing pages not invalidated.",
+  "contrast_minimum": 5.001934071074135,
+  "check": {
+    "command": "npm run check",
+    "exit_code": 0,
+    "report": "docs/evidence/partner-02-check.json"
+  }
+}

@@ -1,0 +1,1046 @@
+{
+  "checked_at": "2026-11-07T00:45:40.162Z",
+  "finished_at": "2026-11-07T00:46:25.045Z",
+  "snapshot": "55c3c49d352a72070bab680301bb518c8cc3215aa44675c6cd5420b499d6ba3b",
+  "backup": "artifacts/origins02/",
+  "restored": {
+    "assets_before": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+    "assets_after": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+    "links_before": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173",
+    "links_after": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173"
+  },
+  "results": [
+    {
+      "state": "true",
+      "width": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 692.984375,
+            "y": 927.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1116.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1305.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 187.5,
+            "y": 927.265625,
+            "width": 473.484375,
+            "height": 424.78125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 947.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 1136.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 1325.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi",
+          "loaded": true,
+          "placeholder": false
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-true-1440.png",
+      "events": []
+    },
+    {
+      "state": "true",
+      "width": 768,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 24,
+            "y": 1449.265625,
+            "width": 705,
+            "height": 173
+          }
+        },
+        {
+          "text": "NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 24,
+            "y": 1638.265625,
+            "width": 705,
+            "height": 173
+          }
+        },
+        {
+          "text": "ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 24,
+            "y": 1827.265625,
+            "width": 705,
+            "height": 173
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 76.5,
+            "y": 878.984375,
+            "width": 600,
+            "height": 538.28125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1469.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1658.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1847.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi",
+          "loaded": true,
+          "placeholder": false
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-true-768.png",
+      "events": []
+    },
+    {
+      "state": "true",
+      "width": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1306.484375,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1648.078125,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 1989.671875,
+            "width": 339,
+            "height": 325.59375
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 970.359375,
+            "width": 339,
+            "height": 304.125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1326.484375,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1668.078125,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 2009.671875,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi",
+          "loaded": true,
+          "placeholder": false
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-true-390.png",
+      "events": []
+    },
+    {
+      "state": "true",
+      "width": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1269.28125,
+            "width": 269,
+            "height": 374.1875
+          }
+        },
+        {
+          "text": "NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1659.46875,
+            "width": 269,
+            "height": 346.59375
+          }
+        },
+        {
+          "text": "ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 2022.0625,
+            "width": 269,
+            "height": 374.1875
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 995.953125,
+            "width": 269,
+            "height": 241.328125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1289.28125,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1679.46875,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 2042.0625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi",
+          "loaded": true,
+          "placeholder": false
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-true-320.png",
+      "events": []
+    },
+    {
+      "state": "null",
+      "width": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.Map image pendingImage pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 692.984375,
+            "y": 927.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1116.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1305.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 187.5,
+            "y": 927.265625,
+            "width": 473.484375,
+            "height": 424.78125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 947.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 1136.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 1325.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-null-1440.png",
+      "events": []
+    },
+    {
+      "state": "null",
+      "width": 768,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.Map image pendingImage pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 24,
+            "y": 1449.265625,
+            "width": 705,
+            "height": 173
+          }
+        },
+        {
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 24,
+            "y": 1638.265625,
+            "width": 705,
+            "height": 173
+          }
+        },
+        {
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 24,
+            "y": 1827.265625,
+            "width": 705,
+            "height": 173
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 76.5,
+            "y": 878.984375,
+            "width": 600,
+            "height": 538.28125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1469.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1658.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1847.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-null-768.png",
+      "events": []
+    },
+    {
+      "state": "null",
+      "width": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.Map image pendingImage pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1306.484375,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1648.078125,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 1989.671875,
+            "width": 339,
+            "height": 325.59375
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 970.359375,
+            "width": 339,
+            "height": 304.125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1326.484375,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1668.078125,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 2009.671875,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-null-390.png",
+      "events": []
+    },
+    {
+      "state": "null",
+      "width": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.Map image pendingImage pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1269.28125,
+            "width": 269,
+            "height": 374.1875
+          }
+        },
+        {
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1659.46875,
+            "width": 269,
+            "height": 346.59375
+          }
+        },
+        {
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 2022.0625,
+            "width": 269,
+            "height": 374.1875
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 995.953125,
+            "width": 269,
+            "height": 241.328125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1289.28125,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1679.46875,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 2042.0625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-null-320.png",
+      "events": []
+    },
+    {
+      "state": "error",
+      "width": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.Map image pendingImage pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 692.984375,
+            "y": 927.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1116.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1305.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 187.5,
+            "y": 927.265625,
+            "width": 473.484375,
+            "height": 424.78125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 947.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 1136.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 1325.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-error-1440.png",
+      "events": []
+    },
+    {
+      "state": "error",
+      "width": 768,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.Map image pendingImage pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 24,
+            "y": 1449.265625,
+            "width": 705,
+            "height": 173
+          }
+        },
+        {
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 24,
+            "y": 1638.265625,
+            "width": 705,
+            "height": 173
+          }
+        },
+        {
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 24,
+            "y": 1827.265625,
+            "width": 705,
+            "height": 173
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 76.5,
+            "y": 878.984375,
+            "width": 600,
+            "height": 538.28125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1469.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1658.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1847.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-error-768.png",
+      "events": []
+    },
+    {
+      "state": "error",
+      "width": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.Map image pendingImage pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1306.484375,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1648.078125,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 1989.671875,
+            "width": 339,
+            "height": 325.59375
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 970.359375,
+            "width": 339,
+            "height": 304.125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1326.484375,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1668.078125,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 2009.671875,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-error-390.png",
+      "events": []
+    },
+    {
+      "state": "error",
+      "width": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "text": "- EXPLORE THE MAPThree stories. Distinctive landscapes.Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.Map image pendingImage pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+      "cards": [
+        {
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1269.28125,
+            "width": 269,
+            "height": 374.1875
+          }
+        },
+        {
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1659.46875,
+            "width": 269,
+            "height": 346.59375
+          }
+        },
+        {
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 2022.0625,
+            "width": 269,
+            "height": 374.1875
+          }
+        }
+      ],
+      "images": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 995.953125,
+            "width": 269,
+            "height": 241.328125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1289.28125,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1679.46875,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 2042.0625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "overflow": [],
+      "screenshot": "docs/evidence/visual/origins-02-fixture-error-320.png",
+      "events": []
+    }
+  ]
+}

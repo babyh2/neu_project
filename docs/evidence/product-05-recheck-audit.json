@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-11-07T00:10:06.515Z",
+  "snapshot": "29ed1a7151a4a50f81b5d58c8c290e6588202db6dce078ade1979ccf3836dbd2",
+  "result": "passed",
+  "full_check_session": "2026-11-07T00-09-50-168Z-full",
+  "qa_source_entries_compared": 42,
+  "qa_source_unchanged": true,
+  "visual_images_hash_verified": 55,
+  "registry_restore_hashes_verified": true,
+  "head_unchanged": true,
+  "staged_content_unchanged": true,
+  "limitation": "No new browser run. Existing PRODUCT-05 browser/keyboard/fixture evidence remains applicable because app/public/config/dependency bytes and all screenshot hashes match the prior QA evidence."
+}

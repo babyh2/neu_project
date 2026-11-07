@@ -1,0 +1,639 @@
+{
+  "checked_at": "2026-11-07T00:24:35.625Z",
+  "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+  "head": "6cbb740a7e9d7da2cfeece3af74495344179c30a",
+  "branch": "main",
+  "initial_worktree": "Existing unstaged/untracked source/footer/harness/evidence changes; preserved, not clean.",
+  "staged_changes": [],
+  "protected_files_unchanged": true,
+  "protected_files": [
+    {
+      "path": ".github/workflows/check.yml",
+      "sha256": "c5bd25193f6233ed7f5e26a5b042c6d0b42162c30b2944ca84b8a5dbd44e2d28"
+    },
+    {
+      "path": ".node-version",
+      "sha256": "9185b9f67843cabfa8054f65ce47ce0b52036b0bfe07ae5a6b834d97cc127140"
+    },
+    {
+      "path": ".npmrc",
+      "sha256": "280f9216da91ef0ae6d4b783762cc5f2b6bf041323bcf3f6f3972c9ffd462dcc"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "sha256": "9cd3999bc72e18b725a1de6c92cba6271a40457e70f1f1301a4a09f60859eff4"
+    },
+    {
+      "path": "next.config.ts",
+      "sha256": "17145a9822ec351b92b8a5f8d3a709a531c8690ed92d397a4405ae084ea9acc7"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "8f30a89362a90599aeec838374ab42e6345c8cfefc7e7f6d47945e76b20403e3"
+    },
+    {
+      "path": "package.json",
+      "sha256": "58b8fa8d77fd131b8d65085acc580f1714ecc1c6af45a06674bcff477d80993f"
+    },
+    {
+      "path": "public/assets/README.md",
+      "sha256": "e82ad1a05abaa50958b99363cd57bcdebbec6abd215e24cf8a477eb35fa451f4"
+    },
+    {
+      "path": "public/file.svg",
+      "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4"
+    },
+    {
+      "path": "public/globe.svg",
+      "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf"
+    },
+    {
+      "path": "public/next.svg",
+      "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc"
+    },
+    {
+      "path": "public/vercel.svg",
+      "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4"
+    },
+    {
+      "path": "public/window.svg",
+      "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1"
+    },
+    {
+      "path": "src/app/favicon.ico",
+      "sha256": "c28fdd2a4f31e2dc64f653962286da5c82a4cdfc518b242d32812c624e9a19a4"
+    },
+    {
+      "path": "src/app/globals.css",
+      "sha256": "82c33e5115ceaa34432fa264da303ef7e9922d109944358d1bf60405e2a5761b"
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "sha256": "24417d9f7eb07389812e27a5a6f7e81a29c464434cf560e4511f9337e9a7060b"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "sha256": "7f6bcd19bd607925b13a02c8ce447f2983b9598e11ab1c0aa339975dce7449ed"
+    },
+    {
+      "path": "src/app/products/page.tsx",
+      "sha256": "ce0913986894c3766e8cb55bb7cae04a7b7b32c3b3e5f7f7a2878cd7ccbd9b99"
+    },
+    {
+      "path": "src/components/AssetImage.tsx",
+      "sha256": "67367bcb425734a1998aa310884d21340d340aed05ad7a2a23e2eb53e6e30f79"
+    },
+    {
+      "path": "src/components/ConfiguredLink.tsx",
+      "sha256": "789daa08cf5e22bc3307846c423275c6086112af069fa6f4d79a046f1b218ce5"
+    },
+    {
+      "path": "src/components/Footer.tsx",
+      "sha256": "09c8f4c76e46a28fbccff61317583781e0ca981abfb273b7b8d667c9531fb02b"
+    },
+    {
+      "path": "src/components/Header.tsx",
+      "sha256": "4c1e0a440a3cedf585cbbbcd2e76f5971cbdbdefc736ccd0313be05c1522b742"
+    },
+    {
+      "path": "src/components/home/Business.tsx",
+      "sha256": "4a224c19c61314c53c22bcd6fe594789dba6aae752b6fee03eb3c08ad1ba5ea4"
+    },
+    {
+      "path": "src/components/home/Hero.tsx",
+      "sha256": "e2039caf120a27a2c41d6b46366db90d81e11616e60cad559c5de43a2da048e1"
+    },
+    {
+      "path": "src/components/home/HomePage.tsx",
+      "sha256": "e1ac35a5948c86f82575eb1075a816a0ea13be8066535c2300e7783843320db4"
+    },
+    {
+      "path": "src/components/home/Origins.tsx",
+      "sha256": "3666a45c8385563d810e8b586965e628b704a66e1efa57014efd8f6f323dbaf4"
+    },
+    {
+      "path": "src/components/home/Products.tsx",
+      "sha256": "ce1350299ef8011d95ddb6625d49f55e591f941ae9444c89672d7897f1f14cc9"
+    },
+    {
+      "path": "src/components/home/Stats.tsx",
+      "sha256": "354bd7c649c44fba9b18adabe28bf73af1b4daf2681f7fb815c0ebb4dcfaa4f1"
+    },
+    {
+      "path": "src/components/home/Stories.tsx",
+      "sha256": "ff1bb89f1e73615181469b233336ffe1254cdb13eb29e8524efb5fcb89f9beac"
+    },
+    {
+      "path": "src/components/home/Story.tsx",
+      "sha256": "7620e681864801301e75a834ae9e66ca1b52b0d56f2ae5645b3a3411d78ae0cd"
+    },
+    {
+      "path": "src/components/MobileNavigation.tsx",
+      "sha256": "016fa6b6e7b600228cf1e3ecf693205dc011e515479d80135160ca89324d93cb"
+    },
+    {
+      "path": "src/components/product/CollectionCard.tsx",
+      "sha256": "c006227329c2767055473d31aaa62709bb9e6dbdd164efeedbc07807eac0dc54"
+    },
+    {
+      "path": "src/components/product/CollectionGrid.tsx",
+      "sha256": "f439a6eae186892d8ba773d7941f75d7abc492a3a8055b9973ef23b9e4731e8e"
+    },
+    {
+      "path": "src/components/product/CollectionHero.tsx",
+      "sha256": "d3ee058a099781a40956897648fa486887ed57396b2b5f03bc47fd02fc68a16a"
+    },
+    {
+      "path": "src/components/product/ProductPage.tsx",
+      "sha256": "0fef0d248d1ac119a3122eabcc437c67d076f44cb7356d029c839bf0f6f808a6"
+    },
+    {
+      "path": "src/components/product/RiceProfile.tsx",
+      "sha256": "ab405ce503226797ad63841d65e52af6bc3402765c7cc846b19379b58ebde8a9"
+    },
+    {
+      "path": "src/content/assets.ts",
+      "sha256": "afdea17fd00c8f8010568d1df980cbdea55f86e4c99b5b9295fb1349e8a1e553"
+    },
+    {
+      "path": "src/content/home.ts",
+      "sha256": "ccfe7d4fa32af1ca7e59a4fce238e75a46e2bcd4bec3458c904072cfe3e22f49"
+    },
+    {
+      "path": "src/content/links.ts",
+      "sha256": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173"
+    },
+    {
+      "path": "src/content/product.ts",
+      "sha256": "979381533add8443846cac2f35f6dc5764af34e21adf739f1e759b4c2a55cc5e"
+    },
+    {
+      "path": "src/content/registry-types.ts",
+      "sha256": "a32496b97b7ea235af6491b7dcc7a790ae35859dab6e8b55f132d2cbcf69e7ba"
+    },
+    {
+      "path": "src/content/site.ts",
+      "sha256": "60f5797b80d2b50334c57680c26dcb6b2eccb1789dca43c4dbd1e16b774a448e"
+    },
+    {
+      "path": "src/content/types.ts",
+      "sha256": "71c615f146d5920155932f3f6506e8d080b7cbde5ea5cdcdd1fd458faf840528"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "96bcbb1ef0993afc8bdadcde68ec461bf33c8f5d7b67cb907cf72d1e7d2bf701"
+    }
+  ],
+  "unchanged_feature_ids": [
+    "HARNESS-01",
+    "HOME-01",
+    "HOME-02",
+    "HOME-03",
+    "HOME-04",
+    "HOME-05",
+    "HOME-06",
+    "HARNESS-02",
+    "PRODUCT-01",
+    "PRODUCT-02",
+    "PRODUCT-03",
+    "PRODUCT-04",
+    "HARNESS-03",
+    "HARNESS-04",
+    "PRODUCT-05",
+    "ORIGINS-01",
+    "ORIGINS-02",
+    "ORIGINS-03",
+    "ORIGINS-04",
+    "PARTNER-02",
+    "PARTNER-03",
+    "PARTNER-04",
+    "INSIGHT-02",
+    "INSIGHT-03",
+    "CONTACT-02",
+    "CONTACT-03",
+    "SITE-01"
+  ],
+  "feature_requirement_changes": [
+    {
+      "id": "HARNESS-05",
+      "before": {
+        "id": "HARNESS-05",
+        "kind": "foundation",
+        "behavior": "Harness hiện có bao phủ ba trang còn lại và QA sáu page, với visual gates và prompts implementation tuần tự.",
+        "acceptance_criteria": [
+          "Specs/XML đúng Partner2004:100, Insight2004:113, Contact2004:78; metadata-only và quota thiếu context/screenshot ghi rõ, task -00 ngăn UI trước xác minh visual.",
+          "ADR006/contracts/file-level plan phân định local demo forms, slug theo registry, shared Header/logo/Footer, nullable resources và không mở backend/detail/CMS ngoài scope.",
+          "Features/schema hỗ trợ PARTNER/INSIGHT/CONTACT/SITE; tests positive/negative giữ dependency/cycle/single-active/evidence/status gates, không làm yếu assertion cũ.",
+          "Prompts triển khai theo feature và global QA có read/check/stop/handoff gates; README/AGENTS/PROGRESS tìm được next action, không yêu cầu phiên mới xây lại harness.",
+          "Baseline và full checks đã chạy có kết quả thật; docs/schema/test harness đạt, failure nguồn cũ nếu có phân biệt rõ; harness không ghi source/public/config/deps/staged, kiểm so hashes và ghi rõ mọi delta ngoài lượt harness; feature objects cũ giữ nguyên."
+        ],
+        "depends_on": [
+          "HARNESS-01"
+        ],
+        "status": "passing",
+        "verification": [
+          "npm run check",
+          "Schema negative tests + docs limits/links",
+          "Preservation hashes + repository handoff audit"
+        ],
+        "evidence": [
+          {
+            "path": "docs/evidence/remaining-pages-harness-check.json",
+            "checked_at": "2026-11-06T23:58:33.130Z",
+            "snapshot": "8881bb69691aa2829e6ed895dee27c50f6225d88207283c15c5b92e90cc69d79",
+            "result": "Final full eleven-step check passed, including schema negative tests and existing production smoke; no new UI implementation."
+          },
+          {
+            "path": "docs/evidence/remaining-pages-harness-preservation.json",
+            "checked_at": "2026-11-06T23:58:39.812Z",
+            "snapshot": "8881bb69691aa2829e6ed895dee27c50f6225d88207283c15c5b92e90cc69d79",
+            "result": "Harness authored no app-source/config/dependency writes; all protected hashes except external assets.ts fixture restore match baseline. Both asset hashes and HEAD-empty diff recorded. Old feature records/HEAD/staged content preserved."
+          },
+          {
+            "path": "docs/evidence/remaining-pages-harness-audit.md",
+            "checked_at": "2026-11-06T23:58:39.812Z",
+            "snapshot": "8881bb69691aa2829e6ed895dee27c50f6225d88207283c15c5b92e90cc69d79",
+            "result": "Repository-only handoff audit locates three metadata-backed specs, visual blockers, contracts/file-level plan, 14 implementation prompts and six-page final QA matrix. UI design gates remain blocked and product tasks not_started."
+          }
+        ],
+        "blocker": null
+      },
+      "after": {
+        "id": "HARNESS-05",
+        "kind": "foundation",
+        "behavior": "Harness hiện có bao phủ ba trang còn lại và QA sáu page, với visual gates và prompts implementation tuần tự.",
+        "acceptance_criteria": [
+          "Specs/XML đúng Partner2004:100, Insight2004:113, Contact2004:78; có high-fidelity context/PNG đối chiếu và evidence3task -00; thiếu context khi design đổi phải reverify trước UI.",
+          "ADR006/contracts/file-level plan phân định local demo forms, slug theo registry, shared Header/logo/Footer, nullable resources và không mở backend/detail/CMS ngoài scope.",
+          "Features/schema hỗ trợ PARTNER/INSIGHT/CONTACT/SITE; tests positive/negative giữ dependency/cycle/single-active/evidence/status gates, không làm yếu assertion cũ.",
+          "Prompts triển khai theo feature và global QA có read/check/stop/handoff gates; README/AGENTS/PROGRESS tìm được next action, không yêu cầu phiên mới xây lại harness.",
+          "Baseline và full checks đã chạy có kết quả thật; docs/schema/test harness đạt, failure nguồn cũ nếu có phân biệt rõ; harness không ghi source/public/config/deps/staged, kiểm so hashes và ghi rõ mọi delta ngoài lượt harness; feature objects cũ giữ nguyên."
+        ],
+        "depends_on": [
+          "HARNESS-01"
+        ],
+        "status": "passing",
+        "verification": [
+          "npm run check",
+          "Schema negative tests + docs limits/links",
+          "Preservation hashes + repository handoff audit"
+        ],
+        "evidence": [
+          {
+            "path": "docs/evidence/remaining-pages-harness-check.json",
+            "checked_at": "2026-11-06T23:58:33.130Z",
+            "snapshot": "8881bb69691aa2829e6ed895dee27c50f6225d88207283c15c5b92e90cc69d79",
+            "result": "Final full eleven-step check passed, including schema negative tests and existing production smoke; no new UI implementation."
+          },
+          {
+            "path": "docs/evidence/remaining-pages-harness-preservation.json",
+            "checked_at": "2026-11-06T23:58:39.812Z",
+            "snapshot": "8881bb69691aa2829e6ed895dee27c50f6225d88207283c15c5b92e90cc69d79",
+            "result": "Harness authored no app-source/config/dependency writes; all protected hashes except external assets.ts fixture restore match baseline. Both asset hashes and HEAD-empty diff recorded. Old feature records/HEAD/staged content preserved."
+          },
+          {
+            "path": "docs/evidence/remaining-pages-harness-audit.md",
+            "checked_at": "2026-11-06T23:58:39.812Z",
+            "snapshot": "8881bb69691aa2829e6ed895dee27c50f6225d88207283c15c5b92e90cc69d79",
+            "result": "Repository-only handoff audit locates three metadata-backed specs, visual blockers, contracts/file-level plan, 14 implementation prompts and six-page final QA matrix. UI design gates remain blocked and product tasks not_started."
+          },
+          {
+            "path": "docs/evidence/design-gates-completion.md",
+            "checked_at": "2026-11-07T00:24:35.625Z",
+            "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+            "result": "After Figma upgrade, all three full contexts/native screenshots reviewed; specs/asset slots/contracts/prompts completed, full check and preservation passed. Design preparation decoupled from UI sequence without bypassing prior-page dependencies."
+          }
+        ],
+        "blocker": null
+      }
+    },
+    {
+      "id": "PARTNER-00",
+      "before": {
+        "id": "PARTNER-00",
+        "kind": "product",
+        "behavior": "Thiết kế Partner được đối chiếu high-fidelity context và screenshot thật trước implementation.",
+        "acceptance_criteria": [
+          "Đọc frame2004:100 bằng Figma context+screenshot, xử lý sparse child nodes khi cần; PNG lưu bền và mở xem được, không dùng metadata-only để khẳng định visual.",
+          "Spec/contract cập nhật copy/layout/colors/artwork slots/interactions và mobile assumptions có layer mapping; mọi thay đổi metadata cũ được ghi trace, không tải business assets/font khi chưa cấp.",
+          "Report -00 có thời điểm thật/snapshot/nguồn/ảnh, code UI chưa tạo; quota còn lỗi giữ blocked, không bỏ gate hoặc đổi task UI thành passing."
+        ],
+        "depends_on": [
+          "HARNESS-05",
+          "ORIGINS-04"
+        ],
+        "status": "blocked",
+        "verification": [
+          "Figma design context + screenshot",
+          "Review reference PNG/spec/contract",
+          "npm run check-docs"
+        ],
+        "evidence": [],
+        "blocker": "Figma MCP get_design_context vẫn trả quota Starter tại lượt thử lại; connector whoami Starter/View. Chưa có high-fidelity context/screenshot frame này; cần kết nối tài khoản có quota trước UI."
+      },
+      "after": {
+        "id": "PARTNER-00",
+        "kind": "product",
+        "behavior": "Thiết kế Partner được đối chiếu high-fidelity context và screenshot thật trước implementation.",
+        "acceptance_criteria": [
+          "Đọc frame2004:100 bằng Figma context+screenshot, xử lý sparse child nodes khi cần; PNG lưu bền và mở xem được, không dùng metadata-only để khẳng định visual.",
+          "Spec/contract cập nhật copy/layout/colors/artwork slots/interactions và mobile assumptions có layer mapping; mọi thay đổi metadata cũ được ghi trace, không tải business assets/font khi chưa cấp.",
+          "Report -00 có thời điểm thật/snapshot/nguồn/ảnh, code UI chưa tạo; quota còn lỗi giữ blocked, không bỏ gate hoặc đổi task UI thành passing."
+        ],
+        "depends_on": [
+          "HARNESS-05"
+        ],
+        "status": "passing",
+        "verification": [
+          "Figma design context + screenshot",
+          "Review reference PNG/spec/contract",
+          "npm run check-docs"
+        ],
+        "evidence": [
+          {
+            "path": "docs/evidence/partner-00.md",
+            "checked_at": "2026-11-07T00:24:35.625Z",
+            "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+            "result": "Full high-fidelity context and native PNG reviewed, layer-slot/copy/style mapping recorded, interactions/mobile/resource assumptions explicit; no UI implementation."
+          },
+          {
+            "path": "docs/evidence/design-gates-reference-manifest.json",
+            "checked_at": "2026-11-07T00:24:35.625Z",
+            "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+            "result": "Correct frame/native PNG dimensions, SHA-256, context node count and reviewed reference paths verified; temporary asset URLs removed."
+          },
+          {
+            "path": "docs/evidence/design-gates-check.json",
+            "checked_at": "2026-11-07T00:24:15.733Z",
+            "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+            "result": "Full eleven-step check passed. Dependency test keeps UI blocked by preceding page despite completed design preparation."
+          }
+        ],
+        "blocker": null
+      }
+    },
+    {
+      "id": "PARTNER-01",
+      "before": {
+        "id": "PARTNER-01",
+        "kind": "product",
+        "behavior": "Partner route/hero/capabilities dùng chung chrome, typed content và CTA nullable.",
+        "acceptance_criteria": [
+          "GET /partners200, metadata Partners | Bao Minh, một H1 Your partner for Vietnamese specialty rice, đúng eyebrow/description và3 capabilities theo spec, không section stub.",
+          "Header active partners/nav/logo/languages/ORDER nguyên, Footer shared sau main đúng1; requestQuote null qua ConfiguredLink, partners.href giữ null/reservedPath, registry values cũ giữ.",
+          "Contract test thêm explicit runner; smoke thay /partners404 thành200/H1/metadata/chrome, giữ private/missing checks; full check + browser1440/390/keyboard/fixture restore và regression liên quan có evidence."
+        ],
+        "depends_on": [
+          "PARTNER-00"
+        ],
+        "status": "not_started",
+        "verification": [
+          "npm run check",
+          "Browser/evidence theo plan"
+        ],
+        "evidence": [],
+        "blocker": null
+      },
+      "after": {
+        "id": "PARTNER-01",
+        "kind": "product",
+        "behavior": "Partner route/hero/capabilities dùng chung chrome, typed content và CTA nullable.",
+        "acceptance_criteria": [
+          "GET /partners200, metadata Partners | Bao Minh, một H1 Your partner for Vietnamese specialty rice, đúng eyebrow/description và3 capabilities theo spec, không section stub.",
+          "Header active partners/nav/logo/languages/ORDER nguyên, Footer shared sau main đúng1; requestQuote null qua ConfiguredLink, partners.href giữ null/reservedPath, registry values cũ giữ.",
+          "Contract test thêm explicit runner; smoke thay /partners404 thành200/H1/metadata/chrome, giữ private/missing checks; full check + browser1440/390/keyboard/fixture restore và regression liên quan có evidence."
+        ],
+        "depends_on": [
+          "PARTNER-00",
+          "ORIGINS-04"
+        ],
+        "status": "not_started",
+        "verification": [
+          "npm run check",
+          "Browser/evidence theo plan"
+        ],
+        "evidence": [],
+        "blocker": null
+      }
+    },
+    {
+      "id": "INSIGHT-00",
+      "before": {
+        "id": "INSIGHT-00",
+        "kind": "product",
+        "behavior": "Thiết kế Insight được đối chiếu high-fidelity context và screenshot thật trước implementation.",
+        "acceptance_criteria": [
+          "Đọc frame2004:113 bằng Figma context+screenshot, xử lý sparse child nodes khi cần; PNG lưu bền và mở xem được, không dùng metadata-only để khẳng định visual.",
+          "Spec/contract cập nhật copy/layout/colors/artwork slots/interactions và mobile assumptions có layer mapping; mọi thay đổi metadata cũ được ghi trace, không tải business assets/font khi chưa cấp.",
+          "Report -00 có thời điểm thật/snapshot/nguồn/ảnh, code UI chưa tạo; quota còn lỗi giữ blocked, không bỏ gate hoặc đổi task UI thành passing."
+        ],
+        "depends_on": [
+          "HARNESS-05",
+          "PARTNER-04"
+        ],
+        "status": "blocked",
+        "verification": [
+          "Figma design context + screenshot",
+          "Review reference PNG/spec/contract",
+          "npm run check-docs"
+        ],
+        "evidence": [],
+        "blocker": "Figma MCP get_design_context vẫn trả quota Starter tại lượt thử lại; connector whoami Starter/View. Chưa có high-fidelity context/screenshot frame này; cần kết nối tài khoản có quota trước UI."
+      },
+      "after": {
+        "id": "INSIGHT-00",
+        "kind": "product",
+        "behavior": "Thiết kế Insight được đối chiếu high-fidelity context và screenshot thật trước implementation.",
+        "acceptance_criteria": [
+          "Đọc frame2004:113 bằng Figma context+screenshot, xử lý sparse child nodes khi cần; PNG lưu bền và mở xem được, không dùng metadata-only để khẳng định visual.",
+          "Spec/contract cập nhật copy/layout/colors/artwork slots/interactions và mobile assumptions có layer mapping; mọi thay đổi metadata cũ được ghi trace, không tải business assets/font khi chưa cấp.",
+          "Report -00 có thời điểm thật/snapshot/nguồn/ảnh, code UI chưa tạo; quota còn lỗi giữ blocked, không bỏ gate hoặc đổi task UI thành passing."
+        ],
+        "depends_on": [
+          "HARNESS-05"
+        ],
+        "status": "passing",
+        "verification": [
+          "Figma design context + screenshot",
+          "Review reference PNG/spec/contract",
+          "npm run check-docs"
+        ],
+        "evidence": [
+          {
+            "path": "docs/evidence/insight-00.md",
+            "checked_at": "2026-11-07T00:24:35.625Z",
+            "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+            "result": "Full high-fidelity context and native PNG reviewed, layer-slot/copy/style mapping recorded, interactions/mobile/resource assumptions explicit; no UI implementation."
+          },
+          {
+            "path": "docs/evidence/design-gates-reference-manifest.json",
+            "checked_at": "2026-11-07T00:24:35.625Z",
+            "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+            "result": "Correct frame/native PNG dimensions, SHA-256, context node count and reviewed reference paths verified; temporary asset URLs removed."
+          },
+          {
+            "path": "docs/evidence/design-gates-check.json",
+            "checked_at": "2026-11-07T00:24:15.733Z",
+            "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+            "result": "Full eleven-step check passed. Dependency test keeps UI blocked by preceding page despite completed design preparation."
+          }
+        ],
+        "blocker": null
+      }
+    },
+    {
+      "id": "INSIGHT-01",
+      "before": {
+        "id": "INSIGHT-01",
+        "kind": "product",
+        "behavior": "Insight route/hero/featured story có shared chrome, typed content và nullable CTA.",
+        "acceptance_criteria": [
+          "GET /insights200 metadata Insight | Bao Minh, H1 Stories from the fields and beyond., eyebrow/description và featured Thirty years with Vietnamese rice. đúng spec; không topics stub.",
+          "Header active insights/Footer shared, hero artwork slot theo gate; featured image/link ID riêng nullable, không article route/byline/date/filter/CMS hoặc URL bịa; registry cũ giữ nguyên.",
+          "Contracts test thêm runner, HTTP200/metadata/H1/chrome và article-missing404; full check/browser1440/390/keyboard/asset true/null/error và href true/null fixture restore có evidence."
+        ],
+        "depends_on": [
+          "INSIGHT-00"
+        ],
+        "status": "not_started",
+        "verification": [
+          "npm run check",
+          "Browser/evidence theo plan"
+        ],
+        "evidence": [],
+        "blocker": null
+      },
+      "after": {
+        "id": "INSIGHT-01",
+        "kind": "product",
+        "behavior": "Insight route/hero/featured story có shared chrome, typed content và nullable CTA.",
+        "acceptance_criteria": [
+          "GET /insights200 metadata Insight | Bao Minh, H1 Stories from the fields and beyond., eyebrow/description và featured Thirty years with Vietnamese rice. đúng spec; không topics stub.",
+          "Header active insights/Footer shared, hero cùng source lặp4vịtrí theo gate; featured panel xám imageId:null và CTA ID riêng nullable, không article route/byline/date/filter/CMS hoặc URL bịa; registry cũ giữ nguyên.",
+          "Contracts test thêm runner, HTTP200/metadata/H1/chrome và article-missing404; full check/browser1440/390/keyboard/asset true/null/error và href true/null fixture restore có evidence."
+        ],
+        "depends_on": [
+          "INSIGHT-00",
+          "PARTNER-04"
+        ],
+        "status": "not_started",
+        "verification": [
+          "npm run check",
+          "Browser/evidence theo plan"
+        ],
+        "evidence": [],
+        "blocker": null
+      }
+    },
+    {
+      "id": "CONTACT-00",
+      "before": {
+        "id": "CONTACT-00",
+        "kind": "product",
+        "behavior": "Thiết kế Contact được đối chiếu high-fidelity context và screenshot thật trước implementation.",
+        "acceptance_criteria": [
+          "Đọc frame2004:78 bằng Figma context+screenshot, xử lý sparse child nodes khi cần; PNG lưu bền và mở xem được, không dùng metadata-only để khẳng định visual.",
+          "Spec/contract cập nhật copy/layout/colors/artwork slots/interactions và mobile assumptions có layer mapping; mọi thay đổi metadata cũ được ghi trace, không tải business assets/font khi chưa cấp.",
+          "Report -00 có thời điểm thật/snapshot/nguồn/ảnh, code UI chưa tạo; quota còn lỗi giữ blocked, không bỏ gate hoặc đổi task UI thành passing."
+        ],
+        "depends_on": [
+          "HARNESS-05",
+          "INSIGHT-03"
+        ],
+        "status": "blocked",
+        "verification": [
+          "Figma design context + screenshot",
+          "Review reference PNG/spec/contract",
+          "npm run check-docs"
+        ],
+        "evidence": [],
+        "blocker": "Figma MCP get_design_context vẫn trả quota Starter tại lượt thử lại; connector whoami Starter/View. Chưa có high-fidelity context/screenshot frame này; cần kết nối tài khoản có quota trước UI."
+      },
+      "after": {
+        "id": "CONTACT-00",
+        "kind": "product",
+        "behavior": "Thiết kế Contact được đối chiếu high-fidelity context và screenshot thật trước implementation.",
+        "acceptance_criteria": [
+          "Đọc frame2004:78 bằng Figma context+screenshot, xử lý sparse child nodes khi cần; PNG lưu bền và mở xem được, không dùng metadata-only để khẳng định visual.",
+          "Spec/contract cập nhật copy/layout/colors/artwork slots/interactions và mobile assumptions có layer mapping; mọi thay đổi metadata cũ được ghi trace, không tải business assets/font khi chưa cấp.",
+          "Report -00 có thời điểm thật/snapshot/nguồn/ảnh, code UI chưa tạo; quota còn lỗi giữ blocked, không bỏ gate hoặc đổi task UI thành passing."
+        ],
+        "depends_on": [
+          "HARNESS-05"
+        ],
+        "status": "passing",
+        "verification": [
+          "Figma design context + screenshot",
+          "Review reference PNG/spec/contract",
+          "npm run check-docs"
+        ],
+        "evidence": [
+          {
+            "path": "docs/evidence/contact-00.md",
+            "checked_at": "2026-11-07T00:24:35.625Z",
+            "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+            "result": "Full high-fidelity context and native PNG reviewed, layer-slot/copy/style mapping recorded, interactions/mobile/resource assumptions explicit; no UI implementation."
+          },
+          {
+            "path": "docs/evidence/design-gates-reference-manifest.json",
+            "checked_at": "2026-11-07T00:24:35.625Z",
+            "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+            "result": "Correct frame/native PNG dimensions, SHA-256, context node count and reviewed reference paths verified; temporary asset URLs removed."
+          },
+          {
+            "path": "docs/evidence/design-gates-check.json",
+            "checked_at": "2026-11-07T00:24:15.733Z",
+            "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+            "result": "Full eleven-step check passed. Dependency test keeps UI blocked by preceding page despite completed design preparation."
+          }
+        ],
+        "blocker": null
+      }
+    },
+    {
+      "id": "CONTACT-01",
+      "before": {
+        "id": "CONTACT-01",
+        "kind": "product",
+        "behavior": "Contact route/company contacts giữ copy riêng và shared chrome.",
+        "acceptance_criteria": [
+          "GET /contact200 metadata Contact | Bao Minh, một H1 BAO MINH COMPANY, address/hotline/email đúng Contact spec; không sửa footer contact copy để ép giống.",
+          "Header current contact và Footer shared đúng1 sau main; phone/email dùng existing registry null, không auto tel/mailto/maps URL; không map/body fields stub hoặc nút gửi bịa.",
+          "Contract test thêm runner, HTTP metadata/H1/contacts/chrome/private404, full check + browser1440/390/320/href true/null fixture restore có evidence."
+        ],
+        "depends_on": [
+          "CONTACT-00"
+        ],
+        "status": "not_started",
+        "verification": [
+          "npm run check",
+          "Browser/evidence theo plan"
+        ],
+        "evidence": [],
+        "blocker": null
+      },
+      "after": {
+        "id": "CONTACT-01",
+        "kind": "product",
+        "behavior": "Contact route/company contacts giữ copy riêng và shared chrome.",
+        "acceptance_criteria": [
+          "GET /contact200 metadata Contact | Bao Minh, một H1 BAO MINH COMPANY, address/hotline/email đúng Contact spec; không sửa footer contact copy để ép giống.",
+          "Header current contact và Footer shared đúng1 sau main; phone/email dùng existing registry null, không auto tel/mailto/maps URL; không map/body fields stub hoặc nút gửi bịa.",
+          "Contract test thêm runner, HTTP metadata/H1/contacts/chrome/private404, full check + browser1440/390/320/href true/null fixture restore có evidence."
+        ],
+        "depends_on": [
+          "CONTACT-00",
+          "INSIGHT-03"
+        ],
+        "status": "not_started",
+        "verification": [
+          "npm run check",
+          "Browser/evidence theo plan"
+        ],
+        "evidence": [],
+        "blocker": null
+      }
+    }
+  ],
+  "note": "Only documented design gate dependencies, UI start dependencies and corrected Insight featured panel requirement changed per ADR006 addendum. Unrelated feature records preserved. No app/public/config/dependency writes; screenshots/reference contexts are docs only."
+}

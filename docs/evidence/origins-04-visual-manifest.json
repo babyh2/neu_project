@@ -1,0 +1,438 @@
+{
+  "checked_at": "2026-11-07T01:10:46.579Z",
+  "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+  "files": [
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1440.png",
+      "sha256": "31831385746cbe85b423b0077436a218da2f0d9520084dabd9ace4bbcdf3a565",
+      "width": 1425,
+      "height": 2563
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1440-section1.png",
+      "sha256": "b551fd5248cf0bcc65ca7af7d57c728d90f5bfdd81622cf82cd5a01c8e9b9d84",
+      "width": 1425,
+      "height": 545
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1440-section2.png",
+      "sha256": "79b06f49a93ee7ff91e3029925670ce8cd8c4e42bf5216dfc8bea05e790a7155",
+      "width": 1425,
+      "height": 919
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1440-section3.png",
+      "sha256": "cd9348e1376c673bee9bc3b6ed0608b261f58413e3e32767f22dc5b271217843",
+      "width": 1425,
+      "height": 520
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1440-footer.png",
+      "sha256": "aca3a4fa5b303655c1b19007ac985ce98fcbcdc87ccdb089b8edc8a81d3c23b6",
+      "width": 1425,
+      "height": 489
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1024.png",
+      "sha256": "98e7c546e437050419b54acb0a19cf3fbd26eb09e3971aca99552abdeca96972",
+      "width": 1009,
+      "height": 2412
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1024-section1.png",
+      "sha256": "65cbf7398636f7b0bfb3d9a06c38acd59b3ca2638e4843d6fdea0e0630d479cb",
+      "width": 1009,
+      "height": 545
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1024-section2.png",
+      "sha256": "801e76e0ec70b3da88688f11fc517320cff3244abcf954c49cf71f0f995feb3b",
+      "width": 1009,
+      "height": 836
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1024-section3.png",
+      "sha256": "6e05f971cb6b90e658fe2c0982b1f30348a43ba9b461b501c1faaab419b13c3f",
+      "width": 1009,
+      "height": 452
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1024-footer.png",
+      "sha256": "d0347864eee2b7d9ce783a573904152097671413eddc164672b7f54cb0754f29",
+      "width": 1009,
+      "height": 489
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-768.png",
+      "sha256": "e2fdb41883474b257dda88fed10e26e21fcf969a3f188e5c15a9caac93b6c67c",
+      "width": 753,
+      "height": 3599
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-768-section1.png",
+      "sha256": "542ea1c5e3a019199f9eb6b5eb86b4d0739b4999aaa41adc9a0a714d491a73b7",
+      "width": 753,
+      "height": 545
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-768-section2.png",
+      "sha256": "c4a179ab02a0b8261761543e71d36b2b57b955ee811eb6d0172ba76b3b634400",
+      "width": 753,
+      "height": 1441
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-768-section3.png",
+      "sha256": "ecd2ba69eda9f7b4c02ba0df9b01e2ff94e8cec90c5f64a67bb4b0baf186eb3a",
+      "width": 753,
+      "height": 884
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-768-footer.png",
+      "sha256": "5089d942a3824bea39a95df0f7b4f1f5c4127ee3fbe185da49bcae3971f96b1e",
+      "width": 753,
+      "height": 639
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-390.png",
+      "sha256": "82182ce98b427e02d49126e75d887a2cd094959655c7c6793cb0fd5301a895f1",
+      "width": 375,
+      "height": 4218
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-390-section1.png",
+      "sha256": "5d1bad69496dd5ae59fe1607b8a91fc8992096f7e26a7dcf088a0ee2fce58ed9",
+      "width": 375,
+      "height": 562
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-390-section2.png",
+      "sha256": "1e02430c536f41e3ee1bd40190000b72f1c6e9aa37e5432b79561c07e64609a6",
+      "width": 375,
+      "height": 1729
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-390-section3.png",
+      "sha256": "404eb218433511df2da5b43426e786068f341d9de834895a512680ee33b078e2",
+      "width": 375,
+      "height": 994
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-390-footer.png",
+      "sha256": "ac7f4c5710ae865d3b22ad27dfbc876c2d0097c0d101bfb743113741bc1cb8ba",
+      "width": 375,
+      "height": 860
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-320.png",
+      "sha256": "b0176a87c3fd4c70b0dcd97d92a8b5e5277010cce3e153a87f8a04cd3b506f9f",
+      "width": 305,
+      "height": 4421
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-320-section1.png",
+      "sha256": "bcaee181f149040b59c9a564507be53cd35b4a6ab18142a003582d9d676fdb1b",
+      "width": 305,
+      "height": 562
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-320-section2.png",
+      "sha256": "68b3c67b6478a911ec38cf9a979c1e1a861a1ecece94e12433df948a0b8b8456",
+      "width": 305,
+      "height": 1810
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-320-section3.png",
+      "sha256": "24cd86321373b404703269aff7d52ce78faa053b9c9eb7855664d625f0467ece",
+      "width": 305,
+      "height": 1097
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-320-footer.png",
+      "sha256": "6072417d43e9d0e04ba1b0e9fcb223b4db476165e0242ea86957330960371eae",
+      "width": 305,
+      "height": 880
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-home-1440.png",
+      "sha256": "17232a17d104d118df6c88c599c556fd4b3519f44b255b7802814756e7d7fce8",
+      "width": 1425,
+      "height": 5051
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-home-390.png",
+      "sha256": "6033577247fbf62fadf49364e30acaa4540aa96fe9169df229ac4ff1127dfdbc",
+      "width": 375,
+      "height": 7330
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-products-1440.png",
+      "sha256": "b02e6231f7e6adc530232b12afdb361538dffdad30b614fad460e1fc43e66001",
+      "width": 1425,
+      "height": 3942
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-products-390.png",
+      "sha256": "d0ebd55994d7f54e65ba5a9bac15a89fa222e8a92e335422aad243b77028f44d",
+      "width": 375,
+      "height": 6096
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1440-zoom200.png",
+      "sha256": "1de1fb5b7fd83a58be99ae89f9219ec547ac7132c523f5797359fd76e9d87241",
+      "width": 1424,
+      "height": 7286
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1440-zoom200-section1.png",
+      "sha256": "73322facd96b03f80f9b3b1e77cce32caf5cad53cb97aaa78f2de8be1bc70abc",
+      "width": 1425,
+      "height": 1090
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1440-zoom200-section2.png",
+      "sha256": "216c92f16bfeb2a4f111b2ec2d9a340cc47e3bc2ba3a82888b6f2505f306254b",
+      "width": 1425,
+      "height": 2883
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1440-zoom200-section3.png",
+      "sha256": "cb49865a0a1e7b9b6bfcf6f57a87a07da1b9ec64724945f3d4ba39768253be26",
+      "width": 1425,
+      "height": 1816
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-rice-origins-1440-zoom200-footer.png",
+      "sha256": "aa239794b2609cd1f89697bc34c06e2deca24e39bd33ea9190a8bca759fcef0d",
+      "width": 1425,
+      "height": 1317
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-focus-rice-origins-1440.png",
+      "sha256": "25cd11b8f1f9c391e49693b0958668ae03471d83151e6a610139f96a0c62bf70",
+      "width": 1425,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-focus-rice-origins-1024.png",
+      "sha256": "d418a51de86a9078fe221c70bc988c43f0314520da97215dbe0f4f3bc1d9544a",
+      "width": 1009,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-menu-rice-origins-768.png",
+      "sha256": "1f57ab0ff8320f315d8c2f9e6899ec99093a49f33f47c555d90f762a7f33a599",
+      "width": 753,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-focus-rice-origins-768.png",
+      "sha256": "b78d6829e97b8fc069e23be68ac59492f0f079d15b0f12f5ddfe8efd5a2c9995",
+      "width": 753,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-menu-rice-origins-390.png",
+      "sha256": "f74484013cdd42aebfb0cd6c404ea530abb8ee713dd8488d736f90618ed30f3b",
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-focus-rice-origins-390.png",
+      "sha256": "5f36c9403e4eecf6fc5bbc8323a76b037846991e94cbb47a5df00d565561240e",
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-menu-rice-origins-320.png",
+      "sha256": "d92511326e7728d58f55b6939ab662e828cd8ffbe84c47a555b23703b2b7d7d2",
+      "width": 305,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-focus-rice-origins-320.png",
+      "sha256": "f1873b717a4af24bd4140212b9b7cd0cc55e3a7afd097a17724ed0d6914be183",
+      "width": 305,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-focus-home-1440.png",
+      "sha256": "a536708ce77eb9bb0dcf016bef3ed7839e5bf9de47c32856263fb669a1944751",
+      "width": 1425,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-menu-home-390.png",
+      "sha256": "a7d4cfea4e37d42f4d269ca22fd628603631327e5a99d99d0314766bd9865256",
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-focus-home-390.png",
+      "sha256": "07bbd95052183b6bcdf206a6c77e92308b3fd6d0b5b3e6fd69c3e9f06ef3f9f3",
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-focus-products-1440.png",
+      "sha256": "159b46d75859b78b6bbeac2374ae8645234272c13ccc7ecaad037a7741d60743",
+      "width": 1425,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-menu-products-390.png",
+      "sha256": "7de7b48227f1e69cc4901192a28e410afbcf5f6b562dd6429487d20aeb8f4d79",
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-focus-products-390.png",
+      "sha256": "adb40d52cb6136c94cb30d94b3fe8bae0f3cbca4b7121beb0972568f7662a42f",
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-true-rice-origins-1440.png",
+      "sha256": "8aad2b89c6e6bb68c0f46901ee15d953c3f13b9d1f5edeb966eea4ae77caf489",
+      "width": 1425,
+      "height": 413
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-true-rice-origins-1440-page.png",
+      "sha256": "3e55edb6274879758674ea25283daa9d157e679d25dd01cacfde511dd1355cce",
+      "width": 1440,
+      "height": 2487
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-true-rice-origins-390.png",
+      "sha256": "bff702050013e20972d5fa87675eb4abca88371a61b286d92fcdbad533214157",
+      "width": 375,
+      "height": 741
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-true-rice-origins-390-page.png",
+      "sha256": "e59b3706be8d5017549a776a1b5330135035c07e0486950f305d96fb3fe287b2",
+      "width": 390,
+      "height": 4112
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-true-home-1440.png",
+      "sha256": "8aad2b89c6e6bb68c0f46901ee15d953c3f13b9d1f5edeb966eea4ae77caf489",
+      "width": 1425,
+      "height": 413
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-true-home-390.png",
+      "sha256": "5555da0a11cee994a447820d954c80ae43956d2bce4c01368a5f2732de647401",
+      "width": 375,
+      "height": 741
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-true-products-1440.png",
+      "sha256": "24d4154a2d4ce6ce4226de077de362022d8123d0f2eaf088f0bc40b4ae20649f",
+      "width": 1425,
+      "height": 413
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-true-products-390.png",
+      "sha256": "fff40da4fa5102fd6601fe3f8051a2e05321b4aa7b0c72e8424c8fb517fda687",
+      "width": 375,
+      "height": 741
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-null-rice-origins-1440.png",
+      "sha256": "3a5e67a9b254139bda6e3a1db2e32d17843af4fa2eb9806069e1f2ada0731ee2",
+      "width": 1425,
+      "height": 489
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-null-rice-origins-1440-page.png",
+      "sha256": "c848b36dbe0be8f35b8f2826cc4aed6297b3c48ef2c8c6f7111d8cad04b52426",
+      "width": 1440,
+      "height": 2563
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-null-rice-origins-390.png",
+      "sha256": "ca879eab5bc6caf17a1e7a1872934472c733ec77453759dfeb04e55a7168d323",
+      "width": 375,
+      "height": 860
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-null-rice-origins-390-page.png",
+      "sha256": "afb496d0ae9eed98da32119519b6f1c069829c073d0edcefb73530fc70f6595e",
+      "width": 390,
+      "height": 4231
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-null-home-1440.png",
+      "sha256": "a6b7b61dbbed658316bb524dada1a555b68113ff7776674fa1c09304a09ef820",
+      "width": 1425,
+      "height": 489
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-null-home-390.png",
+      "sha256": "dd067904b602ecc06cfd30cd32e645418f0a404fbddf4c06263cb39dc9e9a1ab",
+      "width": 375,
+      "height": 860
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-null-products-1440.png",
+      "sha256": "94cbe6113df70f0a9faec21d23119a0975e126d9f68e51477a7fefed7bf42a71",
+      "width": 1425,
+      "height": 489
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-null-products-390.png",
+      "sha256": "5fe587041a5c4374e6cc6851427b855bd25da5d54dfbeded7568e77f2985e540",
+      "width": 375,
+      "height": 860
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-error-rice-origins-1440.png",
+      "sha256": "3a5e67a9b254139bda6e3a1db2e32d17843af4fa2eb9806069e1f2ada0731ee2",
+      "width": 1425,
+      "height": 489
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-error-rice-origins-1440-page.png",
+      "sha256": "c848b36dbe0be8f35b8f2826cc4aed6297b3c48ef2c8c6f7111d8cad04b52426",
+      "width": 1440,
+      "height": 2563
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-error-rice-origins-390.png",
+      "sha256": "ca879eab5bc6caf17a1e7a1872934472c733ec77453759dfeb04e55a7168d323",
+      "width": 375,
+      "height": 860
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-error-rice-origins-390-page.png",
+      "sha256": "afb496d0ae9eed98da32119519b6f1c069829c073d0edcefb73530fc70f6595e",
+      "width": 390,
+      "height": 4231
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-error-home-1440.png",
+      "sha256": "a6b7b61dbbed658316bb524dada1a555b68113ff7776674fa1c09304a09ef820",
+      "width": 1425,
+      "height": 489
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-error-home-390.png",
+      "sha256": "dd067904b602ecc06cfd30cd32e645418f0a404fbddf4c06263cb39dc9e9a1ab",
+      "width": 375,
+      "height": 860
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-error-products-1440.png",
+      "sha256": "94cbe6113df70f0a9faec21d23119a0975e126d9f68e51477a7fefed7bf42a71",
+      "width": 1425,
+      "height": 489
+    },
+    {
+      "path": "docs/evidence/visual/origins-04-fixture-error-products-390.png",
+      "sha256": "5fe587041a5c4374e6cc6851427b855bd25da5d54dfbeded7568e77f2985e540",
+      "width": 375,
+      "height": 860
+    }
+  ]
+}

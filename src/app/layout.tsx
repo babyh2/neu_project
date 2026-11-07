@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
+import { assets } from "@/content/assets";
+import { FontStyles } from "@/components/FontStyles";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -9,7 +12,24 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
-      <body className="min-h-full flex flex-col">{children}</body>
+      <head>
+        <FontStyles />
+      </head>
+      <body
+        className="min-h-full flex flex-col"
+        style={
+          {
+            "--paper-texture": assets.paperTexture.src
+              ? `url("${assets.paperTexture.src}")`
+              : "none",
+            "--paper-body-texture": assets.paperBodyTexture.src
+              ? `url("${assets.paperBodyTexture.src}")`
+              : "none",
+          } as CSSProperties
+        }
+      >
+        {children}
+      </body>
     </html>
   );
 }

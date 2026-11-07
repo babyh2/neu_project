@@ -29,7 +29,7 @@ export const homeContent = {
   },
   products: [
     {
-      imageId: "productSt25",
+      imageId: "homeSt25",
       linkId: "productSt25",
       label: "COASTAL FIELDS",
       title: "ST25 Ruộng Rươi",
@@ -37,7 +37,7 @@ export const homeContent = {
         "Long, translucent grains; soft, tender rice with a delicate aroma and a gently sweet finish",
     },
     {
-      imageId: "productSengCu",
+      imageId: "homeSengCu",
       linkId: "productSengCu",
       label: "NORTHWEST VIETNAM - HIGHLANDS",
       title: "Séng Cù Khoáng",
@@ -90,22 +90,7 @@ export const homeContent = {
       description: "Explore a growing-region collaboration and its development.",
     },
   ],
-  footer: {
-    address: "123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam",
-    contacts: [
-      { label: "Điện thoại:", value: "0906325885", linkId: "phone" },
-      { label: "CSKH:", value: "1900558863", linkId: "customerCare" },
-      { label: "Email:", value: "bm@gaobaominh.vn", linkId: "email" },
-    ],
-    social: [
-      { label: "Facebook", linkId: "facebook" },
-      { label: "Shopee", linkId: "shopee" },
-      { label: "Lazada", linkId: "lazada" },
-      { label: "TikTok", linkId: "tiktok" },
-    ],
-    policies: ["policy1", "policy2", "policy3", "policy4"],
-    certifications: ["certification1", "certification2"],
-  },
+  footer: siteContent.footer,
 } as const satisfies {
   navigation: readonly { label: string; linkId: LinkId }[];
   languages: readonly { label: string; linkId: LinkId }[];
@@ -134,11 +119,5 @@ export const homeContent = {
   };
   business: { description: string; linkId: LinkId };
   articles: readonly { imageId: ImageId; linkId: LinkId; title: string; description: string }[];
-  footer: {
-    address: string;
-    contacts: readonly { label: string; value: string; linkId: LinkId }[];
-    social: readonly { label: string; linkId: LinkId }[];
-    policies: readonly LinkId[];
-    certifications: readonly ImageId[];
-  };
+  footer: typeof siteContent.footer;
 };

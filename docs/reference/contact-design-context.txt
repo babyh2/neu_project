@@ -1,0 +1,201 @@
+Figma high-fidelity prototype reference only; not application source. Temporary asset URLs omitted. Owner supplies business assets/fonts later.
+const imgBrochureCanCcHtGo1 = "[temporary-asset-url-omitted]";
+const imgArtboard152 = "[temporary-asset-url-omitted]";
+const imgBrochureCanCcHtGo112 = "[temporary-asset-url-omitted]";
+const imgFanpageBm11 = "[temporary-asset-url-omitted]";
+const imgFanpageBm21 = "[temporary-asset-url-omitted]";
+const img101 = "[temporary-asset-url-omitted]";
+const img131 = "[temporary-asset-url-omitted]";
+const img141 = "[temporary-asset-url-omitted]";
+const img121 = "[temporary-asset-url-omitted]";
+
+export default function Contact() {
+  return (
+    <div className="bg-[#fff3f3] relative size-full" data-node-id="2004:78" data-name="Contact">
+      <div className="absolute h-[1021px] left-0 top-[-16px] w-[1448px]" data-node-id="2063:347" data-name="Brochure Căn Cước Hạt Gạo 1">
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBrochureCanCcHtGo1} />
+      </div>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Regular'] h-[34px] leading-[normal] left-[calc(50%-189.5px)] not-italic text-[#4d351b] text-[24px] text-center top-[37px] tracking-[1.92px] w-[103px]" data-node-id="2063:348">
+        HOME
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Regular'] h-[34px] leading-[normal] left-[calc(50%-77.5px)] not-italic text-[#4d351b] text-[24px] text-center top-[37px] tracking-[1.92px] w-[103px]" data-node-id="2063:349">
+        PRODUCT
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Regular'] h-[34px] leading-[normal] left-[calc(50%+34.5px)] not-italic text-[#4d351b] text-[24px] text-center top-[37px] tracking-[1.92px] w-[103px]" data-node-id="2063:350">
+        PARTNERS
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Regular'] leading-[normal] left-[calc(50%+146.5px)] not-italic text-[#4d351b] text-[24px] text-center top-[38px] tracking-[1.92px] w-[103px]" data-node-id="2063:351">
+        INSIGHT
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Regular'] leading-[normal] left-[calc(50%+243.5px)] not-italic text-[#4d351b] text-[24px] text-center top-[38px] tracking-[1.92px] w-[103px]" data-node-id="2063:352">
+        CONTACT
+      </p>
+      <div className="absolute contents left-[1174px] top-[27px]" data-node-id="2063:353">
+        <div className="absolute bg-[#677032] h-[53px] left-[1174px] rounded-[6px] shadow-[0px_4px_4px_0px_rgba(0,0,0,0.25)] top-[27px] w-[103px]" data-node-id="2063:354" />
+        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[30px] leading-[normal] left-[calc(50%+505.5px)] not-italic text-[#fff3f3] text-[24px] text-center top-[37px] tracking-[1.92px] w-[103px]" data-node-id="2063:355">
+          ORDER
+        </p>
+      </div>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[calc(50%+402.5px)] text-[#4d351b] text-[16px] text-center top-[44px] tracking-[1.28px] w-[103px]" data-node-id="2063:356">
+        EN/SE
+      </p>
+      <div className="absolute h-[139px] left-[152px] top-[-16px] w-[282px]" data-node-id="2063:357" data-name="Artboard 15 2">
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgArtboard152} />
+      </div>
+      <div className="absolute h-[888px] left-0 top-[921px] w-[1504px]" data-node-id="2113:355" data-name="Brochure Căn Cước Hạt Gạo (1) 12">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[119.46%] left-[-0.01%] max-w-none top-0 w-[100.02%]" src={imgBrochureCanCcHtGo112} />
+        </div>
+      </div>
+      <div className="absolute h-[888px] left-[-28px] top-[1755px] w-[1504px]" data-node-id="2113:356" data-name="Brochure Căn Cước Hạt Gạo (1) 13">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[119.46%] left-[-0.01%] max-w-none top-0 w-[100.02%]" src={imgBrochureCanCcHtGo112} />
+        </div>
+      </div>
+      <div className="absolute bg-white h-[928px] left-[77px] top-[195px] w-[1276px]" data-node-id="2118:769" />
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[86.81999969482422%] left-[163px] not-italic text-[#677032] text-[35.061px] top-[228px] w-[394px]" data-node-id="2118:770">
+        BAO MINH COMPANY
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[0] left-[163px] text-[#4d351b] text-[20.588px] text-justify top-[315px] tracking-[1.647px] w-[419px]" data-node-id="2118:772">
+        <span className="font-['Unbounded:Bold'] font-bold leading-[normal]">Address:</span>
+        <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">{` 123 Pho Dinh Cong Ha, Dinh COng Ward, Hoang Mai District, Hanoi, Vietnam`}</span>
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[0] left-[163px] text-[#4d351b] text-[20.588px] text-justify top-[429.88px] tracking-[1.647px] w-[589px]" data-node-id="2120:776">
+        <span className="font-['Unbounded:Bold'] font-bold leading-[normal]">Hotline:</span>
+        <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">{` (+84) 906 325 885`}</span>
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[0] left-[163px] text-[#4d351b] text-[20.588px] text-justify top-[497.88px] tracking-[1.647px] w-[589px]" data-node-id="2120:777">
+        <span className="font-['Unbounded:Bold'] font-bold leading-[normal]">Email:</span>
+        <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">{` bm@gaobaominh.vn`}</span>
+      </p>
+      <div className="absolute bg-[#d9d9d9] h-[508px] left-[162px] top-[566px] w-[422px]" data-node-id="2120:778" />
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[86.81999969482422%] left-[193px] not-italic text-[#4d351b] text-[25.895px] top-[588px] w-[291px]" data-node-id="2120:779">
+        CONTACT US
+      </p>
+      <div className="absolute bg-white h-[58px] left-[196px] top-[643px] w-[348px]" data-node-id="2120:780" />
+      <div className="absolute bg-white h-[58px] left-[196px] top-[726px] w-[348px]" data-node-id="2120:782" />
+      <div className="absolute bg-white h-[58px] left-[196px] top-[809px] w-[348px]" data-node-id="2120:783" />
+      <div className="absolute bg-white h-[165px] left-[196px] top-[885px] w-[348px]" data-node-id="2120:784" />
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[normal] left-[223px] text-[20.588px] text-[rgba(77,53,27,0.58)] text-justify top-[659px] tracking-[1.647px] w-[220px]" data-node-id="2120:785">
+        Full name
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[normal] left-[223px] text-[20.588px] text-[rgba(77,53,27,0.58)] text-justify top-[743px] tracking-[1.647px] w-[220px]" data-node-id="2120:786">
+        Email
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[normal] left-[223px] text-[20.588px] text-[rgba(77,53,27,0.58)] text-justify top-[825px] tracking-[1.647px] w-[220px]" data-node-id="2120:788">
+        Phone number
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[normal] left-[224px] text-[20.588px] text-[rgba(77,53,27,0.58)] text-justify top-[904px] tracking-[1.647px] w-[220px]" data-node-id="2120:787">
+        Message
+      </p>
+      <div className="absolute contents left-0 top-[1187px]" data-node-id="2122:1011">
+        <div className="absolute bg-white h-[467px] left-0 top-[1196px] w-[1440px]" data-node-id="2122:1012" />
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[0] left-[224px] text-[#271d1d] text-[14px] top-[1326px] tracking-[1.12px] w-[371px]" data-node-id="2122:1013">
+          <span className="leading-[normal]">{`Address: `}</span>
+          <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">{`123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam `}</span>
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[0] left-[224px] text-[#271d1d] text-[14px] top-[1391px] tracking-[1.12px] w-[371px]" data-node-id="2122:1014">
+          <span className="leading-[normal]">{`Điện thoại: `}</span>
+          <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">0906325885</span>
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[652px] text-[#271d1d] text-[14px] top-[1318px] tracking-[1.12px] w-[371px]" data-node-id="2122:1015">
+          Privacy Policy
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[868px] text-[#271d1d] text-[14px] top-[1318px] tracking-[1.12px] w-[371px]" data-node-id="2122:1016">
+          Shopping Guide
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[652px] text-[#271d1d] text-[14px] top-[1347px] tracking-[1.12px] w-[371px]" data-node-id="2122:1017">
+          Shipping Policy
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[868px] text-[#271d1d] text-[14px] top-[1347px] tracking-[1.12px] w-[371px]" data-node-id="2122:1018">
+          Paymet Guide
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[652px] text-[#271d1d] text-[14px] top-[1376px] tracking-[1.12px] w-[203px]" data-node-id="2122:1019">{`Return & Exchage Policy`}</p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[868px] text-[#271d1d] text-[14px] top-[1376px] tracking-[1.12px] w-[371px]" data-node-id="2122:1020">
+          Delivery Guide
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold h-[22px] leading-[normal] left-[652px] text-[#271d1d] text-[14px] top-[1421px] tracking-[1.12px] w-[371px]" data-node-id="2122:1021">
+          Terms of Use
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[868px] text-[#271d1d] text-[14px] top-[1405px] tracking-[1.12px] w-[371px]" data-node-id="2122:1022">
+          Terms of Service
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[0] left-[224px] text-[#271d1d] text-[14px] top-[1437px] tracking-[1.12px] w-[371px]" data-node-id="2122:1023">
+          <span className="leading-[normal]">{`CSKH: `}</span>
+          <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">1900558863</span>
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[0] left-[224px] text-[#271d1d] text-[14px] top-[1483px] tracking-[1.12px] w-[371px]" data-node-id="2122:1024">
+          <span className="leading-[normal]">{`Email: `}</span>
+          <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">bm@gaobaominh.vn</span>
+        </p>
+        <p className="[word-break:break-word] absolute font-['UTM_Talling:Regular'] leading-[normal] left-[679px] not-italic text-[#4d351b] text-[24.36px] top-[1276px] tracking-[1.9488px] whitespace-nowrap" data-node-id="2122:1025">
+          POLICIES
+        </p>
+        <p className="[word-break:break-word] absolute font-['UTM_Talling:Regular'] leading-[normal] left-[895px] not-italic text-[#4d351b] text-[24.36px] top-[1276px] tracking-[1.9488px] whitespace-nowrap" data-node-id="2122:1026">
+          Customer Guide
+        </p>
+        <p className="[word-break:break-word] absolute font-['UTM_Talling:Regular'] leading-[normal] left-[1083px] not-italic text-[#4d351b] text-[24.36px] top-[1276px] tracking-[1.9488px] whitespace-nowrap" data-node-id="2122:1027">
+          CERTIFICATION
+        </p>
+        <div className="absolute left-[979px] size-[240px] top-[1250px]" data-node-id="2122:1028" data-name="Fanpage BM (1) 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFanpageBm11} />
+        </div>
+        <div className="absolute left-[1142px] size-[172px] top-[1266px]" data-node-id="2122:1029" data-name="Fanpage BM (2) 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFanpageBm21} />
+        </div>
+        <div className="absolute h-[156px] left-[206px] top-[1187px] w-[317px]" data-node-id="2122:1030" data-name="Artboard 15 3">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgArtboard152} />
+        </div>
+        <CodeConnectSnippet data-node-id="2122:1031" data-name="location_on">
+          {/* Material 3 Design Kit component */}
+          <LocationOn />
+        </CodeConnectSnippet>
+        <CodeConnectSnippet data-node-id="2122:1032" data-name="Phone call">
+          {/* Simple Design System component */}
+          <PhoneCall />
+        </CodeConnectSnippet>
+        <CodeConnectSnippet data-node-id="2122:1033" data-name="Phone call">
+          {/* Simple Design System component */}
+          <PhoneCall />
+        </CodeConnectSnippet>
+        <CodeConnectSnippet data-node-id="2122:1034" data-name="mark_email_unread">
+          {/* Material 3 Design Kit component */}
+          <MarkEmailUnread />
+        </CodeConnectSnippet>
+        <div className="absolute left-[174px] size-[112px] top-[1484px]" data-node-id="2122:1035" data-name="10 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img101} />
+        </div>
+        <div className="absolute left-[318px] size-[87px] top-[1498px]" data-node-id="2122:1036" data-name="13 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img131} />
+        </div>
+        <div className="absolute left-[405px] size-[66px] top-[1509px]" data-node-id="2122:1037" data-name="14 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img141} />
+        </div>
+        <div className="absolute left-[466px] size-[88px] top-[1500px]" data-node-id="2122:1038" data-name="12 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img121} />
+        </div>
+        <CodeConnectSnippet data-node-id="2122:1039" data-name="XR/Building Blocks/Surface high/Icon button toggleable">
+          {/* Material 3 Design Kit component */}
+          <XRBuildingBlocksSurfaceHighIconButtonToggleable booleanShowFocusIndicator={false} showFocusIndicator={false} instanceSwapIconSelected="2052:212" iconSelected="2052:212" instanceSwapIcon="2052:210" icon="2052:210" variantSelected="False" selected="False" variantState="Enabled" state="Enabled">
+            <Icon />
+            <Icon />
+          </XRBuildingBlocksSurfaceHighIconButtonToggleable>
+        </CodeConnectSnippet>
+        <CodeConnectSnippet data-node-id="2122:1040" data-name="XR/Building Blocks/Surface high/Icon button toggleable">
+          {/* Material 3 Design Kit component */}
+          <XRBuildingBlocksSurfaceHighIconButtonToggleable booleanShowFocusIndicator={false} showFocusIndicator={false} instanceSwapIconSelected="2052:212" iconSelected="2052:212" instanceSwapIcon="2052:210" icon="2052:210" variantSelected="False" selected="False" variantState="Enabled" state="Enabled">
+            <Icon />
+            <Icon />
+          </XRBuildingBlocksSurfaceHighIconButtonToggleable>
+        </CodeConnectSnippet>
+        <CodeConnectSnippet data-node-id="2122:1041" data-name="XR/Building Blocks/Surface high/Icon button toggleable">
+          {/* Material 3 Design Kit component */}
+          <XRBuildingBlocksSurfaceHighIconButtonToggleable booleanShowFocusIndicator={false} showFocusIndicator={false} instanceSwapIconSelected="2052:212" iconSelected="2052:212" instanceSwapIcon="2052:210" icon="2052:210" variantSelected="False" selected="False" variantState="Enabled" state="Enabled">
+            <Icon />
+            <Icon />
+          </XRBuildingBlocksSurfaceHighIconButtonToggleable>
+        </CodeConnectSnippet>
+      </div>
+    </div>
+  );
+}

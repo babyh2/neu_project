@@ -38,3 +38,11 @@ Ngày chốt harness: 2026-11-06, Asia/Saigon.
 ## Cập nhật yêu cầu2026-11-07 — Product
 
 Các mô tả chưa có commit/17 staged ở phần baseline2026-11-06 là lịch sử. Hiện repo main có commit7b6cef2, Home đã xong cấu trúc và được chủ dự án xác nhận done. Mở phạm vi Product theo frame2003:13; chỉ xây harness lần này, ảnh/font/URL bổ sung sau. Product tasks/3sessions theo active/product.md, Home plan vào completed, status schema vẫn passing cho done. Không tự code Product hoặc mở backend/pages khác.
+
+## Yêu cầu mới — footer và Rice Origins (2026-11-07)
+
+Chủ dự án yêu cầu xây tiếp harness: Product có footer/contact y hệt Home; các trang sau giữ navigation/logo/footer; trang thứ ba Rice Origins theo Figma canvas2001:10, frame2004:62. Ảnh/link cấp sau. Chỉ làm một việc một thời điểm, chia prompt phù hợp cửa sổ phiên. Thư mục skill người dùng `.agent/skills/UI_UX_skill/ui-ux-pro-max-skill`, entry thực `.claude/skills/ui-ux-pro-max/SKILL.md`; chỉ đọc, không sửa/scan/format cả folder. Yêu cầu thay no-footer cũ theo ADR005. Không yêu cầu triển khai UI ngay trong lượt harness.
+
+## Yêu cầu tiếp theo — Partner, Insight, Contact và QA toàn dự án
+
+Chủ dự án xác nhận3pages Partner/Insight/Contact trong canvas2001:10, yêu cầu hoàn thiện trực tiếp harness hiện có và viết prompt cho các phiên triển khai, giữ các ràng buộc trước. Sau lượt quota bị chặn, người dùng đổi tài khoản và yêu cầu thử lại; connector vẫn trả quota Starter cho3frames tại lần thử. Harness ghi rõ visual gates, không bịa ảnh/context hoặc yêu cầu mở chat khác để xây bộ xương. Tài nguyên/link vẫn cấp sau, chỉ một feature một thời điểm.

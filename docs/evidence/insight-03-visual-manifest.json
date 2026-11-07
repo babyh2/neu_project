@@ -1,0 +1,312 @@
+{
+  "checked_at": "2026-11-07T05:36:29.294Z",
+  "snapshot": "65b7acf0d52777227ef327a79229c6b7b75334315549e5e6282cc00edf6db80f",
+  "browser": "Chrome 156.0.8078.80, native Chrome DevTools responsive UI, DPR 2, 100%; actual browser zoom 200% additionally observed",
+  "method": "Native computer-use screenshots exported using Capture full size screenshot; viewport height 3000 may leave blank paper after footer. Zoom screenshots are window captures.",
+  "screenshots": [
+    {
+      "path": "docs/evidence/visual/insight-03-1024.png",
+      "width": 2048,
+      "height": 6000,
+      "sha256": "0d05bfcde53c15fb12fe34c3d96f5d456a248d101cd825a36f71c290fc56376d",
+      "saved_at": "2026-11-07T05:26:42.693Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-1440-overview.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "88943615582080152c635bb442b15c33e66dcb1973cdec118f88961e0d27f45f",
+      "saved_at": "2026-11-07T05:26:06.447Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-1440.png",
+      "width": 2880,
+      "height": 6000,
+      "sha256": "a1dfd3df252b67c82803f0b43a077c05e4a523d7dff34cf4679d0884c3034b92",
+      "saved_at": "2026-11-07T05:26:20.508Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-320.png",
+      "width": 640,
+      "height": 10288,
+      "sha256": "be13ba00aaf91ac7712b8275132d977acd1b3ddce06861deccfd963a0b0ad20c",
+      "saved_at": "2026-11-07T05:27:06.978Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-390.png",
+      "width": 780,
+      "height": 9868,
+      "sha256": "b2459c04e4a97f8d35bfcdf8e4e92aa133e5eccb2e3d2c507d01eef31f00dd54",
+      "saved_at": "2026-11-07T05:27:01.262Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-768.png",
+      "width": 1536,
+      "height": 6790,
+      "sha256": "b5bb43209e43bdfb3aaeb585450047ee09535d24b6d418ea7fe5a54dea32f72c",
+      "saved_at": "2026-11-07T05:26:54.752Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-clean.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "03b9de3bfd18f79388ae9ad300dbb28352160b4d2108731256699810dbd424e3",
+      "saved_at": "2026-11-07T05:32:51.028Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-fixture-error-1440.png",
+      "width": 2880,
+      "height": 6000,
+      "sha256": "062c9b52027384c2094eb5d9278b654b44c7d9143e3481bc8b4ed7fb0af9d2e1",
+      "saved_at": "2026-11-07T05:31:01.729Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-fixture-error-390.png",
+      "width": 780,
+      "height": 9868,
+      "sha256": "e333abdb94c289f9ea9ac83e86587a1c950859faea2204e53299348c5035807d",
+      "saved_at": "2026-11-07T05:30:44.909Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-fixture-null-1440.png",
+      "width": 2880,
+      "height": 6000,
+      "sha256": "bcb7cad96e1321ffbcbf7faf0b28745f19a0aff8e5e3a433b543f935a00dca74",
+      "saved_at": "2026-11-07T05:31:18.087Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-fixture-null-390.png",
+      "width": 780,
+      "height": 9868,
+      "sha256": "773253826b37db6683f91d7bdc9062201b74e437f6088b6621673a0b4418a291",
+      "saved_at": "2026-11-07T05:31:27.600Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-fixture-true-1440.png",
+      "width": 2880,
+      "height": 6000,
+      "sha256": "a66d59e33f097cdbc4e9f9019407b3a876c5c0fd42b907838698d832fed50d2b",
+      "saved_at": "2026-11-07T05:30:06.629Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-fixture-true-390.png",
+      "width": 780,
+      "height": 9654,
+      "sha256": "6d86b6b0445fd428f6e16badf166b4b7603fa6382c8d3c54979fd0ca3a4fddfc",
+      "saved_at": "2026-11-07T05:30:17.813Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-menu-escape.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "1d8c4bb970028cf62eab27a9d8c576517720c33e8884b2467531e712283d6e98",
+      "saved_at": "2026-11-07T05:33:15.354Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-menu-focus.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "48d70dd0cb70d2a97d7da3bd1928bbfad00e79749478126618856972ded7c464",
+      "saved_at": "2026-11-07T05:33:07.915Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-regression-home-1440.png",
+      "width": 2880,
+      "height": 10100,
+      "sha256": "6335e66461ece6ab0e770358a62589f5c9b640236fd7cc4d313ba599f357c184",
+      "saved_at": "2026-11-07T05:27:55.583Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-regression-home-390.png",
+      "width": 780,
+      "height": 14782,
+      "sha256": "7226e47e5f83a8941fefabac3d8e77216f4e0a8f6fda9da685cdb321101819c7",
+      "saved_at": "2026-11-07T05:28:07.039Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-regression-partners-1440.png",
+      "width": 2880,
+      "height": 8680,
+      "sha256": "77e39396f04a90168fcc0eba19951841372d5ff43990aa7279726a9466eacc97",
+      "saved_at": "2026-11-07T05:28:40.498Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-regression-partners-390.png",
+      "width": 780,
+      "height": 14166,
+      "sha256": "0ddf04408f0fb95ef955386f2282d8751aac60abb9fef1abea216cc07944102f",
+      "saved_at": "2026-11-07T05:28:54.173Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-regression-products-1440.png",
+      "width": 2880,
+      "height": 7880,
+      "sha256": "d85fb5f472a8ba723be2bb3fdf0c01640905109c773d65ccf64b04ff5f9e8f95",
+      "saved_at": "2026-11-07T05:28:17.555Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-regression-products-390.png",
+      "width": 780,
+      "height": 12228,
+      "sha256": "d112f0402ce3805041777083ec171010a4098cba38d398ee7b0218c2ab23d39b",
+      "saved_at": "2026-11-07T05:28:21.424Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-regression-rice-origins-1440.png",
+      "width": 2880,
+      "height": 6000,
+      "sha256": "31e096713d80ecd1f3e2694311d2e2efe8565db6c13f91053c6b5de5b2284b2f",
+      "saved_at": "2026-11-07T05:28:29.738Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-regression-rice-origins-390.png",
+      "width": 780,
+      "height": 8462,
+      "sha256": "d3d1daf0de395a1ff304abe8bc33d2c32622b0f7c0d9cfdcb1eff0c3dc367a1d",
+      "saved_at": "2026-11-07T05:28:32.490Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-0.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "a2614a76708b6af225990aa33f7583bc370aa89b532ca2a0066d1a9744b2f900",
+      "saved_at": "2026-11-07T05:25:39.991Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-1.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "c84fa134c6a72947b3712aa05df78040ea34fa467f1015a8db157c3b2b782e41",
+      "saved_at": "2026-11-07T05:25:40.488Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-2.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "6b456cb9b1ddc64ab3caa85c669f5f1c1641c52a55f6a5c946439c83c11cfacb",
+      "saved_at": "2026-11-07T05:25:41.010Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-3.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "07e9408387ce63ca53b1398db25bac30ab09e051e46f477d3392a1a453d81add",
+      "saved_at": "2026-11-07T05:25:41.483Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-4.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "6f11158abcd011051593568364a3aa93233fddcb6d44b5b80775c5a62f222e31",
+      "saved_at": "2026-11-07T05:25:41.949Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-5.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "05f69eae9ba8962311c63c7fad8b05b1de11f54b0b65aaecfa8a695e82dd7cf2",
+      "saved_at": "2026-11-07T05:25:42.380Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-6.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "cac6353862cb523a299982b01a001c99f26a1fe7ca0dbda145e2ed7ae3751ee0",
+      "saved_at": "2026-11-07T05:25:42.917Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-7.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "6944c367b792a25ea4a42e257d5747bde68b81c80caf87436ccd2733ca76bfa0",
+      "saved_at": "2026-11-07T05:25:43.361Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-8.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "14db03f9b56912bb5972afc9e6fa03c7cabe601dcd0dd4c82fc7b005180ed282",
+      "saved_at": "2026-11-07T05:25:43.914Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-featured.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "fed7a18d1363d4bb273b2046e46ad78ca40b8a0cd85190f0743511e1bfafc36d",
+      "saved_at": "2026-11-07T05:25:31.826Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-footer-0.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "384755f04003e284f3d2198591d909968cb63e7f4a04a658de35d2f4b4788dc7",
+      "saved_at": "2026-11-07T05:25:50.151Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-footer-1.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "883e4cf4dbc4592d3e64f8ba8bd2684dc8ce87559f360dbf680c5919552950ec",
+      "saved_at": "2026-11-07T05:25:50.620Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-footer-2.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "3be02842562172e00cbb158d72351791981238d504d0842a8a67e052e9e277ca",
+      "saved_at": "2026-11-07T05:25:51.119Z"
+    },
+    {
+      "path": "docs/evidence/visual/insight-03-zoom200-topics.png",
+      "width": 9437184,
+      "height": 4292542531,
+      "sha256": "395f9f2b395541dcd391b2a2b4bc4e6a5e1382b5b3a497df59080eebcbbd9eea",
+      "saved_at": "2026-11-07T05:25:39.475Z"
+    }
+  ],
+  "contrast": [
+    {
+      "label": "body/CTA/pending on brown",
+      "fg": "#ffffff",
+      "bg": "#4d351b",
+      "minimum": 4.5,
+      "ratio": 11.41
+    },
+    {
+      "label": "large bold titles on brown",
+      "fg": "#dc9721",
+      "bg": "#4d351b",
+      "minimum": 3,
+      "ratio": 4.61
+    },
+    {
+      "label": "hero large heading",
+      "fg": "#677032",
+      "bg": "#f7f3e9",
+      "minimum": 3,
+      "ratio": 4.81
+    },
+    {
+      "label": "body on paper",
+      "fg": "#4d351b",
+      "bg": "#f7f3e9",
+      "minimum": 4.5,
+      "ratio": 10.3
+    },
+    {
+      "label": "placeholder label on darkest gradient",
+      "fg": "#685c48",
+      "bg": "#ded6c3",
+      "minimum": 4.5,
+      "ratio": 4.52
+    }
+  ],
+  "accessibility": {
+    "articles": 6,
+    "hero_heading": 1,
+    "fixture_explore_links": 7,
+    "menu": "Keyboard Tab/Enter opened; Escape closed; visible focus screenshots saved"
+  },
+  "regression": "Home/Product/Rice Origins/Partner screenshots at 1440/390 visually reviewed; no layout regression observed",
+  "environment": "Normal-profile extension injected checked-element classes and caused hydration warnings in dev fixture. Clean incognito load produced only GET 200, no new hydration warnings. No app changes made for extension injection."
+}

@@ -1,0 +1,127 @@
+								143 document Insight | Bao Minh Value: http://localhost:3117/insights ID: RootWebArea
+									144 tiêu đề
+										145 link Bao Minh — Bao Minh logo pending BAO MINH Value: http://localhost:3117/
+											146 hình ảnh Bao Minh — Bao Minh logo pending
+										331 button Menu
+									172 main
+										173 khu vực Stories from the fields and beyond.
+											174 text - FIELD NOTES & PERSPECTIVES
+											175 heading Stories from the fields and beyond. ID: insight-title
+											176 text Explore the rice varieties, people, landscapes and ideas shaping the Vietnamese rice journey.
+										177 khu vực Thirty years with Vietnamese rice.
+											178 heading Thirty years with Vietnamese rice. ID: insight-featured-title
+											179 text A look at Bao Minh journey in the rice sector, ít rice portfolio and ít connections with growing communities.
+											180 group (disabled)
+												181 text EXPLORE
+												182 text Coming soon
+										183 khu vực Knowledge rooted in the land.
+											184 text - EXPLORE TOPICS
+											185 heading Knowledge rooted in the land. ID: insight-topics-title
+											186 article
+												187 hình ảnh Award ceremony and group on stage — Image pending
+												188 heading Bring Vietnamese rice heritage to the word
+												189 text Company milestones, brand development and the journey to introduce Vietnamese rice to wider markets.
+												190 group (disabled)
+													191 text EXPLORE
+													192 text Coming soon
+											193 article
+												194 hình ảnh People loading rice bags beside a truck — Image pending
+												195 heading ST25 Ruộng Rươi: a story from Hai Phong
+												196 text Discover the Chi Minh rice landscape the rice-ragworm ecosystem behind this featured rice.
+												197 group (disabled)
+													198 text EXPLORE
+													199 text Coming soon
+											200 article
+												201 hình ảnh Article about organic rice in Dong Phu — Image pending
+												202 heading Developing the organic rice value chain in Dong Phu
+												203 text New coverage on the growing-area colllaboration and organic rice development in Dong Phu.
+												204 group (disabled)
+													205 text EXPLORE
+													206 text Coming soon
+											207 article
+												208 hình ảnh People viewing products on a supermarket shelf — Image pending
+												209 heading Sharing Vietnamese agricultural products in Indonesia
+												210 text A look at Bao Minh’s participation in an international event in Jakarta.
+												211 group (disabled)
+													212 text EXPLORE
+													213 text Coming soon
+											214 article
+												215 hình ảnh Speaker at a food safety discussion — Image pending
+												216 heading Digital transformation and food safety
+												217 text Company participation in a discussion on digital transformation in food safety.
+												218 group (disabled)
+													219 text EXPLORE
+													220 text Coming soon
+											221 article
+												222 hình ảnh Colorful bags of rice — Image pending
+												223 heading Queen Rice: specialty grains with a story
+												224 text Explore the premium collection and the regional identuty behine selected products.
+												225 group (disabled)
+													226 text EXPLORE
+													227 text Coming soon
+									228 chân trang
+										229 link Bao Minh — Image pending BAO MINH Value: http://localhost:3117/
+											230 hình ảnh Bao Minh — Image pending
+										231 text Address:
+										232 text 123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam
+										233 text Điện thoại:
+										234 text 
+										235 group (disabled)
+											236 text 0906325885
+											237 text Coming soon
+										238 text CSKH:
+										239 text 
+										240 group (disabled)
+											241 text 1900558863
+											242 text Coming soon
+										243 text Email:
+										244 text 
+										245 group (disabled)
+											246 text bm@gaobaominh.vn
+											247 text Coming soon
+										248 group (disabled)
+											249 text Facebook
+											250 text Coming soon
+										251 group (disabled)
+											252 text Shopee
+											253 text Coming soon
+										254 group (disabled)
+											255 text Lazada
+											256 text Coming soon
+										257 group (disabled)
+											258 text TikTok
+											259 text Coming soon
+										260 heading POLICIES
+										261 group (disabled)
+											262 text Privacy Policy
+											263 text Coming soon
+										264 group (disabled)
+											265 text Privacy Policy
+											266 text Coming soon
+										267 group (disabled)
+											268 text Privacy Policy
+											269 text Coming soon
+										270 group (disabled)
+											271 text Privacy Policy
+											272 text Coming soon
+										273 heading POLICIES
+										274 group (disabled)
+											275 text Privacy Policy
+											276 text Coming soon
+										277 group (disabled)
+											278 text Privacy Policy
+											279 text Coming soon
+										280 group (disabled)
+											281 text Privacy Policy
+											282 text Coming soon
+										283 group (disabled)
+											284 text Privacy Policy
+											285 text Coming soon
+										286 heading CERTIFICATION
+										287 hình ảnh Certification artwork pending — Certification pending
+										288 hình ảnh Verification artwork pending — Certification pending
+									311 group
+										312 group ID: devtools-indicator
+											313 button Open Next.js Dev Tools ID: next-logo
+												314 hình ảnh
+									315 alert

@@ -1,3 +1,5 @@
+> Plan lịch sử cho PRODUCT-01..04 đã QA. Backlog mới và override no-footer ở [footer-origins](footer-origins.md). Không chạy lại các bước cũ; features.json sở hữu trạng thái.
+
 # Execution plan — Product
 
 Nguồn trạng thái duy nhất: [features](../features.json). [Spec](../../design/product.md), [contracts](../../product-implementation.md). Home đã done/passing với placeholder, không làm lại. Plan này ghi file **dự kiến**, chưa khẳng định chúng đã tồn tại. Mỗi lần một feature active.

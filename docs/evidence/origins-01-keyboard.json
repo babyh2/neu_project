@@ -1,0 +1,118 @@
+{
+  "checked_at": "2026-11-07T00:35:05.131Z",
+  "snapshot": "6c053670f0f55e211db41f3eaa8320d2c9f872e2b18755df5d601f11c0cd2e4e",
+  "results": [
+    {
+      "path": "/",
+      "width": 1440,
+      "menu": null,
+      "focus": {
+        "class": "brand",
+        "outline": "solid",
+        "width": "3px"
+      },
+      "footer": {
+        "footer": true,
+        "tag": "A",
+        "href": "/",
+        "visible": true
+      }
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "menu": {
+        "expanded": "true",
+        "current": [
+          "HOME"
+        ],
+        "items": 6
+      },
+      "focus": {
+        "class": "menu-toggle",
+        "outline": "solid",
+        "width": "3px"
+      },
+      "footer": {
+        "footer": true,
+        "tag": "A",
+        "href": "/",
+        "visible": true
+      }
+    },
+    {
+      "path": "/products",
+      "width": 1440,
+      "menu": null,
+      "focus": {
+        "class": "brand",
+        "outline": "solid",
+        "width": "3px"
+      },
+      "footer": {
+        "footer": true,
+        "tag": "A",
+        "href": "/",
+        "visible": true
+      }
+    },
+    {
+      "path": "/products",
+      "width": 390,
+      "menu": {
+        "expanded": "true",
+        "current": [
+          "PRODUCTComing soon"
+        ],
+        "items": 6
+      },
+      "focus": {
+        "class": "menu-toggle",
+        "outline": "solid",
+        "width": "3px"
+      },
+      "footer": {
+        "footer": true,
+        "tag": "A",
+        "href": "/",
+        "visible": true
+      }
+    },
+    {
+      "path": "/rice-origins",
+      "width": 1440,
+      "menu": null,
+      "focus": {
+        "class": "brand",
+        "outline": "solid",
+        "width": "3px"
+      },
+      "footer": {
+        "footer": true,
+        "tag": "A",
+        "href": "/",
+        "visible": true
+      }
+    },
+    {
+      "path": "/rice-origins",
+      "width": 390,
+      "menu": {
+        "expanded": "true",
+        "current": [],
+        "items": 6
+      },
+      "focus": {
+        "class": "menu-toggle",
+        "outline": "solid",
+        "width": "3px"
+      },
+      "footer": {
+        "footer": true,
+        "tag": "A",
+        "href": "/",
+        "visible": true
+      }
+    }
+  ]
+}

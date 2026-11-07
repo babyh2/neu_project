@@ -1,3 +1,5 @@
+> Phạm vi PRODUCT-01..04 lịch sử. Yêu cầu footer mới ở [ADR005](decisions/005-shared-footer-rice-origins.md) và [contract PRODUCT-05](rice-origins-implementation.md) thay mọi chỉ dẫn không dùng Footer bên dưới. Shared types/navigation đã triển khai; không thực hiện refactor lần nữa.
+
 # Product — contracts và ranh giới triển khai
 
 Nguồn giao diện: [Product spec](design/product.md). Quy tắc nullable chung: [contracts](contracts.md). Kế hoạch: [execution plan](plans/active/product.md). Contract này đã được triển khai và QA cấu trúc theo [Product acceptance](evidence/product-acceptance.md); mô tả các bước PRODUCT-01 bên dưới giữ ngữ cảnh kế hoạch ban đầu.

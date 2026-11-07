@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-11-07T00:55:06.247Z",
+  "beforeSnapshot": "55c3c49d352a72070bab680301bb518c8cc3215aa44675c6cd5420b499d6ba3b",
+  "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+  "changed": [
+    "src/components/rice-origins/RiceOriginsPage.tsx",
+    "tests/next-server.test.mjs",
+    "tests/rice-origins-contracts.test.mjs"
+  ],
+  "added": [
+    "src/components/rice-origins/PlaceFactors.tsx",
+    "src/components/rice-origins/place-factors.css"
+  ],
+  "deleted": [],
+  "stagedUnchanged": true,
+  "unchangedFiles": 143,
+  "registryFiles": [
+    {
+      "path": "src/content/assets.ts",
+      "before": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "after": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "unchanged": true
+    },
+    {
+      "path": "src/content/links.ts",
+      "before": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173",
+      "after": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173",
+      "unchanged": true
+    }
+  ],
+  "fixture": "No fixtures needed for static text-only section; no registry or public asset writes. Previous fixture evidence remains scoped to ORIGINS-01/02."
+}

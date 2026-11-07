@@ -1,4 +1,5 @@
 import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 import { CollectionHero } from "./CollectionHero";
 import { RiceProfile } from "./RiceProfile";
 import { CollectionGrid } from "./CollectionGrid";
@@ -15,6 +16,7 @@ export function ProductPage() {
         ))}
         <CollectionGrid />
       </main>
+      <Footer />
     </div>
   );
 }

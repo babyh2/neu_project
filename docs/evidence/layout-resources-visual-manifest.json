@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-11-07T07:12:56.378Z",
+  "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+  "images": [
+    {
+      "path": "docs/evidence/visual/layout-resources-home-1440.jpg",
+      "viewport": 1440,
+      "route": "/",
+      "sha256": "4c99e62066cd57a980088676f7e68c148a60f460cb54ccb52914b8c4855902f5"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-products-1440.jpg",
+      "viewport": 1440,
+      "route": "/products",
+      "sha256": "9a2693fddb2458621052085474999432b8fb89449cfd7f5ee59c976664b7c757"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-rice-origins-1440.jpg",
+      "viewport": 1440,
+      "route": "/rice-origins",
+      "sha256": "0a4f3b64c0a4e0ceb58a508f4348be0dd895bff2ba61bc4207fcc3f059574c93"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-partners-1440.jpg",
+      "viewport": 1440,
+      "route": "/partners",
+      "sha256": "76caadc89578ff5753ac7cfa6e4a67ee09a5bbd58a0002e3e8b331ca9388230d"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-insights-1440.jpg",
+      "viewport": 1440,
+      "route": "/insights",
+      "sha256": "0c25e35763e49efcf1066e0bdb0301a509a6635d3bc68ad8adfcf8fc705f380b"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-contact-1440.jpg",
+      "viewport": 1440,
+      "route": "/contact",
+      "sha256": "355464ce551ce84d6f61adccf3a91d8211bcf655c837cd45bb0aa7de8038b76e"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-home-390.jpg",
+      "viewport": 390,
+      "route": "/",
+      "sha256": "3a4bb160d2582653074bd973507f137fa8f1cefd922196f52f6496deab1252c5"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-products-390.jpg",
+      "viewport": 390,
+      "route": "/products",
+      "sha256": "e99b6a80d5608d8d266789a90002c1bb6f155d61e54b54b3b1c3c5f3e2ceb74c"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-rice-origins-390.jpg",
+      "viewport": 390,
+      "route": "/rice-origins",
+      "sha256": "b31417a0efa708f8e601e4a8b1971bfac50ca7dc29e0c631ddc5d57745ce2f42"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-partners-390.jpg",
+      "viewport": 390,
+      "route": "/partners",
+      "sha256": "9e439bd638dfeb46ca570b3bfa4d237cb4ca37358cdccb1879c9455da1aea5a6"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-insights-390.jpg",
+      "viewport": 390,
+      "route": "/insights",
+      "sha256": "b913854c67781454874b0aac8756265d701e34b1b6f10617fbfe4263e0e51d4c"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-contact-390.jpg",
+      "viewport": 390,
+      "route": "/contact",
+      "sha256": "c5c330c2c73f8690c7987026538b1bfde22ca7a98d097ff09292cf89f3961e70"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-home-320.jpg",
+      "viewport": 320,
+      "route": "/",
+      "sha256": "874fc3b7f8d4a0f23e86248649a6d37335e06742791b33d26d4b476b30c854e9"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-products-320.jpg",
+      "viewport": 320,
+      "route": "/products",
+      "sha256": "8f7a42d6de56e2a6dc4d34aabdfd3ca9491728656c4ce4fbcad104fd6fc26c64"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-rice-origins-320.jpg",
+      "viewport": 320,
+      "route": "/rice-origins",
+      "sha256": "68256f3a2f427aa9d1f26d9125a4f130ff05ddf9380e0e5b19c254e9743aa70f"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-partners-320.jpg",
+      "viewport": 320,
+      "route": "/partners",
+      "sha256": "1f9a8766fd186d59649044eaf56d84db98e770b18e73071bfaa2064b38e984f1"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-insights-320.jpg",
+      "viewport": 320,
+      "route": "/insights",
+      "sha256": "48e3df21bc24b86ca5c4f51cdf337f89424f37b88bdb2995697088477f9a21d5"
+    },
+    {
+      "path": "docs/evidence/visual/layout-resources-contact-320.jpg",
+      "viewport": 320,
+      "route": "/contact",
+      "sha256": "e3820b0dbcd1423bfb4bb5a28f45ae472cc142a4443b302b8e8e3d4136a9d789"
+    }
+  ]
+}

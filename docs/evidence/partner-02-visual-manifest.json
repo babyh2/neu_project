@@ -1,0 +1,140 @@
+{
+  "checked_at": "2026-11-07T01:39:41.460Z",
+  "snapshot": "cbf33362f09283bf1ceded8b344e3ffab601267142b11cd8c99564bb5c580a26",
+  "review": "Opened saved reference PNG and all twelve normal section screenshots plus six fixtures. Four full-page captures supplement section review. No clipping/overlap observed; reference typography/geometry differs as documented.",
+  "capture": "Production Chrome CDP at 1440/768/390/320, height900, DPR1. Layout assertions before screenshot-only overflow-y:scroll stabilization to avoid full-page capture removing scrollbar and shifting crop. No app CSS changed for capture.",
+  "images": [
+    {
+      "path": "docs/evidence/visual/partner-02-1440-buyers.png",
+      "sha256": "33ac25a3527299633c3de3fa59585a41c07af581514c71490e902895b5fef763",
+      "width": 1440,
+      "height": 538
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-1440-models.png",
+      "sha256": "7445d402a0d409f3249106563b52e849ef3d77d51404149d2abe347f6855ec17",
+      "width": 1440,
+      "height": 538
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-1440-supply.png",
+      "sha256": "3cfdbe7669f733471084fb74e463f5b1f6fcec75947ced90bcdc3132c3edc120",
+      "width": 1440,
+      "height": 555
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-1440.png",
+      "sha256": "228a68382525b9c9ad5187b37ba30514959bda5c01633c074e7fa900b1249dbb",
+      "width": 1440,
+      "height": 3456
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-320-buyers.png",
+      "sha256": "ab0fd0ee6dc345cbdfdbeccedd09780bcc591ece0c0b56b80fedd058015242da",
+      "width": 320,
+      "height": 1083
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-320-models.png",
+      "sha256": "4788e9030d2b402f29d33e238de8015918a220fa242d44ca0e616c2ffe2b5b05",
+      "width": 320,
+      "height": 1275
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-320-supply.png",
+      "sha256": "152c324a2733d8d754af9478c1cacbf76f403d94d5c082e94c36ec16de3f6408",
+      "width": 320,
+      "height": 1069
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-320.png",
+      "sha256": "dac7849be8278cc02d2b7f0236cd18a46b7e425645a05018a335a8876cba4e3d",
+      "width": 320,
+      "height": 6174
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-390-buyers.png",
+      "sha256": "345f920cc1df04657164466b786b2b99daa801d0b10775e28db7f2715637cf2f",
+      "width": 390,
+      "height": 1022
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-390-models.png",
+      "sha256": "f5a1706fcce7ec805dadb57cc50be09c0d6fa5ecae394a65776ed13a170d550a",
+      "width": 390,
+      "height": 1160
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-390-supply.png",
+      "sha256": "9d438373ecdc4eb6e6247862ae2124d2f7a8381fd543103ee074627205e853f7",
+      "width": 390,
+      "height": 912
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-390.png",
+      "sha256": "7574021202574cc56153acaac4503ba918019a60aaf9159c1b907126b023d371",
+      "width": 390,
+      "height": 5551
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-768-buyers.png",
+      "sha256": "ca2273b22d801bdbbc2bb9fd09ffdf9c8cfba9d0ee8262328f4eaf18e2c587e4",
+      "width": 768,
+      "height": 835
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-768-models.png",
+      "sha256": "32a882f5125265798a3867f79dc96b3cfb5ec184315f3c8cf3148c4abe9fd24f",
+      "width": 768,
+      "height": 755
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-768-supply.png",
+      "sha256": "977a695f644fe0c37cbf1865a74ef752446924ba41b25d64006dba914b965eab",
+      "width": 768,
+      "height": 847
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-768.png",
+      "sha256": "1df341ac2be00f5e83626b2c684344ca3026092951d829254d8495970ee9f047",
+      "width": 768,
+      "height": 4730
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-fixture-error-1440.png",
+      "sha256": "3cfdbe7669f733471084fb74e463f5b1f6fcec75947ced90bcdc3132c3edc120",
+      "width": 1440,
+      "height": 555
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-fixture-error-390.png",
+      "sha256": "9d438373ecdc4eb6e6247862ae2124d2f7a8381fd543103ee074627205e853f7",
+      "width": 390,
+      "height": 912
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-fixture-null-1440.png",
+      "sha256": "3cfdbe7669f733471084fb74e463f5b1f6fcec75947ced90bcdc3132c3edc120",
+      "width": 1440,
+      "height": 555
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-fixture-null-390.png",
+      "sha256": "9d438373ecdc4eb6e6247862ae2124d2f7a8381fd543103ee074627205e853f7",
+      "width": 390,
+      "height": 912
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-fixture-true-1440.png",
+      "sha256": "2cb1874cdbf67b0742056d60f3aaa19021bbb624522c4e70357890be7416d3df",
+      "width": 1440,
+      "height": 555
+    },
+    {
+      "path": "docs/evidence/visual/partner-02-fixture-true-390.png",
+      "sha256": "098a723d3cbab984902a3a6fa834e8000dab249a67114cca6f93f5517da46cad",
+      "width": 390,
+      "height": 912
+    }
+  ]
+}

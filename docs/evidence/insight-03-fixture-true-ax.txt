@@ -1,0 +1,133 @@
+								2630 document Insight | Bao Minh Value: http://localhost:3117/insights ID: RootWebArea
+									2739 group
+										2631 tiêu đề
+											2632 link Bao Minh — Bao Minh logo pending BAO MINH Value: http://localhost:3117/
+												2633 hình ảnh Bao Minh — Bao Minh logo pending
+											2634 button Menu
+										2635 main
+											2636 khu vực Stories from the fields and beyond.
+												2637 text - FIELD NOTES & PERSPECTIVES
+												2638 heading Stories from the fields and beyond. ID: insight-title
+												2639 text Explore the rice varieties, people, landscapes and ideas shaping the Vietnamese rice journey.
+											2640 khu vực Thirty years with Vietnamese rice.
+												2641 heading Thirty years with Vietnamese rice. ID: insight-featured-title
+												2642 text A look at Bao Minh journey in the rice sector, ít rice portfolio and ít connections with growing communities.
+												2643 link EXPLORE Value: http://localhost:3117/insights
+											2644 khu vực Knowledge rooted in the land.
+												2645 text - EXPLORE TOPICS
+												2646 heading Knowledge rooted in the land. ID: insight-topics-title
+												2647 article
+													2648 hình ảnh Award ceremony and group on stage
+													2649 heading Bring Vietnamese rice heritage to the word
+													2650 text Company milestones, brand development and the journey to introduce Vietnamese rice to wider markets.
+													2651 link EXPLORE Value: http://localhost:3117/insights
+												2652 article
+													2653 hình ảnh People loading rice bags beside a truck
+													2654 heading ST25 Ruộng Rươi: a story from Hai Phong
+													2655 text Discover the Chi Minh rice landscape the rice-ragworm ecosystem behind this featured rice.
+													2656 link EXPLORE Value: http://localhost:3117/insights
+												2657 article
+													2658 hình ảnh Article about organic rice in Dong Phu
+													2659 heading Developing the organic rice value chain in Dong Phu
+													2660 text New coverage on the growing-area colllaboration and organic rice development in Dong Phu.
+													2661 link EXPLORE Value: http://localhost:3117/insights
+												2662 article
+													2663 hình ảnh People viewing products on a supermarket shelf
+													2664 heading Sharing Vietnamese agricultural products in Indonesia
+													2665 text A look at Bao Minh’s participation in an international event in Jakarta.
+													2666 link EXPLORE Value: http://localhost:3117/insights
+												2667 article
+													2668 hình ảnh Speaker at a food safety discussion
+													2669 heading Digital transformation and food safety
+													2670 text Company participation in a discussion on digital transformation in food safety.
+													2671 link EXPLORE Value: http://localhost:3117/insights
+												2672 article
+													2673 hình ảnh Colorful bags of rice
+													2674 heading Queen Rice: specialty grains with a story
+													2675 text Explore the premium collection and the regional identuty behine selected products.
+													2676 link EXPLORE Value: http://localhost:3117/insights
+										2677 chân trang
+											2678 link Bao Minh — Image pending BAO MINH Value: http://localhost:3117/
+												2679 hình ảnh Bao Minh — Image pending
+											2680 text Address:
+											2681 text 123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam
+											2682 text Điện thoại:
+											2683 text 
+											2684 group (disabled)
+												2685 text 0906325885
+												2686 text Coming soon
+											2687 text CSKH:
+											2688 text 
+											2689 group (disabled)
+												2690 text 1900558863
+												2691 text Coming soon
+											2692 text Email:
+											2693 text 
+											2694 group (disabled)
+												2695 text bm@gaobaominh.vn
+												2696 text Coming soon
+											2697 group (disabled)
+												2698 text Facebook
+												2699 text Coming soon
+											2700 group (disabled)
+												2701 text Shopee
+												2702 text Coming soon
+											2703 group (disabled)
+												2704 text Lazada
+												2705 text Coming soon
+											2706 group (disabled)
+												2707 text TikTok
+												2708 text Coming soon
+											2709 heading POLICIES
+											2710 group (disabled)
+												2711 text Privacy Policy
+												2712 text Coming soon
+											2713 group (disabled)
+												2714 text Privacy Policy
+												2715 text Coming soon
+											2716 group (disabled)
+												2717 text Privacy Policy
+												2718 text Coming soon
+											2719 group (disabled)
+												2720 text Privacy Policy
+												2721 text Coming soon
+											2722 heading POLICIES
+											2723 group (disabled)
+												2724 text Privacy Policy
+												2725 text Coming soon
+											2726 group (disabled)
+												2727 text Privacy Policy
+												2728 text Coming soon
+											2729 group (disabled)
+												2730 text Privacy Policy
+												2731 text Coming soon
+											2732 group (disabled)
+												2733 text Privacy Policy
+												2734 text Coming soon
+											2735 heading CERTIFICATION
+											2736 hình ảnh Certification artwork pending — Certification pending
+											2737 hình ảnh Verification artwork pending — Certification pending
+										2738 group
+											2740 group ID: devtools-indicator
+												2741 button Open Next.js Dev Tools ID: next-logo
+													2742 hình ảnh
+												2743 button Open issues overlay
+												2744 button Collapse issues badge
+													2745 hình ảnh
+										2746 alert
+										2747 group
+											2748 group
+												2749 hình ảnh
+												2750 text Giải thích
+											2751 group
+												2752 hình ảnh
+									2753 group
+										2754 button logo icon
+											2755 Hình ảnh không có nhãn logo icon. Để tải nội dung mô tả hình ảnh bị thiếu, hãy mở menu ngữ cảnh.
+											2756 group
+												2757 hình ảnh
+										2758 group
+										2759 group
+										2760 group
+										2761 group
+										2762 group

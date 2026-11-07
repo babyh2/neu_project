@@ -1,0 +1,125 @@
+{
+  "checked_at": "2026-11-07T05:07:43.978Z",
+  "finished_at": "2026-11-07T05:07:54.455Z",
+  "snapshot": "9df8bc9034e0a8d7c3c225a2614db7931cf8ccf14fab4a5ea6d1c6ffed197735",
+  "restored": {
+    "assets_before": "f1a6d22299966a0e328caf08fc1e8339ca8378ba48a4a85a878016bedd0f3bd6",
+    "assets_after": "f1a6d22299966a0e328caf08fc1e8339ca8378ba48a4a85a878016bedd0f3bd6",
+    "links_before": "e4e1694df6eb7b3de291513c1be0314c3c7c17d7f784426abed1b10417f34b44",
+    "links_after": "e4e1694df6eb7b3de291513c1be0314c3c7c17d7f784426abed1b10417f34b44"
+  },
+  "results": [
+    {
+      "state": "true",
+      "width": 1440,
+      "data": {
+        "images": [
+          {
+            "loaded": true,
+            "alt": ""
+          },
+          {
+            "loaded": true,
+            "alt": ""
+          },
+          {
+            "loaded": true,
+            "alt": ""
+          },
+          {
+            "loaded": true,
+            "alt": ""
+          }
+        ],
+        "placeholders": 0,
+        "link": "/insights",
+        "disabled": false,
+        "width": 1440,
+        "scroll": 1425
+      },
+      "screenshot": "docs/evidence/visual/insight-01-fixture-true-1440.png"
+    },
+    {
+      "state": "true",
+      "width": 390,
+      "data": {
+        "images": [
+          {
+            "loaded": true,
+            "alt": ""
+          },
+          {
+            "loaded": true,
+            "alt": ""
+          },
+          {
+            "loaded": true,
+            "alt": ""
+          },
+          {
+            "loaded": true,
+            "alt": ""
+          }
+        ],
+        "placeholders": 0,
+        "link": "/insights",
+        "disabled": false,
+        "width": 390,
+        "scroll": 375
+      },
+      "screenshot": "docs/evidence/visual/insight-01-fixture-true-390.png"
+    },
+    {
+      "state": "null",
+      "width": 1440,
+      "data": {
+        "images": [],
+        "placeholders": 4,
+        "link": null,
+        "disabled": true,
+        "width": 1440,
+        "scroll": 1425
+      },
+      "screenshot": "docs/evidence/visual/insight-01-fixture-null-1440.png"
+    },
+    {
+      "state": "null",
+      "width": 390,
+      "data": {
+        "images": [],
+        "placeholders": 4,
+        "link": null,
+        "disabled": true,
+        "width": 390,
+        "scroll": 375
+      },
+      "screenshot": "docs/evidence/visual/insight-01-fixture-null-390.png"
+    },
+    {
+      "state": "error",
+      "width": 1440,
+      "data": {
+        "images": [],
+        "placeholders": 4,
+        "link": null,
+        "disabled": true,
+        "width": 1440,
+        "scroll": 1425
+      },
+      "screenshot": "docs/evidence/visual/insight-01-fixture-error-1440.png"
+    },
+    {
+      "state": "error",
+      "width": 390,
+      "data": {
+        "images": [],
+        "placeholders": 4,
+        "link": null,
+        "disabled": true,
+        "width": 390,
+        "scroll": 375
+      },
+      "screenshot": "docs/evidence/visual/insight-01-fixture-error-390.png"
+    }
+  ]
+}

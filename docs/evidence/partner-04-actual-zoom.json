@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-11-07T04:54:56.435Z",
+  "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+  "method": "Chrome native UI at localhost:3105/partners, zoom indicator 200% confirmed by accessibility state; actual window screenshot observed via Computer Use.",
+  "observed": [
+    "Hero and footer visible",
+    "Empty submit showed inline required error and focus on company name",
+    "Zoom restored to 100%"
+  ],
+  "limitations": "Native CUA screenshots observed in conversation, not saved to filesystem. Durable complementary reflow screenshots are from headless Chrome emulation; see partner-04-zoom.json.",
+  "result": "passed"
+}

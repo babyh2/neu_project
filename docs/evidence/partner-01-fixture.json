@@ -1,0 +1,800 @@
+{
+  "checked_at": "2026-11-07T01:26:11.517Z",
+  "snapshot": "60137c23bd005f097fc2dd20f0b36ebd6876a9c39ecf9fb69fc754a55e5e87dc",
+  "assetIds": [
+    "brandLogo",
+    "paperTexture",
+    "certification1",
+    "certification2"
+  ],
+  "linkId": "requestQuote",
+  "backup": "artifacts/partner01/assets.ts and links.ts",
+  "fixture": "Local neutral SVG, not business/logo/certification artwork; removed after QA.",
+  "results": [
+    {
+      "state": "null",
+      "width": 1440,
+      "screenshot": "docs/evidence/visual/partner-01-fixture-null-1440.png",
+      "observation": {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "images": [
+          {
+            "class": "asset-frame brand-image",
+            "hidden": null,
+            "rect": {
+              "x": 187.5,
+              "y": 26,
+              "width": 32,
+              "height": 38
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Bao Minh — Bao Minh logo pending"
+          },
+          {
+            "class": "asset-frame partner-paper",
+            "hidden": "true",
+            "rect": {
+              "x": 0,
+              "y": 720,
+              "width": 1425,
+              "height": 616.546875
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": null,
+            "placeholderLabel": null
+          },
+          {
+            "class": "asset-frame footer-logo",
+            "hidden": null,
+            "rect": {
+              "x": 187.5,
+              "y": 1406.546875,
+              "width": 43,
+              "height": 45
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Bao Minh — Image pending"
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 1038.34375,
+              "y": 1466.34375,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Certification artwork pending — Certification pending"
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 1133.34375,
+              "y": 1466.34375,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Verification artwork pending — Certification pending"
+          }
+        ],
+        "hero": {
+          "x": 0,
+          "y": 90,
+          "width": 1425,
+          "height": 630
+        },
+        "cards": [
+          {
+            "x": 187.5,
+            "y": 1028.265625,
+            "width": 339.328125,
+            "height": 226.28125
+          },
+          {
+            "x": 542.828125,
+            "y": 1028.265625,
+            "width": 339.328125,
+            "height": 226.28125
+          },
+          {
+            "x": 898.15625,
+            "y": 1028.265625,
+            "width": 339.34375,
+            "height": 226.28125
+          }
+        ],
+        "quote": {
+          "tag": "SPAN",
+          "href": null,
+          "disabled": "true",
+          "text": "REQUEST A QUOTEComing soon",
+          "rect": {
+            "x": 187.5,
+            "y": 539.765625,
+            "width": 170.3125,
+            "height": 52.984375
+          }
+        }
+      },
+      "navigation": null,
+      "request_count": 19
+    },
+    {
+      "state": "null",
+      "width": 390,
+      "screenshot": "docs/evidence/visual/partner-01-fixture-null-390.png",
+      "observation": {
+        "width": 390,
+        "scrollWidth": 375,
+        "images": [
+          {
+            "class": "asset-frame brand-image",
+            "hidden": null,
+            "rect": {
+              "x": 18,
+              "y": 20.5,
+              "width": 28,
+              "height": 31
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Bao Minh — Bao Minh logo pending"
+          },
+          {
+            "class": "asset-frame partner-paper",
+            "hidden": "true",
+            "rect": {
+              "x": 0,
+              "y": 583.109375,
+              "width": 375,
+              "height": 1038.703125
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": null,
+            "placeholderLabel": null
+          },
+          {
+            "class": "asset-frame footer-logo",
+            "hidden": null,
+            "rect": {
+              "x": 18,
+              "y": 1676.8125,
+              "width": 43,
+              "height": 45
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Bao Minh — Image pending"
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 18,
+              "y": 2346.484375,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Certification artwork pending — Certification pending"
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 113,
+              "y": 2346.484375,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Verification artwork pending — Certification pending"
+          }
+        ],
+        "hero": {
+          "x": 0,
+          "y": 72,
+          "width": 375,
+          "height": 511.109375
+        },
+        "cards": [
+          {
+            "x": 18,
+            "y": 902.5625,
+            "width": 339,
+            "height": 226.28125
+          },
+          {
+            "x": 18,
+            "y": 1144.84375,
+            "width": 339,
+            "height": 201.484375
+          },
+          {
+            "x": 18,
+            "y": 1362.328125,
+            "width": 339,
+            "height": 201.484375
+          }
+        ],
+        "quote": {
+          "tag": "SPAN",
+          "href": null,
+          "disabled": "true",
+          "text": "REQUEST A QUOTEComing soon",
+          "rect": {
+            "x": 18,
+            "y": 476.125,
+            "width": 170.3125,
+            "height": 52.984375
+          }
+        }
+      },
+      "navigation": null,
+      "request_count": 38
+    },
+    {
+      "state": "true",
+      "width": 1440,
+      "screenshot": "docs/evidence/visual/partner-01-fixture-true-1440.png",
+      "observation": {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "images": [
+          {
+            "class": "asset-frame brand-image",
+            "hidden": null,
+            "rect": {
+              "x": 187.5,
+              "y": 26,
+              "width": 32,
+              "height": 38
+            },
+            "image": {
+              "src": "/assets/partner01-fixture.svg",
+              "naturalWidth": 320,
+              "alt": "Bao Minh"
+            },
+            "placeholder": false
+          },
+          {
+            "class": "asset-frame partner-paper",
+            "hidden": "true",
+            "rect": {
+              "x": 0,
+              "y": 720,
+              "width": 1425,
+              "height": 616.546875
+            },
+            "image": {
+              "src": "/assets/partner01-fixture.svg",
+              "naturalWidth": 320,
+              "alt": ""
+            },
+            "placeholder": false
+          },
+          {
+            "class": "asset-frame footer-logo",
+            "hidden": null,
+            "rect": {
+              "x": 187.5,
+              "y": 1406.546875,
+              "width": 43,
+              "height": 45
+            },
+            "image": {
+              "src": "/assets/partner01-fixture.svg",
+              "naturalWidth": 320,
+              "alt": "Bao Minh"
+            },
+            "placeholder": false
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 1038.34375,
+              "y": 1466.34375,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": {
+              "src": "/assets/partner01-fixture.svg",
+              "naturalWidth": 320,
+              "alt": "Certification artwork pending"
+            },
+            "placeholder": false
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 1133.34375,
+              "y": 1466.34375,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": {
+              "src": "/assets/partner01-fixture.svg",
+              "naturalWidth": 320,
+              "alt": "Verification artwork pending"
+            },
+            "placeholder": false
+          }
+        ],
+        "hero": {
+          "x": 0,
+          "y": 90,
+          "width": 1425,
+          "height": 630
+        },
+        "cards": [
+          {
+            "x": 187.5,
+            "y": 1028.265625,
+            "width": 339.328125,
+            "height": 226.28125
+          },
+          {
+            "x": 542.828125,
+            "y": 1028.265625,
+            "width": 339.328125,
+            "height": 226.28125
+          },
+          {
+            "x": 898.15625,
+            "y": 1028.265625,
+            "width": 339.34375,
+            "height": 226.28125
+          }
+        ],
+        "quote": {
+          "tag": "A",
+          "href": "/products",
+          "disabled": null,
+          "text": "REQUEST A QUOTE",
+          "rect": {
+            "x": 187.5,
+            "y": 539.765625,
+            "width": 170.3125,
+            "height": 50
+          }
+        }
+      },
+      "navigation": {
+        "path": "/products",
+        "title": "Product | Bao Minh",
+        "focused": {
+          "class": "partner-quote-link",
+          "focusVisible": true,
+          "outline": "3px"
+        },
+        "programmaticFocusDiagnostic": {
+          "visible": false,
+          "outline": "3px",
+          "color": "rgb(81, 55, 31)"
+        }
+      },
+      "request_count": 42
+    },
+    {
+      "state": "true",
+      "width": 390,
+      "screenshot": "docs/evidence/visual/partner-01-fixture-true-390.png",
+      "observation": {
+        "width": 390,
+        "scrollWidth": 375,
+        "images": [
+          {
+            "class": "asset-frame brand-image",
+            "hidden": null,
+            "rect": {
+              "x": 18,
+              "y": 20.5,
+              "width": 28,
+              "height": 31
+            },
+            "image": {
+              "src": "/assets/partner01-fixture.svg",
+              "naturalWidth": 320,
+              "alt": "Bao Minh"
+            },
+            "placeholder": false
+          },
+          {
+            "class": "asset-frame partner-paper",
+            "hidden": "true",
+            "rect": {
+              "x": 0,
+              "y": 580.125,
+              "width": 375,
+              "height": 1038.703125
+            },
+            "image": {
+              "src": "/assets/partner01-fixture.svg",
+              "naturalWidth": 320,
+              "alt": ""
+            },
+            "placeholder": false
+          },
+          {
+            "class": "asset-frame footer-logo",
+            "hidden": null,
+            "rect": {
+              "x": 18,
+              "y": 1673.828125,
+              "width": 43,
+              "height": 45
+            },
+            "image": {
+              "src": "/assets/partner01-fixture.svg",
+              "naturalWidth": 320,
+              "alt": "Bao Minh"
+            },
+            "placeholder": false
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 18,
+              "y": 2343.5,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": {
+              "src": "/assets/partner01-fixture.svg",
+              "naturalWidth": 320,
+              "alt": "Certification artwork pending"
+            },
+            "placeholder": false
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 113,
+              "y": 2343.5,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": {
+              "src": "/assets/partner01-fixture.svg",
+              "naturalWidth": 320,
+              "alt": "Verification artwork pending"
+            },
+            "placeholder": false
+          }
+        ],
+        "hero": {
+          "x": 0,
+          "y": 72,
+          "width": 375,
+          "height": 508.125
+        },
+        "cards": [
+          {
+            "x": 18,
+            "y": 899.578125,
+            "width": 339,
+            "height": 226.28125
+          },
+          {
+            "x": 18,
+            "y": 1141.859375,
+            "width": 339,
+            "height": 201.484375
+          },
+          {
+            "x": 18,
+            "y": 1359.34375,
+            "width": 339,
+            "height": 201.484375
+          }
+        ],
+        "quote": {
+          "tag": "A",
+          "href": "/products",
+          "disabled": null,
+          "text": "REQUEST A QUOTE",
+          "rect": {
+            "x": 18,
+            "y": 476.125,
+            "width": 170.3125,
+            "height": 50
+          }
+        }
+      },
+      "navigation": {
+        "path": "/products",
+        "title": "Product | Bao Minh",
+        "focused": {
+          "class": "partner-quote-link",
+          "focusVisible": true,
+          "outline": "3px"
+        },
+        "programmaticFocusDiagnostic": {
+          "visible": false,
+          "outline": "3px",
+          "color": "rgb(81, 55, 31)"
+        }
+      },
+      "request_count": 85
+    },
+    {
+      "state": "error",
+      "width": 1440,
+      "screenshot": "docs/evidence/visual/partner-01-fixture-error-1440.png",
+      "observation": {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "images": [
+          {
+            "class": "asset-frame brand-image",
+            "hidden": null,
+            "rect": {
+              "x": 187.5,
+              "y": 26,
+              "width": 32,
+              "height": 38
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Bao Minh — Bao Minh logo pending"
+          },
+          {
+            "class": "asset-frame partner-paper",
+            "hidden": "true",
+            "rect": {
+              "x": 0,
+              "y": 720,
+              "width": 1425,
+              "height": 616.546875
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": null,
+            "placeholderLabel": null
+          },
+          {
+            "class": "asset-frame footer-logo",
+            "hidden": null,
+            "rect": {
+              "x": 187.5,
+              "y": 1406.546875,
+              "width": 43,
+              "height": 45
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Bao Minh — Image pending"
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 1038.34375,
+              "y": 1466.34375,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Certification artwork pending — Certification pending"
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 1133.34375,
+              "y": 1466.34375,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Verification artwork pending — Certification pending"
+          }
+        ],
+        "hero": {
+          "x": 0,
+          "y": 90,
+          "width": 1425,
+          "height": 630
+        },
+        "cards": [
+          {
+            "x": 187.5,
+            "y": 1028.265625,
+            "width": 339.328125,
+            "height": 226.28125
+          },
+          {
+            "x": 542.828125,
+            "y": 1028.265625,
+            "width": 339.328125,
+            "height": 226.28125
+          },
+          {
+            "x": 898.15625,
+            "y": 1028.265625,
+            "width": 339.34375,
+            "height": 226.28125
+          }
+        ],
+        "quote": {
+          "tag": "SPAN",
+          "href": null,
+          "disabled": "true",
+          "text": "REQUEST A QUOTEComing soon",
+          "rect": {
+            "x": 187.5,
+            "y": 539.765625,
+            "width": 170.3125,
+            "height": 52.984375
+          }
+        }
+      },
+      "navigation": null,
+      "request_count": 21
+    },
+    {
+      "state": "error",
+      "width": 390,
+      "screenshot": "docs/evidence/visual/partner-01-fixture-error-390.png",
+      "observation": {
+        "width": 390,
+        "scrollWidth": 375,
+        "images": [
+          {
+            "class": "asset-frame brand-image",
+            "hidden": null,
+            "rect": {
+              "x": 18,
+              "y": 20.5,
+              "width": 28,
+              "height": 31
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Bao Minh — Bao Minh logo pending"
+          },
+          {
+            "class": "asset-frame partner-paper",
+            "hidden": "true",
+            "rect": {
+              "x": 0,
+              "y": 583.109375,
+              "width": 375,
+              "height": 1038.703125
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": null,
+            "placeholderLabel": null
+          },
+          {
+            "class": "asset-frame footer-logo",
+            "hidden": null,
+            "rect": {
+              "x": 18,
+              "y": 1676.8125,
+              "width": 43,
+              "height": 45
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Bao Minh — Image pending"
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 18,
+              "y": 2346.484375,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Certification artwork pending — Certification pending"
+          },
+          {
+            "class": "asset-frame certification-image",
+            "hidden": null,
+            "rect": {
+              "x": 113,
+              "y": 2346.484375,
+              "width": 86,
+              "height": 70.484375
+            },
+            "image": null,
+            "placeholder": true,
+            "placeholderRole": "img",
+            "placeholderLabel": "Verification artwork pending — Certification pending"
+          }
+        ],
+        "hero": {
+          "x": 0,
+          "y": 72,
+          "width": 375,
+          "height": 511.109375
+        },
+        "cards": [
+          {
+            "x": 18,
+            "y": 902.5625,
+            "width": 339,
+            "height": 226.28125
+          },
+          {
+            "x": 18,
+            "y": 1144.84375,
+            "width": 339,
+            "height": 201.484375
+          },
+          {
+            "x": 18,
+            "y": 1362.328125,
+            "width": 339,
+            "height": 201.484375
+          }
+        ],
+        "quote": {
+          "tag": "SPAN",
+          "href": null,
+          "disabled": "true",
+          "text": "REQUEST A QUOTEComing soon",
+          "rect": {
+            "x": 18,
+            "y": 476.125,
+            "width": 170.3125,
+            "height": 52.984375
+          }
+        }
+      },
+      "navigation": null,
+      "request_count": 43
+    }
+  ],
+  "restored": {
+    "assets": {
+      "before": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "after": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "byte_equal": true
+    },
+    "links": {
+      "before": "7f690070c1d30daf02e4fbc9d1418433942efbd42d5b9bbffc05c8e6727ca6f7",
+      "after": "7f690070c1d30daf02e4fbc9d1418433942efbd42d5b9bbffc05c8e6727ca6f7",
+      "byte_equal": true
+    }
+  },
+  "complete": true
+}

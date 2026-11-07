@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-11-07T01:10:46.579Z",
+  "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+  "beforeSnapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+  "unchangedEntries": 148,
+  "sourceAndRequirementsUnchanged": true,
+  "stagedUnchanged": true,
+  "restored": {
+    "assets": {
+      "before": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "after": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6"
+    },
+    "links": {
+      "before": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173",
+      "after": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173"
+    },
+    "publicFixtureRemoved": true
+  },
+  "changedSource": [],
+  "newSource": [],
+  "deletedSource": []
+}

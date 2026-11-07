@@ -3,6 +3,7 @@ import { ConfiguredLink } from "./ConfiguredLink";
 import { MobileNavigation } from "./MobileNavigation";
 import { siteContent } from "@/content/site";
 import type { LinkId } from "@/content/registry-types";
+import { assets } from "@/content/assets";
 
 export function Header({ activeLinkId = "home" }: { activeLinkId?: LinkId }) {
   return (
@@ -15,7 +16,7 @@ export function Header({ activeLinkId = "home" }: { activeLinkId?: LinkId }) {
             eager
             label="Bao Minh logo pending"
           />
-          <span className="brand-wordmark">BAO MINH</span>
+          {!assets.brandLogo.src && <span className="brand-wordmark">BAO MINH</span>}
         </ConfiguredLink>
         <nav className="desktop-navigation" aria-label="Main navigation">
           {siteContent.navigation.map((item) => (

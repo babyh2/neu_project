@@ -1,0 +1,86 @@
+/* Editorial cards remain static; whitespace above copy is intentional in the reference. */
+.rice-origins-place {
+  padding-block: 64px 76px;
+  background: var(--olive);
+  color: white;
+}
+
+.rice-origins-place-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: end;
+  margin-bottom: 38px;
+}
+
+.rice-origins-place-eyebrow {
+  margin: 0 0 12px;
+  font: 500 14px/1.4 var(--font-body);
+  letter-spacing: 0.03em;
+}
+
+.rice-origins-place h2 {
+  margin: 0;
+  color: var(--gold-on-olive);
+  font: 700 clamp(32px, 3.2vw, 46px)/1.15 var(--font-heading);
+}
+
+.rice-origins-place-intro > p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.rice-origins-place-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rice-origins-place-list > li {
+  display: flex;
+  min-width: 0;
+}
+
+.rice-origins-place article {
+  width: 100%;
+  padding: 64px 24px 28px;
+  background: white;
+  color: var(--foreground);
+}
+
+.rice-origins-place h3 {
+  margin: 0 0 12px;
+  color: var(--gold-ink);
+  font: 700 24px/1.2 var(--font-heading);
+}
+
+.rice-origins-place article p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.rice-origins-place :is(h2, h3, p) {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1000px) {
+  .rice-origins-place-intro,
+  .rice-origins-place-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rice-origins-place-intro {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .rice-origins-place {
+    padding-block: 44px 48px;
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "checked_at": "2026-11-07T04:32:26.859Z",
+  "snapshot": "c742198b64bf997967bcbfa4e62175cf6b843dc51a5775de929db728be0e3031",
+  "review": "Opened saved Partner reference and all nine final section PNGs: empty/invalid/demo at 1440/390/320. Labels/errors/result stay visible, focus ring clear, no overlap; long input placeholders naturally scroll/clip inside native single-line controls. Full-page/no-JS captures are supplementary.",
+  "capture": "Interaction/geometry assertions use production Chrome height900, DPR1, desktop-emulated widths1440/390/320 with normal scrollbars. Section captures temporarily expand viewport height past document content to remove CDP scrollbar reflow/crop drift, then restore900; no app CSS/source modified. This is screenshot capture only, not mobile-device or pixel-match certification.",
+  "images": [
+    {
+      "path": "docs/evidence/visual/partner-03-1440-demo.png",
+      "sha256": "1852d6c8c23091fbf6aa8a5e514ad5ec41882cb7d1d0c194141b04d924ab02ad",
+      "width": 1440,
+      "height": 929,
+      "reviewed": true
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-1440-empty.png",
+      "sha256": "50dea4635fa9a92974509f3ffa854d58796e3852206ddd11ed93d61d6e5c84c1",
+      "width": 1440,
+      "height": 888,
+      "reviewed": true
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-1440-invalid.png",
+      "sha256": "3864d1d102dc85551dcb6c7f14095b4ef84b5510b7904992fa2fa79be06dbb01",
+      "width": 1440,
+      "height": 1010,
+      "reviewed": true
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-1440-page.png",
+      "sha256": "47e78dc678c90a2e73efd9fd851de846944349d996da673c536a02c0e7140517",
+      "width": 1440,
+      "height": 4344,
+      "reviewed": false
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-320-demo.png",
+      "sha256": "b31439d0ac125d1125a486e3cfee88fe36382fed43628ad8e00744c62cb68679",
+      "width": 320,
+      "height": 1652,
+      "reviewed": true
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-320-empty.png",
+      "sha256": "f6a3cf82d5669818f4f1290afb28293207948cb547d89420f4459d60767b6af9",
+      "width": 320,
+      "height": 1611,
+      "reviewed": true
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-320-invalid.png",
+      "sha256": "932bda47343f439545eab68ad4b11a1a24f262740b9b6a3d5a2c7e4af7455363",
+      "width": 320,
+      "height": 1814,
+      "reviewed": true
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-320-page.png",
+      "sha256": "581b4095c59f2302f2a50c68691240a13c52b636c2f2e15bb1812488e4987dda",
+      "width": 320,
+      "height": 7785,
+      "reviewed": false
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-390-demo.png",
+      "sha256": "bc926cf59d0d698ecad21694f3130845bd4313121bd8d519db8308566fb8ae45",
+      "width": 390,
+      "height": 1581,
+      "reviewed": true
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-390-empty.png",
+      "sha256": "d05686d1c23179b2f15dd5290900799c87ac3429d4a1bd09445d60a2b2ebdcd6",
+      "width": 390,
+      "height": 1540,
+      "reviewed": true
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-390-invalid.png",
+      "sha256": "c7e1a28076c9fc7199f3582a6f7460125af522c1777ed79f1cfcd256adfeb185",
+      "width": 390,
+      "height": 1743,
+      "reviewed": true
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-390-page.png",
+      "sha256": "338c2e333a0242a1410454e00a4fbad6f61bf7ed0dcba5ee50110997d3fb9c3f",
+      "width": 390,
+      "height": 7091,
+      "reviewed": false
+    },
+    {
+      "path": "docs/evidence/visual/partner-03-no-javascript.png",
+      "sha256": "b1d88da9f55143d85d196637bc1887ede47e0ee9ea892da84cd96716e0db612d",
+      "width": 305,
+      "height": 900,
+      "reviewed": false
+    }
+  ]
+}

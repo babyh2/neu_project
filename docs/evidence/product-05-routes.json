@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-11-06T23:48:55.493Z",
+  "results": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/products",
+      "status": 200
+    },
+    {
+      "path": "/rice-origins",
+      "status": 404
+    },
+    {
+      "path": "/products/st25-ruong-ruoi",
+      "status": 404
+    },
+    {
+      "path": "/partners",
+      "status": 404
+    },
+    {
+      "path": "/insights",
+      "status": 404
+    },
+    {
+      "path": "/contact",
+      "status": 404
+    },
+    {
+      "path": "/order",
+      "status": 404
+    },
+    {
+      "path": "/api/private",
+      "status": 404
+    },
+    {
+      "path": "/docs/product.md",
+      "status": 404
+    },
+    {
+      "path": "/package.json",
+      "status": 404
+    },
+    {
+      "path": "/.env",
+      "status": 404
+    },
+    {
+      "path": "/missing-product05",
+      "status": 404
+    }
+  ]
+}

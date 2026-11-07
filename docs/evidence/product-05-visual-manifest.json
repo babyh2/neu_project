@@ -1,0 +1,226 @@
+{
+  "checked_at": "2026-11-06T23:55:51.448Z",
+  "source_snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+  "images": [
+    {
+      "path": "docs/evidence/visual/product-05-after-home-1024.png",
+      "sha256": "26670736ef0e251d466dae5fc5b6cc6144f107180034715baab85db068c5daa2"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-home-1440.png",
+      "sha256": "17232a17d104d118df6c88c599c556fd4b3519f44b255b7802814756e7d7fce8"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-home-320.png",
+      "sha256": "e89680468f07205ebdb884f7c90c7a3af85f233091c713d9d7acf0c75bd677ea"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-home-390.png",
+      "sha256": "6033577247fbf62fadf49364e30acaa4540aa96fe9169df229ac4ff1127dfdbc"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-home-768.png",
+      "sha256": "eecfec45ca266419bad17e15f9d837657c3a63d8b53abadbb43f6e591dd2cfd6"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-home-footer-1024.png",
+      "sha256": "c1a87ca43c199bf785a78649c3adf1b363f61aa7b88c859f98f36b45bee0be25"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-home-footer-1440.png",
+      "sha256": "f47b236151294adaf9261939ca2b97e5b0ad75386c07a02eff7c8fa6b4d41e97"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-home-footer-320.png",
+      "sha256": "a99698d083a621ca1b6d4002134aaa593a248aa44e62ef14952c7f9360dd0cec"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-home-footer-390.png",
+      "sha256": "da537a2eaf61287f786c02173dad4656bdbdc65785ad450250c300364158cd27"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-home-footer-768.png",
+      "sha256": "442ea45025c97607bfc52c1d0c8ccd732cf0e8bfec0a9771ced6297794b4b06c"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-product-1024.png",
+      "sha256": "7161df4a4d5a2f9bb04e35e04fa75ef4c438663b8eaf486cb7dbdcce7de13819"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-product-1440.png",
+      "sha256": "b02e6231f7e6adc530232b12afdb361538dffdad30b614fad460e1fc43e66001"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-product-320.png",
+      "sha256": "239491e90a641d67e54672cb704ed913bc2c7603d9956627a04a742d103e89bf"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-product-390.png",
+      "sha256": "d0ebd55994d7f54e65ba5a9bac15a89fa222e8a92e335422aad243b77028f44d"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-product-768.png",
+      "sha256": "2bba58eeed70a6e0a66568d0722e34a1f7b0446d04655e9b1d6b3ed6fe5784d8"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-product-footer-1024.png",
+      "sha256": "26789423c637c88fd96c23eb43bd66e9d8f4d3b4f4eec9d70f75081c339a390c"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-product-footer-1440.png",
+      "sha256": "4555dfa49a83e34bf3c399640a8ee6eeff36af20b48d7a7c5a74fa6ee4ba78d5"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-product-footer-320.png",
+      "sha256": "39b4fc4479d5ca89eb2bf42d17ae2c9052db0eb9036baad4a86e27be3b725084"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-product-footer-390.png",
+      "sha256": "83fbfae7c8d03d018f0bed4bf737ec6b657a915d4c6e52358d3eeed6e0983aab"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-after-product-footer-768.png",
+      "sha256": "57c9842a011793457e98d5f39532f1cf78d586f10a21c5c4ae51e094f6db0502"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-home-1024.png",
+      "sha256": "748c03d02ac0a2460b915eb9191923466daee1c8fbb4ce3fadbb11accb7c4546"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-home-1440.png",
+      "sha256": "fdcf4d299156e241a7ac6ea4fd030d5376ab19fa9e668784a57ad3a46034d312"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-home-320.png",
+      "sha256": "9f8ffbda1aec2137de22a52b8be1c6c033d2b522d0e26de40c073ee6755cc6f8"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-home-390.png",
+      "sha256": "af1521581d6d8cc125476919b8740139b06c995c5877972a332d38f7e5d6b8c5"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-home-768.png",
+      "sha256": "0966f76fd58133d0602e3932885362e4ccde29e25e5b6fa77515c7b65062707e"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-home-footer-1024.png",
+      "sha256": "5b121da05a3f5d1281830cc54c97adb67e5cd1885355989a9b8798adeb549eb1"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-home-footer-1440.png",
+      "sha256": "811513b0e67c1c3933fa709f84e9da823a26cf2cb61d6bc24d9be59ac3071698"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-home-footer-320.png",
+      "sha256": "009077261f64fa6d4d4bb42872dfc38e04f70f3f52dcdee1136ea3251b797136"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-home-footer-390.png",
+      "sha256": "0946c945223a78e39232be1d0821420334afef559aae69794fb2bccc33bad0ff"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-home-footer-768.png",
+      "sha256": "567202966e9edb7ed3b7b6e8bdde29d74d670a8ed829c14fb9ba5acef90b6764"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-product-1024.png",
+      "sha256": "cda2737c09283960e7437cd1bda8ea9af738f143b4d11d788f59dec758f667d4"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-product-1440.png",
+      "sha256": "f74be61f75aab5fe391ab2243b21ecc62b464a25d13c1860e1e156a79ad972aa"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-product-320.png",
+      "sha256": "30a9a2f6dc52c90a7adf27eddd04c4b65883d971f66b7c3717fe43aaed574942"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-product-390.png",
+      "sha256": "bef6c50f8509b2a821b50719898a44c352130d465609a5bdc3770a504c1e5619"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-before-product-768.png",
+      "sha256": "5d1c53a47746d59967c809fe2875783fa4a410f2dc75c0a9e48196c3ebb5d93e"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-error-home-1440.png",
+      "sha256": "2a0f680d316c4d383ec3d4828f08b6197693bea8b43765df629724a64daa7cce"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-error-home-390.png",
+      "sha256": "6226cbfb6f488deeb442d6c905920e2260aacaa6b2a1c4a09f4919c0932d4efe"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-error-product-1440.png",
+      "sha256": "a8bc44732364e13a6b4813788380a2670c24310b1ae47a713a20c1f796e839d9"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-error-product-390.png",
+      "sha256": "98adc560f4ecb5da71cb88a6eb3437a3ddbf8f97d8a858062cfdbb7537b80242"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-focus-home-1440.png",
+      "sha256": "f6d8adad9e994252050268854c2fdd4b03ec7b1adaddfa269e35315b7169f322"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-focus-home-390.png",
+      "sha256": "4b64f3e2c4ab4ee7aeb2a9b13df8a3e95880045ed82dbe08700f6e5c48ae633e"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-focus-product-1440.png",
+      "sha256": "e18b951efba3218464968eca2628b5f3aa28fb14ebaf5c1d24b2feccc3790b2f"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-focus-product-390.png",
+      "sha256": "0c3d61026de42b66e4ee1db4f1665c49c5fc39012f64f35850b8231ad3fb64e4"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-null-home-1440.png",
+      "sha256": "2a0f680d316c4d383ec3d4828f08b6197693bea8b43765df629724a64daa7cce"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-null-home-390.png",
+      "sha256": "6226cbfb6f488deeb442d6c905920e2260aacaa6b2a1c4a09f4919c0932d4efe"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-null-product-1440.png",
+      "sha256": "a8bc44732364e13a6b4813788380a2670c24310b1ae47a713a20c1f796e839d9"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-null-product-390.png",
+      "sha256": "98adc560f4ecb5da71cb88a6eb3437a3ddbf8f97d8a858062cfdbb7537b80242"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-true-home-1440.png",
+      "sha256": "b10fd41b6af189a988ab9969de16caf98261bd5de7b63b12cd92b374d01e391a"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-true-home-390.png",
+      "sha256": "f710662d61e1043cb57b33c37e2850209e3a755f9d6db9ff257acb554ded0d76"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-true-product-1440.png",
+      "sha256": "f9cf233c201c84847a35566aee12bf501335a686735b02975500a9cb3c5aaafa"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-fixture-true-product-390.png",
+      "sha256": "5d66a22cbdd8f0fb190ea473a482155f6a11d80843a8f3a5f4851f0f36f65247"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-keyboard-home-1440.png",
+      "sha256": "e7cbe6d0158aa0f1ebf93701163fda6b145d5de7710a719d25d20354e09faa2c"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-keyboard-home-390.png",
+      "sha256": "1c03a7bf4039c3a201f939628d2836d5bd3a723c10968c1f89cc36f4334e1795"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-keyboard-product-1440.png",
+      "sha256": "a9e3ff246e1e4e828c24fd350ff7c3198550443318e05334209d0bf852dccc26"
+    },
+    {
+      "path": "docs/evidence/visual/product-05-keyboard-product-390.png",
+      "sha256": "36a4c1abf749f87454fe3d1e05f30a9e95ad00691e4cece12852e509465460f4"
+    }
+  ]
+}

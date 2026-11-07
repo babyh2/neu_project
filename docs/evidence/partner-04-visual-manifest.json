@@ -1,0 +1,524 @@
+{
+  "checked_at": "2026-11-07T04:54:56.435Z",
+  "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+  "review": "Reference opened. All seven section/footer images at each of five widths viewed on first browser run, plus four 1024/768 form states, six fixture pages, and seven zoom-equivalent section images. Final matrix rerun after only adding an HTTP test assertion; app source and appearance unchanged. Other images supplement review.",
+  "capture": "Production Chrome, normal viewport height900 DPR1. Capture section temporarily expands viewport height to avoid CDP gutter reflow, then restores. Zoom-equivalent files use 720x450 CSS viewport DPR2 for 1440x900 physical equivalent. Real Chrome UI separately confirmed zoom200%, hero/footer/empty-form error and focus visually; UI screenshot was observed in conversation, not saved by CUA.",
+  "images": [
+    {
+      "path": "docs/evidence/visual/partner-04-1024-0.png",
+      "sha256": "a6e3b25598213bd9b0cd563e973a62931e27e5618b34e440e0bf4fb888a0347b",
+      "width": 1024,
+      "height": 630
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1024-1.png",
+      "sha256": "ce6ccae4134f44cacb975b6cf21edbeb5c9033ee490151cf3e6b2235dba8478b",
+      "width": 1024,
+      "height": 531
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1024-2.png",
+      "sha256": "38f7bd98106abba99e554f300d12698c3d080f52b36830528cf19ae90f231313",
+      "width": 1024,
+      "height": 554
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1024-3.png",
+      "sha256": "99646c637a80625fe94b46692d9dd65702a38e4988f71798c8e99bd0f2837940",
+      "width": 1024,
+      "height": 555
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1024-4.png",
+      "sha256": "e8e00567cb771a4c3575cdda6e742f291b16bad25130d26a5b1c35c100320e50",
+      "width": 1024,
+      "height": 525
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1024-5.png",
+      "sha256": "f4914cca867e06560596520e219c871f23f81352817911cd70d84399198c639f",
+      "width": 1024,
+      "height": 888
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1024-6.png",
+      "sha256": "7cc2e11966ed0a1df424870bc722420624dd3ab58066103e04c5376e151bfba5",
+      "width": 1024,
+      "height": 489
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1440-0.png",
+      "sha256": "dcebd8df1bf60a5c0d11a5ec39aa42958dae4b8267bd808cb33dba09630ef512",
+      "width": 1440,
+      "height": 630
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1440-1.png",
+      "sha256": "4a213af08d1f016869c0760b26b102c4c2d9ec7906977c0ab402f4f2a41b0348",
+      "width": 1440,
+      "height": 617
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1440-2.png",
+      "sha256": "7445d402a0d409f3249106563b52e849ef3d77d51404149d2abe347f6855ec17",
+      "width": 1440,
+      "height": 538
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1440-3.png",
+      "sha256": "3cfdbe7669f733471084fb74e463f5b1f6fcec75947ced90bcdc3132c3edc120",
+      "width": 1440,
+      "height": 555
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1440-4.png",
+      "sha256": "33ac25a3527299633c3de3fa59585a41c07af581514c71490e902895b5fef763",
+      "width": 1440,
+      "height": 538
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1440-5.png",
+      "sha256": "50dea4635fa9a92974509f3ffa854d58796e3852206ddd11ed93d61d6e5c84c1",
+      "width": 1440,
+      "height": 888
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-1440-6.png",
+      "sha256": "5f307b4e72f0fd5cf9110d6a5569b9de334fa050e8f117082d3e4f9a2c1f061b",
+      "width": 1440,
+      "height": 489
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-320-0.png",
+      "sha256": "224254822918f22110290ba3a2bc86bf60e829c3f28a5a977545fb244bb8ce51",
+      "width": 320,
+      "height": 562
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-320-1.png",
+      "sha256": "50a22f8896dd8edc26b7559bf47dc67d133ab16e7c60c79b76fff1146b4b56dc",
+      "width": 320,
+      "height": 1233
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-320-2.png",
+      "sha256": "4788e9030d2b402f29d33e238de8015918a220fa242d44ca0e616c2ffe2b5b05",
+      "width": 320,
+      "height": 1275
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-320-3.png",
+      "sha256": "152c324a2733d8d754af9478c1cacbf76f403d94d5c082e94c36ec16de3f6408",
+      "width": 320,
+      "height": 1069
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-320-4.png",
+      "sha256": "e04f50b5b67c3cbbd5602978adc316e88ba6a6ff15a5ce35c105e3cf2daea150",
+      "width": 320,
+      "height": 1083
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-320-5.png",
+      "sha256": "f6a3cf82d5669818f4f1290afb28293207948cb547d89420f4459d60767b6af9",
+      "width": 320,
+      "height": 1611
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-320-6.png",
+      "sha256": "2db9f8313a1bdd8ba4fbe857d7f567d9f8f43ea59a92467a59e66dd46c1f8147",
+      "width": 320,
+      "height": 880
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-390-0.png",
+      "sha256": "00ab0112a0ab3ba3992f2e89c1c9446d2e8abda574211d4620210dd3c968e6f7",
+      "width": 390,
+      "height": 486
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-390-1.png",
+      "sha256": "0b05e5f376cdae452886be3308c9320927ae0eb30c9b50b4380c117d978e01f6",
+      "width": 390,
+      "height": 1039
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-390-2.png",
+      "sha256": "f5a1706fcce7ec805dadb57cc50be09c0d6fa5ecae394a65776ed13a170d550a",
+      "width": 390,
+      "height": 1160
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-390-3.png",
+      "sha256": "9d438373ecdc4eb6e6247862ae2124d2f7a8381fd543103ee074627205e853f7",
+      "width": 390,
+      "height": 912
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-390-4.png",
+      "sha256": "345f920cc1df04657164466b786b2b99daa801d0b10775e28db7f2715637cf2f",
+      "width": 390,
+      "height": 1022
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-390-5.png",
+      "sha256": "d05686d1c23179b2f15dd5290900799c87ac3429d4a1bd09445d60a2b2ebdcd6",
+      "width": 390,
+      "height": 1540
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-390-6.png",
+      "sha256": "aed9ffe8236e3bfdf6d7e616c26e899c72167c14f2438abf16d45b5b3df8f261",
+      "width": 390,
+      "height": 860
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-768-0.png",
+      "sha256": "b2e2670959e2612736e36db66a60966e97812d3f4c7db15b922b363031ce3f73",
+      "width": 768,
+      "height": 630
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-768-1.png",
+      "sha256": "14222b369d1dce26bd931c68ce6b81660d9c3b5917bf73e971e72fb3bd84335e",
+      "width": 768,
+      "height": 934
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-768-2.png",
+      "sha256": "32a882f5125265798a3867f79dc96b3cfb5ec184315f3c8cf3148c4abe9fd24f",
+      "width": 768,
+      "height": 755
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-768-3.png",
+      "sha256": "977a695f644fe0c37cbf1865a74ef752446924ba41b25d64006dba914b965eab",
+      "width": 768,
+      "height": 847
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-768-4.png",
+      "sha256": "ca2273b22d801bdbbc2bb9fd09ffdf9c8cfba9d0ee8262328f4eaf18e2c587e4",
+      "width": 768,
+      "height": 835
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-768-5.png",
+      "sha256": "4d57a39f2ceafc2769dd4151514a6849e1f3500942283a5464d4f9ebdf2debe2",
+      "width": 768,
+      "height": 1119
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-768-6.png",
+      "sha256": "fc06a3d9956e8a712bbadd0e8688f577d6fa9bea8ce63a885e44b5959800a3fb",
+      "width": 768,
+      "height": 639
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-fixture-error-1440.png",
+      "sha256": "862acb87dfdc219102e84b5d0c2c6f32cdddf669aafe009af24428d134ddabd5",
+      "width": 1425,
+      "height": 4344
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-fixture-error-390.png",
+      "sha256": "b782a9a5c2e0297f858a045bcf83a0f652306ec52c99fe8243693e39d0f8a7e9",
+      "width": 375,
+      "height": 7207
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-fixture-focus-1440.png",
+      "sha256": "2d6875c50cd0fab814a9514cb597109c77c8e9a7f0cc30ce3b388478f24149ae",
+      "width": 1425,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-fixture-focus-390.png",
+      "sha256": "715fc53b0bd5746bc1538c0ae56428662263911c5b2a29fe8e53b16a588261d6",
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-fixture-null-1440.png",
+      "sha256": "862acb87dfdc219102e84b5d0c2c6f32cdddf669aafe009af24428d134ddabd5",
+      "width": 1425,
+      "height": 4344
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-fixture-null-390.png",
+      "sha256": "b782a9a5c2e0297f858a045bcf83a0f652306ec52c99fe8243693e39d0f8a7e9",
+      "width": 375,
+      "height": 7207
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-fixture-true-1440.png",
+      "sha256": "7d75b9d067f9c591daa5fc126af9c0900b8c715c0209e89c99e9ec9a7f3d74dc",
+      "width": 1425,
+      "height": 4344
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-fixture-true-390.png",
+      "sha256": "6fe629b32aa557b52e4368864d37540e68c054a2334891d3c12306a95068a0e3",
+      "width": 375,
+      "height": 7204
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-1024-demo.png",
+      "sha256": "66cb6aea514bf47a49fdb1a11efb03652259d667d962a4764ff2c712c3c4f125",
+      "width": 1024,
+      "height": 929
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-1024-empty.png",
+      "sha256": "f4914cca867e06560596520e219c871f23f81352817911cd70d84399198c639f",
+      "width": 1024,
+      "height": 888
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-1024-invalid.png",
+      "sha256": "3142bdf3929e7d9db04de9ea63b5dcf2ec9d27f13ce31215140dda7afe5fd632",
+      "width": 1024,
+      "height": 1010
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-1440-demo.png",
+      "sha256": "1852d6c8c23091fbf6aa8a5e514ad5ec41882cb7d1d0c194141b04d924ab02ad",
+      "width": 1440,
+      "height": 929
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-1440-empty.png",
+      "sha256": "50dea4635fa9a92974509f3ffa854d58796e3852206ddd11ed93d61d6e5c84c1",
+      "width": 1440,
+      "height": 888
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-1440-invalid.png",
+      "sha256": "07755ab06951af235d68f45f99148699d63d401031f31b5942165895767059a5",
+      "width": 1440,
+      "height": 1010
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-320-demo.png",
+      "sha256": "b31439d0ac125d1125a486e3cfee88fe36382fed43628ad8e00744c62cb68679",
+      "width": 320,
+      "height": 1652
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-320-empty.png",
+      "sha256": "f6a3cf82d5669818f4f1290afb28293207948cb547d89420f4459d60767b6af9",
+      "width": 320,
+      "height": 1611
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-320-invalid.png",
+      "sha256": "932bda47343f439545eab68ad4b11a1a24f262740b9b6a3d5a2c7e4af7455363",
+      "width": 320,
+      "height": 1814
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-390-demo.png",
+      "sha256": "bc926cf59d0d698ecad21694f3130845bd4313121bd8d519db8308566fb8ae45",
+      "width": 390,
+      "height": 1581
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-390-empty.png",
+      "sha256": "d05686d1c23179b2f15dd5290900799c87ac3429d4a1bd09445d60a2b2ebdcd6",
+      "width": 390,
+      "height": 1540
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-390-invalid.png",
+      "sha256": "c7e1a28076c9fc7199f3582a6f7460125af522c1777ed79f1cfcd256adfeb185",
+      "width": 390,
+      "height": 1743
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-768-demo.png",
+      "sha256": "eeaabcfc320820237dc32f8f1d0d99e98869f4803f3e6c1111f9a1abad3b5cd6",
+      "width": 768,
+      "height": 1160
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-768-empty.png",
+      "sha256": "4d57a39f2ceafc2769dd4151514a6849e1f3500942283a5464d4f9ebdf2debe2",
+      "width": 768,
+      "height": 1119
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-form-768-invalid.png",
+      "sha256": "f19611228f5edc74b43dfc6bdedf25ca3879615c7506dc860f7c99e271a728ed",
+      "width": 768,
+      "height": 1241
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-header-1024.png",
+      "sha256": "0243286417098d3e2942e10423435e46f4069fa3a0284f3cdfc1c28bcf2d4798",
+      "width": 1009,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-header-1440.png",
+      "sha256": "8895c4168c7684177aa9409d3c9ec69a677cbf4dcd44ee1827e21ead2609983e",
+      "width": 1425,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-header-320.png",
+      "sha256": "b1d88da9f55143d85d196637bc1887ede47e0ee9ea892da84cd96716e0db612d",
+      "width": 305,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-header-390.png",
+      "sha256": "c6bb53892baeffbf75250d4e5d2c467b0fc77bd4b768b81f5ae8b0fa60256d40",
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-header-768.png",
+      "sha256": "c059abaf69c77ecf85809493507581357323e0e94f4e3d0a144be5945d76361f",
+      "width": 753,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-menu-320.png",
+      "sha256": "feec1c2052b5e97fe4a19474c1c8d077b390482f91351d17ffaef046143764f3",
+      "width": 305,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-menu-390.png",
+      "sha256": "64cca976b90fab7a576b7c1b9e792475ab836b7f2139001aaeb7cd0275c5406f",
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-menu-768.png",
+      "sha256": "649813f2e974aed5c9d6ff408af2332af54c8a2f0d671877e19bf4190e15d288",
+      "width": 753,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-regression-home-1440.png",
+      "sha256": "17232a17d104d118df6c88c599c556fd4b3519f44b255b7802814756e7d7fce8",
+      "width": 1425,
+      "height": 5051
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-regression-home-390.png",
+      "sha256": "6033577247fbf62fadf49364e30acaa4540aa96fe9169df229ac4ff1127dfdbc",
+      "width": 375,
+      "height": 7330
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-regression-products-1440.png",
+      "sha256": "b02e6231f7e6adc530232b12afdb361538dffdad30b614fad460e1fc43e66001",
+      "width": 1425,
+      "height": 3942
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-regression-products-390.png",
+      "sha256": "d0ebd55994d7f54e65ba5a9bac15a89fa222e8a92e335422aad243b77028f44d",
+      "width": 375,
+      "height": 6096
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-regression-rice-origins-1440.png",
+      "sha256": "31831385746cbe85b423b0077436a218da2f0d9520084dabd9ace4bbcdf3a565",
+      "width": 1425,
+      "height": 2563
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-regression-rice-origins-390.png",
+      "sha256": "82182ce98b427e02d49126e75d887a2cd094959655c7c6793cb0fd5301a895f1",
+      "width": 375,
+      "height": 4218
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom-real-layout-0.png",
+      "sha256": "da5ea543c899eb43975074dfd0a842c858a9ac296aa317a0fe5ab4ec243c63eb",
+      "width": 1440,
+      "height": 1260
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom-real-layout-1.png",
+      "sha256": "6e0a6382a756937e952f21d7340de4110dd702708ddfedd572df77d8c8381111",
+      "width": 1440,
+      "height": 1918
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom-real-layout-2.png",
+      "sha256": "1ee506f964fc827c0dfe10710ff35183fc77194060b61b46a63f48b0f975d59a",
+      "width": 1440,
+      "height": 1620
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom-real-layout-3.png",
+      "sha256": "6788953207131f18748099da053a3d093e1af85df23ca29357faac9b52a5aa87",
+      "width": 1440,
+      "height": 1693
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom-real-layout-4.png",
+      "sha256": "e1d854629465a488896f351b201415ebf71be47891aa82407501694179e27888",
+      "width": 1440,
+      "height": 1669
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom-real-layout-5.png",
+      "sha256": "c5469cf767586931ca5b414ef2cf47cef1fc2f2f92e54e9346cd82fc243240c2",
+      "width": 1440,
+      "height": 2482
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom-real-layout-6.png",
+      "sha256": "3dd24b6d35852e510b467ef526d238ba5f5537cc1a8caf7a4926e9ff665d349a",
+      "width": 1440,
+      "height": 1278
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom200-0.png",
+      "sha256": "613c316d082302e8a1267cc7f962dd2f2824a0144cb03833dcf9a151525e58bb",
+      "width": 720,
+      "height": 630
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom200-1.png",
+      "sha256": "9d4bcd35ec77b6028e7010775b4b42b93648d1b1ae46c494ded9b7a55a68d301",
+      "width": 720,
+      "height": 959
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom200-2.png",
+      "sha256": "bac37dd72aa3e0adce368e639fe876e67c0d0ca7c5e31b8d3f1e42ae80ce9a7f",
+      "width": 720,
+      "height": 810
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom200-3.png",
+      "sha256": "b5ca28bd64ee2274d3368702d60fb296fa6b5d86c6475e3c8c067bf60084d681",
+      "width": 720,
+      "height": 847
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom200-4.png",
+      "sha256": "fc3bbc2f6ce594b0f226a9a10d4d43cc1f2d63b73d8fc16c2e0ed8bf508d6f84",
+      "width": 720,
+      "height": 835
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom200-5.png",
+      "sha256": "55b71ba5e62d2a53f3f51a675e709806c61089c13a98920320728231543afe00",
+      "width": 720,
+      "height": 1119
+    },
+    {
+      "path": "docs/evidence/visual/partner-04-zoom200-6.png",
+      "sha256": "f07957052c235ad0f50525efa47252b90d8c1e33b4f81a20b02e5e99b1188811",
+      "width": 720,
+      "height": 639
+    }
+  ]
+}

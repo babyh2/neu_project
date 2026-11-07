@@ -1,0 +1,192 @@
+{
+  "checked_at": "2026-11-07T01:37:57.434Z",
+  "snapshot": "cbf33362f09283bf1ceded8b344e3ffab601267142b11cd8c99564bb5c580a26",
+  "scope": "New SupplyConnections paperTexture use only; no new image/link IDs or business resources. Prior shared resource/CTA fixture evidence stays in partner-01.",
+  "backup": "artifacts/partner02/src__content__assets.ts and src__content__links.ts",
+  "fixture": "Neutral local SVG removed after QA; missing local path intentional for error state.",
+  "commands": [
+    {
+      "command": "node node_modules/next/dist/bin/next build",
+      "state": "true",
+      "exit_code": 0
+    },
+    {
+      "command": "node node_modules/next/dist/bin/next build",
+      "state": "error",
+      "exit_code": 0
+    }
+  ],
+  "results": [
+    {
+      "state": "null",
+      "width": 1440,
+      "screenshot": "docs/evidence/visual/partner-02-fixture-null-1440.png",
+      "observation": {
+        "rect": {
+          "x": 0,
+          "y": 1874.140625,
+          "width": 1440,
+          "height": 555.171875
+        },
+        "width": 1440,
+        "scrollWidth": 1440,
+        "hidden": "true",
+        "image": null,
+        "placeholder": true,
+        "steps": [
+          "01 - Growing regions & farmers\n↓",
+          "02 - Cooperatives & local partners\n↓",
+          "03 - Bao Minh & Agricultural experts\n↓",
+          "04 - Buyers, distributors & retailers"
+        ],
+        "disclaimer": "The diagram below is a simplified storytelling framework. Add operational steps supplier names and volumes only after company confirmation."
+      }
+    },
+    {
+      "state": "null",
+      "width": 390,
+      "screenshot": "docs/evidence/visual/partner-02-fixture-null-390.png",
+      "observation": {
+        "rect": {
+          "x": 0,
+          "y": 2757.03125,
+          "width": 390,
+          "height": 911.8125
+        },
+        "width": 390,
+        "scrollWidth": 390,
+        "hidden": "true",
+        "image": null,
+        "placeholder": true,
+        "steps": [
+          "01 - Growing regions & farmers\n↓",
+          "02 - Cooperatives & local partners\n↓",
+          "03 - Bao Minh & Agricultural experts\n↓",
+          "04 - Buyers, distributors & retailers"
+        ],
+        "disclaimer": "The diagram below is a simplified storytelling framework. Add operational steps supplier names and volumes only after company confirmation."
+      }
+    },
+    {
+      "state": "true",
+      "width": 1440,
+      "screenshot": "docs/evidence/visual/partner-02-fixture-true-1440.png",
+      "observation": {
+        "rect": {
+          "x": 0,
+          "y": 1874.140625,
+          "width": 1440,
+          "height": 555.171875
+        },
+        "width": 1440,
+        "scrollWidth": 1440,
+        "hidden": "true",
+        "image": {
+          "src": "/assets/partner02-fixture.svg",
+          "alt": "",
+          "naturalWidth": 160
+        },
+        "placeholder": false,
+        "steps": [
+          "01 - Growing regions & farmers\n↓",
+          "02 - Cooperatives & local partners\n↓",
+          "03 - Bao Minh & Agricultural experts\n↓",
+          "04 - Buyers, distributors & retailers"
+        ],
+        "disclaimer": "The diagram below is a simplified storytelling framework. Add operational steps supplier names and volumes only after company confirmation."
+      }
+    },
+    {
+      "state": "true",
+      "width": 390,
+      "screenshot": "docs/evidence/visual/partner-02-fixture-true-390.png",
+      "observation": {
+        "rect": {
+          "x": 0,
+          "y": 2757.03125,
+          "width": 390,
+          "height": 911.8125
+        },
+        "width": 390,
+        "scrollWidth": 390,
+        "hidden": "true",
+        "image": {
+          "src": "/assets/partner02-fixture.svg",
+          "alt": "",
+          "naturalWidth": 160
+        },
+        "placeholder": false,
+        "steps": [
+          "01 - Growing regions & farmers\n↓",
+          "02 - Cooperatives & local partners\n↓",
+          "03 - Bao Minh & Agricultural experts\n↓",
+          "04 - Buyers, distributors & retailers"
+        ],
+        "disclaimer": "The diagram below is a simplified storytelling framework. Add operational steps supplier names and volumes only after company confirmation."
+      }
+    },
+    {
+      "state": "error",
+      "width": 1440,
+      "screenshot": "docs/evidence/visual/partner-02-fixture-error-1440.png",
+      "observation": {
+        "rect": {
+          "x": 0,
+          "y": 1874.140625,
+          "width": 1440,
+          "height": 555.171875
+        },
+        "width": 1440,
+        "scrollWidth": 1440,
+        "hidden": "true",
+        "image": null,
+        "placeholder": true,
+        "steps": [
+          "01 - Growing regions & farmers\n↓",
+          "02 - Cooperatives & local partners\n↓",
+          "03 - Bao Minh & Agricultural experts\n↓",
+          "04 - Buyers, distributors & retailers"
+        ],
+        "disclaimer": "The diagram below is a simplified storytelling framework. Add operational steps supplier names and volumes only after company confirmation."
+      }
+    },
+    {
+      "state": "error",
+      "width": 390,
+      "screenshot": "docs/evidence/visual/partner-02-fixture-error-390.png",
+      "observation": {
+        "rect": {
+          "x": 0,
+          "y": 2757.03125,
+          "width": 390,
+          "height": 911.8125
+        },
+        "width": 390,
+        "scrollWidth": 390,
+        "hidden": "true",
+        "image": null,
+        "placeholder": true,
+        "steps": [
+          "01 - Growing regions & farmers\n↓",
+          "02 - Cooperatives & local partners\n↓",
+          "03 - Bao Minh & Agricultural experts\n↓",
+          "04 - Buyers, distributors & retailers"
+        ],
+        "disclaimer": "The diagram below is a simplified storytelling framework. Add operational steps supplier names and volumes only after company confirmation."
+      }
+    }
+  ],
+  "restored": {
+    "assets": {
+      "before": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "after": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "byte_equal": true
+    },
+    "links": {
+      "before": "7f690070c1d30daf02e4fbc9d1418433942efbd42d5b9bbffc05c8e6727ca6f7",
+      "after": "7f690070c1d30daf02e4fbc9d1418433942efbd42d5b9bbffc05c8e6727ca6f7",
+      "byte_equal": true
+    }
+  },
+  "complete": true
+}

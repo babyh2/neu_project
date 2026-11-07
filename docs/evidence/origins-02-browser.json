@@ -1,0 +1,446 @@
+{
+  "checked_at": "2026-11-07T00:43:52.706Z",
+  "snapshot": "55c3c49d352a72070bab680301bb518c8cc3215aa44675c6cd5420b499d6ba3b",
+  "results": [
+    {
+      "width": 1440,
+      "title": "Rice Origins | Bao Minh",
+      "h1": "Every grain has a place of origin.",
+      "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+      "heroRect": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 545
+      },
+      "heading": "Three stories. Distinctive landscapes.",
+      "intro": "Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.",
+      "cards": [
+        {
+          "id": "region-hai-phong-title",
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 692.984375,
+            "y": 927.265625,
+            "width": 544.5,
+            "height": 173
+          },
+          "heading": "Chi Minh - Hai Phong"
+        },
+        {
+          "id": "region-northwest-title",
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1116.265625,
+            "width": 544.5,
+            "height": 173
+          },
+          "heading": "Lao Cai - Dien Bien"
+        },
+        {
+          "id": "region-dong-phu-title",
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1305.265625,
+            "width": 544.5,
+            "height": 173
+          },
+          "heading": "DONG PHU - HA NOI"
+        }
+      ],
+      "map": {
+        "x": 187.5,
+        "y": 927.265625,
+        "width": 473.484375,
+        "height": 424.78125
+      },
+      "images": [
+        {
+          "rect": {
+            "x": 187.5,
+            "y": 927.265625,
+            "width": 473.484375,
+            "height": 424.78125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 947.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 1136.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 712.984375,
+            "y": 1325.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "sections": 2,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": [],
+      "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "screenshot": "docs/evidence/visual/origins-02-1440.png",
+      "events": []
+    },
+    {
+      "width": 768,
+      "title": "Rice Origins | Bao Minh",
+      "h1": "Every grain has a place of origin.",
+      "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+      "heroRect": {
+        "x": 0,
+        "y": 90,
+        "width": 753,
+        "height": 545
+      },
+      "heading": "Three stories. Distinctive landscapes.",
+      "intro": "Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.",
+      "cards": [
+        {
+          "id": "region-hai-phong-title",
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 24,
+            "y": 1449.265625,
+            "width": 705,
+            "height": 173
+          },
+          "heading": "Chi Minh - Hai Phong"
+        },
+        {
+          "id": "region-northwest-title",
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 24,
+            "y": 1638.265625,
+            "width": 705,
+            "height": 173
+          },
+          "heading": "Lao Cai - Dien Bien"
+        },
+        {
+          "id": "region-dong-phu-title",
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 24,
+            "y": 1827.265625,
+            "width": 705,
+            "height": 173
+          },
+          "heading": "DONG PHU - HA NOI"
+        }
+      ],
+      "map": {
+        "x": 76.5,
+        "y": 878.984375,
+        "width": 600,
+        "height": 538.28125
+      },
+      "images": [
+        {
+          "rect": {
+            "x": 76.5,
+            "y": 878.984375,
+            "width": 600,
+            "height": 538.28125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1469.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1658.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 44,
+            "y": 1847.265625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "sections": 2,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "overflow": [],
+      "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "screenshot": "docs/evidence/visual/origins-02-768.png",
+      "events": []
+    },
+    {
+      "width": 390,
+      "title": "Rice Origins | Bao Minh",
+      "h1": "Every grain has a place of origin.",
+      "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+      "heroRect": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 562
+      },
+      "heading": "Three stories. Distinctive landscapes.",
+      "intro": "Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.",
+      "cards": [
+        {
+          "id": "region-hai-phong-title",
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1306.484375,
+            "width": 339,
+            "height": 325.59375
+          },
+          "heading": "Chi Minh - Hai Phong"
+        },
+        {
+          "id": "region-northwest-title",
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1648.078125,
+            "width": 339,
+            "height": 325.59375
+          },
+          "heading": "Lao Cai - Dien Bien"
+        },
+        {
+          "id": "region-dong-phu-title",
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 1989.671875,
+            "width": 339,
+            "height": 325.59375
+          },
+          "heading": "DONG PHU - HA NOI"
+        }
+      ],
+      "map": {
+        "x": 18,
+        "y": 970.359375,
+        "width": 339,
+        "height": 304.125
+      },
+      "images": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 970.359375,
+            "width": 339,
+            "height": 304.125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1326.484375,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1668.078125,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 2009.671875,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "sections": 2,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": [],
+      "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "screenshot": "docs/evidence/visual/origins-02-390.png",
+      "events": []
+    },
+    {
+      "width": 320,
+      "title": "Rice Origins | Bao Minh",
+      "h1": "Every grain has a place of origin.",
+      "hero": "<section class=\"rice-origins-hero\" aria-labelledby=\"origins-hero-title\"><div class=\"page-container rice-origins-hero-inner\"><p class=\"rice-origins-hero-eyebrow\">- LAND - PEOPLE - TRADITION</p><h1 id=\"origins-hero-title\" class=\"rice-origins-hero-heading\">Every grain has<!-- --> <span>a place of origin.</span></h1></div><span class=\"asset-frame rice-origins-hero-artwork\" aria-hidden=\"true\"><span class=\"asset-placeholder\"></span></span></section>",
+      "heroRect": {
+        "x": 0,
+        "y": 72,
+        "width": 305,
+        "height": 562
+      },
+      "heading": "Three stories. Distinctive landscapes.",
+      "intro": "Select a growing region to explore its feeatured rice, landscape and cultivation story. Map locations are illustrative and should be confirmed with Bao Minh before publication.",
+      "cards": [
+        {
+          "id": "region-hai-phong-title",
+          "text": "Image pendingCOASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1269.28125,
+            "width": 269,
+            "height": 374.1875
+          },
+          "heading": "Chi Minh - Hai Phong"
+        },
+        {
+          "id": "region-northwest-title",
+          "text": "Image pendingNORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1659.46875,
+            "width": 269,
+            "height": 346.59375
+          },
+          "heading": "Lao Cai - Dien Bien"
+        },
+        {
+          "id": "region-dong-phu-title",
+          "text": "Image pendingORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 2022.0625,
+            "width": 269,
+            "height": 374.1875
+          },
+          "heading": "DONG PHU - HA NOI"
+        }
+      ],
+      "map": {
+        "x": 18,
+        "y": 995.953125,
+        "width": 269,
+        "height": 241.328125
+      },
+      "images": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 995.953125,
+            "width": 269,
+            "height": 241.328125
+          },
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1289.28125,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 1679.46875,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "rect": {
+            "x": 38,
+            "y": 2042.0625,
+            "width": 135,
+            "height": 133
+          },
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "interactive": 0,
+      "sections": 2,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "overflow": [],
+      "header": "<header class=\"site-header\"><div class=\"site-header-inner page-container\"><a class=\"brand\" href=\"/\"><span class=\"asset-frame brand-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Bao Minh logo pending\"><span>Bao Minh logo pending</span></span></span><span class=\"brand-wordmark\">BAO MINH</span></a><nav class=\"desktop-navigation\" aria-label=\"Main navigation\"><a class=\"\" href=\"/\">HOME</a><span class=\"\" aria-disabled=\"true\">PRODUCT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">PARTNERS<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">INSIGHT<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">CONTACT<span class=\"pending-label\">Coming soon</span></span></nav><div class=\"desktop-actions\"><div class=\"language-links\" aria-label=\"Languages\"><span class=\"\" aria-disabled=\"true\">EN<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">SE<span class=\"pending-label\">Coming soon</span></span></div><span class=\"order-link\" aria-disabled=\"true\">ORDER<span class=\"pending-label\">Coming soon</span></span></div><div class=\"mobile-navigation\"><button type=\"button\" class=\"menu-toggle\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">Menu<span aria-hidden=\"true\">☰</span></button></div></div></header>",
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "screenshot": "docs/evidence/visual/origins-02-320.png",
+      "events": []
+    }
+  ]
+}

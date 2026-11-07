@@ -1,0 +1,426 @@
+/* Frame 2004:100, adapted to shared tokens and pending owner fonts/texture. */
+.partner-page .partner-hero {
+  background: var(--olive);
+  color: #fff;
+}
+
+.partner-page .partner-hero-inner {
+  min-height: 630px;
+  padding-block: 48px 54px;
+}
+
+.partner-page .partner-eyebrow {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+}
+
+.partner-page .partner-hero-heading {
+  margin: 8px 0 0;
+  max-width: 940px;
+  font: 700 clamp(48px, 5.56vw, 80px)/1.18 var(--font-heading);
+  overflow-wrap: anywhere;
+}
+
+.partner-page .partner-hero-heading span {
+  display: block;
+}
+
+.partner-page .partner-hero-description {
+  max-width: 740px;
+  margin: 24px 0 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.partner-page .partner-quote-link {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+  min-height: 50px;
+  margin-top: 40px;
+  padding: 8px 18px;
+  background: var(--gold);
+  color: var(--foreground);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.partner-page .partner-quote-link[aria-disabled="true"] {
+  cursor: default;
+}
+
+.partner-page .partner-quote-link .pending-label {
+  margin-top: 3px;
+  color: var(--foreground);
+  font-size: 12px;
+}
+
+.partner-page .partner-quote-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+.partner-page .partner-capabilities {
+  position: relative;
+  isolation: isolate;
+  background: var(--background);
+}
+
+.partner-page .partner-paper {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+}
+
+.partner-page .partner-paper .asset-placeholder {
+  border: 0;
+  background: transparent;
+}
+
+.partner-page .partner-capabilities-inner {
+  padding-block: 70px 82px;
+}
+
+.partner-page .partner-section-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 72px;
+}
+
+.partner-page .partner-section-heading {
+  max-width: 590px;
+  margin: 12px 0 0;
+  font: 700 clamp(34px, 3.6vw, 52px)/1.05 var(--font-heading);
+  overflow-wrap: anywhere;
+}
+
+.partner-page .partner-intro-text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.partner-page .partner-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 42px;
+}
+
+.partner-page .partner-card {
+  min-width: 0;
+  padding: 18px 24px 26px;
+  background: var(--foreground);
+  color: #fff;
+  border: 1px solid var(--gold);
+  border-radius: 34px;
+  overflow-wrap: anywhere;
+}
+
+.partner-page .partner-number {
+  display: block;
+  font: 700 36px/1.2 var(--font-body);
+}
+
+.partner-page .partner-card h3 {
+  margin: 8px 0 12px;
+  color: var(--gold);
+  font: 700 26px/1.15 var(--font-heading);
+}
+
+.partner-page .partner-card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+@media (max-width: 850px) {
+  .partner-page .partner-section-intro {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .partner-page .partner-intro-text {
+    max-width: 640px;
+  }
+
+  .partner-page .partner-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .partner-page .partner-hero-inner {
+    min-height: 0;
+    padding-block: 48px 54px;
+  }
+
+  .partner-page .partner-eyebrow {
+    font-size: 12px;
+  }
+
+  .partner-page .partner-hero-heading {
+    margin-top: 16px;
+    font-size: clamp(38px, 11vw, 54px);
+    line-height: 1.12;
+  }
+
+  .partner-page .partner-hero-heading span {
+    display: inline;
+  }
+
+  .partner-page .partner-quote-link {
+    margin-top: 30px;
+  }
+
+  .partner-page .partner-capabilities-inner {
+    padding-block: 52px 58px;
+  }
+
+  .partner-page .partner-cards {
+    margin-top: 32px;
+  }
+}
+
+.partner-page .partner-light-cards {
+  background: var(--olive);
+  color: #fff;
+}
+
+.partner-page .partner-business-inner {
+  padding-block: 70px 82px;
+}
+
+.partner-page .partner-model-cards {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.partner-page .partner-light-cards .partner-card {
+  background: #fff;
+  color: var(--foreground);
+  border-radius: 32px;
+  padding-inline: 20px;
+}
+
+.partner-page .partner-light-cards .partner-number,
+.partner-page .partner-light-cards .partner-card h3 {
+  color: var(--gold-ink);
+}
+
+.partner-page .partner-supply {
+  position: relative;
+  isolation: isolate;
+  background: var(--background);
+}
+
+.partner-page .partner-supply-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.partner-page .partner-supply-copy {
+  margin-top: 28px;
+}
+
+.partner-page .partner-supply-steps {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.partner-page .partner-supply-step {
+  padding: 24px 20px;
+  background: #271d1d;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.partner-page .partner-supply-arrow {
+  display: block;
+  color: var(--gold-ink);
+  font-size: 32px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+@media (max-width: 1000px) {
+  .partner-page .partner-model-cards,
+  .partner-page .partner-buyers .partner-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .partner-page .partner-supply-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .partner-page .partner-business-inner {
+    padding-block: 52px 58px;
+  }
+
+  .partner-page .partner-model-cards,
+  .partner-page .partner-buyers .partner-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.partner-page .partner-inquiry {
+  position: relative;
+  isolation: isolate;
+  background: var(--background);
+}
+
+.partner-page .partner-inquiry-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.partner-page .partner-inquiry-form {
+  min-width: 0;
+  padding: 28px;
+  background: #ded6c7;
+  border: 1px solid #00000038;
+}
+
+.partner-page .partner-form-notice,
+.partner-page .partner-form-feedback,
+.partner-page .partner-field-error {
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.partner-page .partner-form-notice {
+  margin: 0 0 20px;
+}
+
+.partner-page .partner-form-feedback p {
+  margin: 0 0 20px;
+}
+
+.partner-page [role="status"] p {
+  margin: 20px 0 0;
+}
+
+.partner-page .partner-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+}
+
+.partner-page .partner-form-field {
+  min-width: 0;
+}
+
+.partner-page .partner-form-wide {
+  grid-column: 1 / -1;
+}
+
+.partner-page .partner-form-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.partner-page .partner-form-field input,
+.partner-page .partner-form-field select,
+.partner-page .partner-form-field textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 10px;
+  border: 1px solid #0000005c;
+  border-radius: 0;
+  background: #fff;
+  color: var(--foreground);
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.partner-page .partner-form-field textarea {
+  resize: vertical;
+}
+
+.partner-page .partner-form-field input::placeholder,
+.partner-page .partner-form-field textarea::placeholder {
+  color: #675b4e;
+  opacity: 1;
+}
+
+.partner-page .partner-form-field [aria-invalid="true"] {
+  border: 2px solid var(--foreground);
+}
+
+.partner-page .partner-field-error {
+  margin: 6px 0 0;
+  font-weight: 700;
+}
+
+.partner-page .partner-inquiry-submit {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 24px;
+  padding: 12px;
+  border: 0;
+  background: var(--olive);
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.partner-page .partner-inquiry-form :is(input, select, textarea, button):focus-visible {
+  outline: 3px solid var(--foreground);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1000px) {
+  .partner-page .partner-inquiry-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .partner-page .partner-inquiry-form {
+    padding: 20px 16px;
+  }
+
+  .partner-page .partner-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.partner-capabilities,
+.partner-supply,
+.partner-inquiry {
+  background-image: var(--paper-body-texture);
+  background-size: 1440px auto;
+  background-position: center top;
+}

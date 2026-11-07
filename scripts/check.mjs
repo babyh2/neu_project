@@ -58,6 +58,10 @@ const commands = [
       "tests/contracts.test.mjs",
       "tests/harness.test.mjs",
       "tests/product-contracts.test.mjs",
+      "tests/rice-origins-contracts.test.mjs",
+      "tests/partner-contracts.test.mjs",
+      "tests/insight-contracts.test.mjs",
+      "tests/contact-contracts.test.mjs",
     ],
   ],
 ];

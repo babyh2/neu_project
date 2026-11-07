@@ -5,7 +5,7 @@
 | Bắt đầu                | [AGENTS](../AGENTS.md), [README](../README.md), [PROGRESS](plans/PROGRESS.md)                                                                       |
 | Phạm vi và quy tắc gốc | [Product overview](product.md), [rules](plans/harness-rules.txt)                                                                                    |
 | Trạng thái duy nhất    | [Features](plans/features.json)                                                                                                                     |
-| Công việc hiện tại     | [Product active plan](plans/active/product.md)                                                                                                      |
+| Công việc hiện tại     | [Footer → Rice Origins plan](plans/active/footer-origins.md)                                                                                        |
 | Product Figma/spec     | [Spec](design/product.md), [PNG](reference/product-current.png), [XML](reference/product-metadata.xml)                                              |
 | Product interfaces     | [Implementation contract](product-implementation.md)                                                                                                |
 | Ảnh/link chung         | [Contracts](contracts.md)                                                                                                                           |
@@ -17,3 +17,13 @@
 | Hạn chế thật           | [Tech debt](tech-debt.md)                                                                                                                           |
 
 Chỉ dẫn mới của chủ dự án ưu tiên. features.json sở hữu trạng thái, spec sở hữu nội dung quan sát, Product implementation sở hữu interfaces dự kiến; plan/prompts dẫn tới nguồn chính, không tạo state song song. Chỉ đọc sâu theo feature, không nạp toàn bộ nhật ký Home mỗi phiên.
+
+## Footer và trang thứ ba
+
+[Spec Rice Origins](design/rice-origins.md), [contracts](rice-origins-implementation.md), [ADR005](decisions/005-shared-footer-rice-origins.md), [prompt index](prompts/expansion/README.md), [audit harness](evidence/expansion-harness-audit.md). Product plan/prompts cũ chỉ dùng tham khảo lịch sử; yêu cầu mới ưu tiên mọi no-footer cũ.
+
+## Ba trang cuối và QA sáu page
+
+[Plan](plans/active/remaining-pages.md), [contracts](remaining-pages-implementation.md), [Partner](design/partner.md), [Insight](design/insight.md), [Contact](design/contact.md), [ADR006](decisions/006-remaining-pages-harness.md), [prompt index](prompts/remaining-pages/README.md), [audit](evidence/remaining-pages-harness-audit.md). Task -00 yêu cầu context/screenshot trước code, không lấy metadata làm visual evidence.
+
+[Hoàn tất visual gates sau nâng gói](evidence/design-gates-completion.md):3PNG/context mới, layer-slot mapping và evidence -00; không nhầm với browser QA sản phẩm.

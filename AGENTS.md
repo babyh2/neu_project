@@ -1,8 +1,8 @@
 # Bảo Minh — hướng dẫn coding agent
 
 - Monolith Next App Router + React + TypeScript strict + Tailwind CSS 4 hiện có.
-- Home đã done về cấu trúc/placeholder (HOME-01..06 passing); giữ regression baseline.
-- Nhiệm vụ hiện tại: PRODUCT-01 route/header/hero đã QA; PRODUCT-02 chưa bắt đầu.
+- Home có QA placeholder lịch sử; giữ baseline và needs_verification hiện hành theo features.json.
+- Trạng thái thực theo features.json; PRODUCT-05 đã reverify passing, tiếp theo ORIGINS-01 khi được giao.
 - Next 16.4.5, React 19.3.0, TS 5.9.3, Tailwind 4.3.4 theo lockfile.
 - Runtime: Node 24.22.2/npm 11.19.1; nguồn chuẩn package/lock/.node-version/.npmrc.
 - Setup: npm run setup; môi trường: npm run doctor; dev: npm run dev (3000).
@@ -25,7 +25,9 @@
 - docs/contracts.md: ảnh/URL nullable; docs/product-implementation.md: contract Product.
 - docs/architecture.md: hiện trạng/kiến trúc dự kiến; docs/development.md: môi trường.
 - docs/testing.md: nghiệm thu và bằng chứng; docs/plans/features.json: trạng thái duy nhất.
-- docs/plans/active/product.md: thứ tự đến cấp file; docs/prompts/product/: 3 phiên.
+- docs/plans/active/footer-origins.md: footer/Origins; active/remaining-pages.md: ba trang + QA6page.
+- docs/remaining-pages-implementation.md; docs/design/{partner,insight,contact}.md; prompts/remaining-pages/.
+- docs/design/rice-origins.md và docs/rice-origins-implementation.md: spec/contracts trang thứ ba.
 - docs/plans/completed/home.md: lịch sử Home; docs/evidence/home-acceptance.md: QA trước.
 - src/app: routes; src/components: UI; src/content: typed registries/content.
 - scripts/tests: harness; docs/evidence: report bền; artifacts: log/backups gitignored.
@@ -33,15 +35,18 @@
 
 ## Bất biến
 
-- Chỉ Home và Product được duyệt; Product detail/checkout/các trang khác ngoài phạm vi.
-- Giai đoạn harness không viết UI Product; không đổi app source hoặc assets/links đang dùng.
+- Duyệt Home, Product, Rice Origins, Partner, Insight, Contact; detail/checkout/CMS ngoài phạm vi.
+- Partner/Contact chỉ form UI demo local theo ADR006, không network/email/CRM/storage hoặc báo gửi thật.
+- Ba gate -00 đã có context/PNG; design đổi thì reverify. UI vẫn chờ dependency page trước passing.
+- Giai đoạn harness không viết UI; không đổi app source/public hoặc assets/links đang dùng.
 - Giai đoạn implementation kế thừa Header/AssetImage/ConfiguredLink, không copy nguyên Home.
 - Giữ next.config.ts, cacheComponents/partialPrefetching/Turbopack, aliases và dependencies.
 - Server Components mặc định; client islands nhỏ; không backend/API/DB/orchestration.
 - URL ảnh/font chỉ assets.ts; href chỉ links.ts. Chưa có dữ liệu: src/href=null.
 - reservedPath không phải href; không href="#", javascript:, ảnh/font/chứng nhận bịa.
 - /products là route kỹ thuật được lập kế hoạch; không tự điền business href trước khi được cung cấp.
-- Footer không xuất hiện trong Product frame; không tự thêm từ Home.
+- Yêu cầu mới thay no-footer: Product và trang mới dùng chung Header/logo/Footer như Home (ADR005).
+- /rice-origins là route kỹ thuật; href vẫn null, không thêm nav item hoặc bản đồ/API/tọa độ bịa.
 - Không dùng screenshot Figma làm UI; Home vẫn giữ tiêu chí QA cũ.
 - UI không import scripts/tests/docs/node:*; chỉ tiêu thụ typed content phù hợp.
 

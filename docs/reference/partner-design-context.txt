@@ -1,0 +1,439 @@
+Figma high-fidelity prototype reference only; not application source. Temporary asset URLs omitted. Owner supplies business assets/fonts later.
+const imgBrochureCanCcHtGo17 = "[temporary-asset-url-omitted]";
+const imgBrochureCanCcHtGo1 = "[temporary-asset-url-omitted]";
+const imgArtboard152 = "[temporary-asset-url-omitted]";
+const imgFanpageBm11 = "[temporary-asset-url-omitted]";
+const imgFanpageBm21 = "[temporary-asset-url-omitted]";
+const img101 = "[temporary-asset-url-omitted]";
+const img131 = "[temporary-asset-url-omitted]";
+const img141 = "[temporary-asset-url-omitted]";
+const img121 = "[temporary-asset-url-omitted]";
+
+export default function Partner() {
+  return (
+    <div className="bg-[#fff3f3] relative size-full" data-node-id="2004:100" data-name="Partner">
+      <div className="absolute h-[888px] left-[-8px] top-[988px] w-[1504px]" data-node-id="2113:348" data-name="Brochure Căn Cước Hạt Gạo (1) 7">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[119.46%] left-[-0.01%] max-w-none top-0 w-[100.02%]" src={imgBrochureCanCcHtGo17} />
+        </div>
+      </div>
+      <div className="absolute h-[1021px] left-[-8px] top-[-16px] w-[1448px]" data-node-id="2063:358" data-name="Brochure Căn Cước Hạt Gạo 1">
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBrochureCanCcHtGo1} />
+      </div>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Regular'] h-[34px] leading-[normal] left-[calc(50%-197.5px)] not-italic text-[#4d351b] text-[24px] text-center top-[37px] tracking-[1.92px] w-[103px]" data-node-id="2063:359">
+        HOME
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Regular'] h-[34px] leading-[normal] left-[calc(50%-85.5px)] not-italic text-[#4d351b] text-[24px] text-center top-[37px] tracking-[1.92px] w-[103px]" data-node-id="2063:360">
+        PRODUCT
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Regular'] h-[34px] leading-[normal] left-[calc(50%+26.5px)] not-italic text-[#4d351b] text-[24px] text-center top-[37px] tracking-[1.92px] w-[103px]" data-node-id="2063:361">
+        PARTNERS
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Regular'] leading-[normal] left-[calc(50%+138.5px)] not-italic text-[#4d351b] text-[24px] text-center top-[38px] tracking-[1.92px] w-[103px]" data-node-id="2063:362">
+        INSIGHT
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Regular'] leading-[normal] left-[calc(50%+235.5px)] not-italic text-[#4d351b] text-[24px] text-center top-[38px] tracking-[1.92px] w-[103px]" data-node-id="2063:363">
+        CONTACT
+      </p>
+      <div className="absolute contents left-[1166px] top-[27px]" data-node-id="2063:364">
+        <div className="absolute bg-[#677032] h-[53px] left-[1166px] rounded-[6px] shadow-[0px_4px_4px_0px_rgba(0,0,0,0.25)] top-[27px] w-[103px]" data-node-id="2063:365" />
+        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[30px] leading-[normal] left-[calc(50%+497.5px)] not-italic text-[#fff3f3] text-[24px] text-center top-[37px] tracking-[1.92px] w-[103px]" data-node-id="2063:366">
+          ORDER
+        </p>
+      </div>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[calc(50%+394.5px)] text-[#4d351b] text-[16px] text-center top-[44px] tracking-[1.28px] w-[103px]" data-node-id="2063:367">
+        EN/SE
+      </p>
+      <div className="absolute h-[139px] left-[144px] top-[-16px] w-[282px]" data-node-id="2063:368" data-name="Artboard 15 2">
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgArtboard152} />
+      </div>
+      <div className="absolute bg-[#677032] h-[608px] left-[-75px] top-[112px] w-[1515px]" data-node-id="2110:333" />
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[normal] left-[184px] not-italic text-[80px] text-white top-[173px] w-[899px]" data-node-id="2110:334">
+        Your partner for Vietnamese specialty rice
+      </p>
+      <div className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[0] left-[206px] not-italic text-[#4d351b] text-[51.791px] top-[816px] w-[582px]" data-node-id="2113:418">
+        <p className="leading-[77.25%] mb-0">Built on rice expertise</p>
+        <p className="leading-[77.25%]">and local connections.</p>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[201px] text-[14px] text-white top-[165px] tracking-[1.12px] whitespace-nowrap" data-node-id="2110:335">
+        - LAND - PEOPLE - TRADITION
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[201px] text-[#4d351b] text-[14px] top-[790px] tracking-[1.12px] whitespace-nowrap" data-node-id="2113:419">
+        - WHY WORK WITH BAO MINH
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[184px] text-[14px] text-justify text-white top-[512px] tracking-[1.12px] w-[721px]" data-node-id="2110:337">
+        Explore business opportunities with Bao Minh - from specialty rice sourcing and product selection to distribution and market Adevelopment. Share your requirements and let’s start a conversation.
+      </p>
+      <div className="absolute bg-[#dc9721] h-[45px] left-[184px] top-[619px] w-[200px]" data-node-id="2113:343" />
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[197px] text-[14px] text-white top-[633px] tracking-[1.12px] whitespace-nowrap" data-node-id="2113:345">
+        REQUEST A QUOTE
+      </p>
+      <div className="absolute h-[888px] left-[-32px] top-[1875px] w-[1504px]" data-node-id="2113:349" data-name="Brochure Căn Cước Hạt Gạo (1) 8">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[119.46%] left-[-0.01%] max-w-none top-0 w-[100.02%]" src={imgBrochureCanCcHtGo17} />
+        </div>
+      </div>
+      <div className="absolute h-[888px] left-[-8px] top-[2720px] w-[1504px]" data-node-id="2113:350" data-name="Brochure Căn Cước Hạt Gạo (1) 9">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[119.46%] left-[-0.01%] max-w-none top-0 w-[100.02%]" src={imgBrochureCanCcHtGo17} />
+        </div>
+      </div>
+      <div className="absolute h-[888px] left-0 top-[3354px] w-[1504px]" data-node-id="2113:351" data-name="Brochure Căn Cước Hạt Gạo (1) 10">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[119.46%] left-[-0.01%] max-w-none top-0 w-[100.02%]" src={imgBrochureCanCcHtGo17} />
+        </div>
+      </div>
+      <div className="absolute bg-[#677032] h-[608px] left-[-32px] top-[1301px] w-[1515px]" data-node-id="2113:361" />
+      <div className="absolute bg-[#677032] h-[547px] left-[-32px] top-[2450px] w-[1515px]" data-node-id="2113:362" />
+      <div className="absolute bg-[#4d351b] border-[#dc9721] border-[0.944px] border-solid h-[213.379px] left-[165px] rounded-[33.99px] top-[1005px] w-[351.225px]" data-node-id="2113:425" />
+      <div className="absolute bg-white border-[#dc9721] border-[0.896px] border-solid h-[202.036px] left-[164.48px] rounded-[32.24px] top-[1615.96px] w-[266.535px]" data-node-id="2116:449" />
+      <div className="absolute bg-white border-[#dc9721] border-[0.896px] border-solid h-[202px] left-[174px] rounded-[32.24px] top-[2717px] w-[320px]" data-node-id="2116:494" />
+      <div className="absolute bg-white border-[#dc9721] border-[0.896px] border-solid h-[202px] left-[567px] rounded-[32.24px] top-[2717px] w-[320px]" data-node-id="2116:500" />
+      <div className="absolute bg-white border-[#dc9721] border-[0.896px] border-solid h-[202px] left-[959px] rounded-[32.24px] top-[2717px] w-[320px]" data-node-id="2116:501" />
+      <div className="absolute bg-white border-[#dc9721] border-[0.896px] border-solid h-[202.036px] left-[447.15px] rounded-[32.24px] top-[1615.96px] w-[266.535px]" data-node-id="2116:454" />
+      <div className="absolute bg-white border-[#dc9721] border-[0.896px] border-solid h-[202.036px] left-[729.81px] rounded-[32.24px] top-[1615.96px] w-[266.535px]" data-node-id="2116:458" />
+      <div className="absolute bg-white border-[#dc9721] border-[0.896px] border-solid h-[202.036px] left-[1012.46px] rounded-[32.24px] top-[1615.96px] w-[266.535px]" data-node-id="2116:462" />
+      <div className="absolute bg-[#4d351b] border-[#dc9721] border-[0.944px] border-solid h-[213.379px] left-[530.39px] rounded-[33.99px] top-[1005px] w-[351.225px]" data-node-id="2113:438" />
+      <div className="absolute bg-[#4d351b] border-[#dc9721] border-[0.944px] border-solid h-[213.379px] left-[895.77px] rounded-[33.99px] top-[1005px] w-[351.225px]" data-node-id="2113:441" />
+      <p className="[word-break:break-word] absolute font-['Unbounded:Medium'] font-medium leading-[normal] left-[191.44px] text-[13.218px] text-justify text-white top-[1123.02px] tracking-[1.0575px] w-[292.688px]" data-node-id="2113:435">
+        More than 30 years of experience in Vietnam’s rice sector, as started in company material.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[189.15px] text-[#4d351b] text-[12.538px] text-justify top-[1727.89px] tracking-[1.003px] w-[207.727px]" data-node-id="2116:450">
+        Explore Vietnamese rice sourcing for your import market and product portfolio.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[199px] text-[#4d351b] text-[12.538px] text-justify top-[2829px] tracking-[1.003px] w-[261px]" data-node-id="2116:495">
+        Product range, pack sizes, product codes and current availability.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[588px] text-[#4d351b] text-[12.538px] top-[2829px] tracking-[1.003px] w-[285px]" data-node-id="2116:506">
+        Moisture, broken-rice percentage, grain dimensions and other product-specific parameters.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[984px] text-[#4d351b] text-[12.538px] top-[2829px] tracking-[1.003px] w-[282px]" data-node-id="2116:507">
+        Indicative MOQ, lead time, shipment terms and supply capability subject to confirmation.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[472px] text-[#4d351b] text-[12.538px] text-justify top-[1728px] tracking-[1.003px] w-[176px]" data-node-id="2116:455">
+        Discuss distribution opportubities and regional market development.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[746px] text-[#4d351b] text-[12.538px] text-justify top-[1728px] tracking-[1.003px] w-[233px]" data-node-id="2116:459">
+        Explore specialty rice products and retail-redy packaging formats.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[1037.13px] text-[#4d351b] text-[12.538px] text-justify top-[1727.89px] tracking-[1.003px] w-[207.727px]" data-node-id="2116:463">
+        Discuss rice selection for hotels, restaurants and food-service business
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Medium'] font-medium leading-[normal] left-[556.82px] text-[13.218px] text-justify text-white top-[1123.02px] tracking-[1.0575px] w-[292.688px]" data-node-id="2113:439">
+        A driver portfolio of specialty and region rice varieties from across Vietnam
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Medium'] font-medium leading-[normal] left-[922.21px] text-[13.218px] text-justify text-white top-[1123.02px] tracking-[1.0575px] w-[292.688px]" data-node-id="2113:442">
+        Relationships with growers cooperatives and local agricultural communities.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[894px] text-[#4d351b] text-[13.218px] text-justify top-[924px] tracking-[1.0575px] w-[350px]" data-node-id="2113:444">
+        Use this section to introduce capabilities that are supported by current company records, product dossier and supply agreements.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[25px] left-[207px] text-[#4d351b] text-[13.218px] text-justify top-[2148px] tracking-[1.0575px] w-[528px]" data-node-id="2116:471">
+        Bao Minh’s agricultural partnership story can be presented as a connected value chain - bringing together farmers, cooperatives, experts, businesses and distribution partners.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[25px] left-[207px] text-[#4d351b] text-[13.218px] text-justify top-[2281px] tracking-[1.0575px] w-[528px]" data-node-id="2116:472">
+        The diagram below is a simplified storytelling framework. Add operational steps supplier names and volumes only after company confirmation.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[25px] left-[202px] text-[#4d351b] text-[13.218px] text-justify top-[3222px] tracking-[1.0575px] w-[528px]" data-node-id="2116:515">
+        Tell us about your markst, the rice you are looking for and your purchasing requirements.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[21.429px] left-[202px] text-[#4d351b] text-[11.33px] text-justify top-[3290px] tracking-[0.9064px] w-[426px]" data-node-id="2116:516">
+        This website prototype demonstrates the inquiry experience. Form submissions are not connected to Bao Minh’s CRM or email system.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Medium'] font-medium leading-[2] left-[935px] text-[13.218px] text-justify text-white top-[1467px] tracking-[1.0575px] w-[309px]" data-node-id="2116:448">
+        Different market needs call for differnt conversations. Select the partnership type that best describes your business.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Medium'] font-medium leading-[1.79] left-[935px] text-[13.218px] text-justify text-white top-[2563px] tracking-[1.0575px] w-[337px]" data-node-id="2116:511">
+        For an international B2B website, make product and supply information easy to request and compare.
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[87.8550033569336%] left-[191.44px] not-italic text-[#dc9721] text-[25.162px] top-[1082.42px] w-[292.688px]" data-node-id="2113:429">
+        Rice experience
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[87.8550033569336%] left-[189.15px] not-italic text-[#dc9721] text-[23.867px] top-[1689px] w-[185.911px]" data-node-id="2116:451">
+        Importer
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[87.8550033569336%] left-[199px] not-italic text-[#dc9721] text-[23.867px] top-[2790px] w-[255px]" data-node-id="2116:496">
+        Product catalogue
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[87.8550033569336%] left-[588px] not-italic text-[#dc9721] text-[23.867px] top-[2790px] w-[285px]" data-node-id="2116:503">
+        Technical specifications
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[87.8550033569336%] left-[981px] not-italic text-[#dc9721] text-[23.867px] top-[2790px] w-[285px]" data-node-id="2116:505">{`Supply & logistics`}</p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[87.8550033569336%] left-[471.81px] not-italic text-[#dc9721] text-[23.867px] top-[1689px] w-[185.911px]" data-node-id="2116:456">
+        Distributors
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[87.8550033569336%] left-[746px] not-italic text-[#dc9721] text-[23.867px] top-[1689px] w-[258px]" data-node-id="2116:460">{`Retail & Supermarrket`}</p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[87.8550033569336%] left-[1037.13px] not-italic text-[#dc9721] text-[23.867px] top-[1689px] w-[185.911px]" data-node-id="2116:464">
+        Food service
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[94.385px] leading-[1.164] left-[208.59px] not-italic text-[#dc9721] text-[70.117px] text-center top-[1610.27px] w-[107.183px]" data-node-id="2116:453">
+        01
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[94.385px] leading-[1.164] left-[208.59px] not-italic text-[70.117px] text-center text-white top-[1006px] w-[107.183px]" data-node-id="2116:562">
+        01
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[94.385px] leading-[1.164] left-[218.59px] not-italic text-[#dc9721] text-[70.117px] text-center top-[2711px] w-[107.183px]" data-node-id="2116:497">
+        01
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[94.385px] leading-[1.164] left-[615.59px] not-italic text-[#dc9721] text-[70.117px] text-center top-[2711px] w-[107.183px]" data-node-id="2116:509">
+        02
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[94.385px] leading-[1.164] left-[1003.59px] not-italic text-[#dc9721] text-[70.117px] text-center top-[2711px] w-[107.183px]" data-node-id="2116:510">
+        03
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[94.385px] leading-[1.164] left-[497.59px] not-italic text-[#dc9721] text-[70.117px] text-center top-[1610.27px] w-[107.183px]" data-node-id="2116:457">
+        02
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[94.385px] leading-[1.164] left-[579.59px] not-italic text-[70.117px] text-center text-white top-[1005px] w-[107.183px]" data-node-id="2116:563">
+        02
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[94.385px] leading-[1.164] left-[773.59px] not-italic text-[#dc9721] text-[70.117px] text-center top-[1611px] w-[107.183px]" data-node-id="2116:461">
+        03
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[94.385px] leading-[1.164] left-[947.59px] not-italic text-[70.117px] text-center text-white top-[1006px] w-[107.183px]" data-node-id="2116:564">
+        03
+      </p>
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['UTM_Talling:Bold'] h-[94.385px] leading-[1.164] left-[1062.59px] not-italic text-[#dc9721] text-[70.117px] text-center top-[1610.27px] w-[107.183px]" data-node-id="2116:465">
+        04
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[87.8550033569336%] left-[556.82px] not-italic text-[#dc9721] text-[25.162px] top-[1082.42px] w-[292.688px]" data-node-id="2113:440">
+        Specialty portfolio
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[87.8550033569336%] left-[922.21px] not-italic text-[#dc9721] text-[25.162px] top-[1082.42px] w-[292.688px]" data-node-id="2113:443">
+        Local connections
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[77.25%] left-[206px] not-italic text-[51.791px] text-white top-[1395px] w-[582px]" data-node-id="2113:445">
+        Let’s grow together.
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[77.25%] left-[206px] not-italic text-[51.791px] text-white top-[2556px] w-[582px]" data-node-id="2116:491">
+        Let’s get specific.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[201px] text-[14px] text-white top-[1360px] tracking-[1.12px] whitespace-nowrap" data-node-id="2113:446">
+        - PARTNERSHIP MODELS
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[201px] text-[14px] text-white top-[2521px] tracking-[1.12px] whitespace-nowrap" data-node-id="2116:492">
+        - INFORMATION FOR BUYERS
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[77.25%] left-[206px] not-italic text-[#4d351b] text-[51.791px] top-[2009px] w-[669px]" data-node-id="2116:468">
+        From growing communities to market partners.
+      </p>
+      <p className="[word-break:break-word] absolute font-['UVN_Nhat_Ky:Bold'] leading-[77.25%] left-[206px] not-italic text-[#4d351b] text-[51.791px] top-[3089px] w-[392px]" data-node-id="2116:512">
+        Request a business quote.
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[201px] text-[#4d351b] text-[14px] top-[1983px] tracking-[1.12px] whitespace-nowrap" data-node-id="2116:469">
+        - SUPPLY CHAIN CONNECTIONS
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Regular'] font-normal leading-[normal] left-[201px] text-[#4d351b] text-[14px] top-[3063px] tracking-[1.12px] whitespace-nowrap" data-node-id="2116:513">
+        -START A CONVERSATION
+      </p>
+      <div className="absolute bg-[#271d1d] h-[73px] left-[884px] top-[1997px] w-[377px]" data-node-id="2116:473" />
+      <div className="absolute bg-[#271d1d] h-[73px] left-[884px] top-[2104px] w-[377px]" data-node-id="2116:475" />
+      <div className="absolute bg-[#271d1d] h-[73px] left-[884px] top-[2215px] w-[377px]" data-node-id="2116:477" />
+      <div className="absolute bg-[#271d1d] h-[73px] left-[884px] top-[2326px] w-[377px]" data-node-id="2116:479" />
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[905px] text-[14px] text-white top-[2025px] tracking-[1.12px] whitespace-nowrap" data-node-id="2116:474">{`01 - Growing regions & farmers`}</p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[905px] text-[14px] text-white top-[2132px] tracking-[1.12px] whitespace-nowrap" data-node-id="2116:476">{`02 - Cooperatives & local partners `}</p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[899px] text-[14px] text-white top-[2243px] tracking-[1.12px] whitespace-nowrap" data-node-id="2116:478">{`03 - Bao Minh & Agricultural experts`}</p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[905px] text-[14px] text-white top-[2351px] tracking-[1.12px] whitespace-nowrap" data-node-id="2116:480">{`04 - Buyers, distributors & retailers`}</p>
+      <CodeConnectSnippet data-node-id="2116:483" data-name="Arrow down">
+        {/* Simple Design System component */}
+        <ArrowDown />
+      </CodeConnectSnippet>
+      <CodeConnectSnippet data-node-id="2116:485" data-name="Arrow down">
+        {/* Simple Design System component */}
+        <ArrowDown />
+      </CodeConnectSnippet>
+      <CodeConnectSnippet data-node-id="2116:487" data-name="Arrow down">
+        {/* Simple Design System component */}
+        <ArrowDown />
+      </CodeConnectSnippet>
+      <div className="absolute bg-[#ded6c7] border border-[rgba(0,0,0,0.22)] border-solid h-[555px] left-[761px] top-[3067px] w-[531px]" data-node-id="2116:517" />
+      <div className="absolute bg-white border border-[rgba(0,0,0,0.36)] border-solid h-[42px] left-[796px] top-[3145px] w-[227px]" data-node-id="2116:518" />
+      <div className="absolute bg-white border border-[rgba(0,0,0,0.36)] border-solid h-[42px] left-[796px] top-[3222.35px] w-[227px]" data-node-id="2116:523" />
+      <div className="absolute bg-white border border-[rgba(0,0,0,0.36)] border-solid h-[42px] left-[796px] top-[3294.35px] w-[227px]" data-node-id="2116:527" />
+      <div className="absolute bg-white border border-[rgba(0,0,0,0.36)] border-solid h-[42px] left-[796px] top-[3366.35px] w-[227px]" data-node-id="2116:531" />
+      <div className="absolute bg-white border border-[rgba(0,0,0,0.36)] border-solid h-[115px] left-[796px] top-[3438px] w-[469px]" data-node-id="2116:536" />
+      <div className="absolute bg-white border border-[rgba(0,0,0,0.36)] border-solid h-[42px] left-[1038px] top-[3294.35px] w-[227px]" data-node-id="2116:529" />
+      <div className="absolute bg-white border border-[rgba(0,0,0,0.36)] border-solid h-[42px] left-[1038px] top-[3366.35px] w-[227px]" data-node-id="2116:532" />
+      <div className="absolute bg-white border border-[rgba(0,0,0,0.36)] border-solid h-[42px] left-[1036px] top-[3222.35px] w-[227px]" data-node-id="2116:525" />
+      <div className="absolute bg-white border border-[rgba(0,0,0,0.36)] border-solid h-[42px] left-[1035px] top-[3145px] w-[230px]" data-node-id="2116:519" />
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[796px] text-[#4d351b] text-[9px] top-[3130px] tracking-[0.72px] w-[200px]" data-node-id="2116:520">
+        COMPANY NAME *
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[796px] text-[#4d351b] text-[9px] top-[3207px] tracking-[0.72px] w-[200px]" data-node-id="2116:524">
+        BUSINESS EMAIL *
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[795px] text-[#4d351b] text-[9px] top-[3279px] tracking-[0.72px] w-[200px]" data-node-id="2116:528">
+        BUSINESS TYPE *
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[795px] text-[#4d351b] text-[9px] top-[3351px] tracking-[0.72px] w-[200px]" data-node-id="2116:533">
+        ESTIMATED QUANTITY
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[795px] text-[#4d351b] text-[9px] top-[3423px] tracking-[0.72px] w-[200px]" data-node-id="2116:535">
+        MESSAGES/ REQUIREMENT
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[1038px] text-[#4d351b] text-[9px] top-[3279px] tracking-[0.72px] w-[200px]" data-node-id="2116:530">
+        INTERESTED PRODUCT *
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[1038px] text-[#4d351b] text-[9px] top-[3349px] tracking-[0.72px] w-[200px]" data-node-id="2116:534">
+        PACKAGING PREFERENCE
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[1036px] text-[#4d351b] text-[9px] top-[3207px] tracking-[0.72px] w-[200px]" data-node-id="2116:526">
+        COUNTRY / MARKET *
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[1039px] text-[#4d351b] text-[9px] top-[3130px] tracking-[0.72px] w-[200px]" data-node-id="2116:522">
+        CONTACT PERSON *
+      </p>
+      <div className="absolute bg-[#677032] h-[26px] left-[796px] top-[3577px] w-[467px]" data-node-id="2116:537" />
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Unbounded:ExtraBold'] font-extrabold leading-[normal] left-[1036px] text-[9px] text-center text-white top-[3584px] tracking-[0.72px] w-[200px]" data-node-id="2116:538">
+        SUBMIT INQUIRY
+      </p>
+      <CodeConnectSnippet data-node-id="2116:560" data-name="Arrow up-right">
+        {/* Simple Design System component */}
+        <ArrowUpRight variantSize="48" size="48" />
+      </CodeConnectSnippet>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[21.429px] left-[820px] text-[#4d351b] text-[11.33px] text-justify top-[3155px] tracking-[0.9064px] w-[149px]" data-node-id="2116:565">
+        Your company
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[21.429px] left-[1051px] text-[#4d351b] text-[11.33px] text-justify top-[3155px] tracking-[0.9064px] w-[149px]" data-node-id="2116:567">
+        Full name
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[21.429px] left-[820px] text-[#4d351b] text-[11.33px] text-justify top-[3232px] tracking-[0.9064px] w-[185px]" data-node-id="2116:566">
+        name@company.com
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[21.429px] left-[820px] text-[#4d351b] text-[11.33px] text-justify top-[3305px] tracking-[0.9064px] w-[185px]" data-node-id="2116:569">
+        Importer
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[11px] left-[820px] text-[#4d351b] text-[9.091px] top-[3378px] tracking-[0.7273px] w-[185px]" data-node-id="2116:581">
+        e.g. 1X20ft container/monthly volume
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[11px] left-[1054px] text-[#4d351b] text-[9.091px] top-[3381px] tracking-[0.7273px] w-[201px]" data-node-id="2116:582">
+        e.g. 5kg retail bags, private label
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[11px] left-[820px] text-[#4d351b] text-[9.091px] top-[3457px] tracking-[0.7273px] w-[410px]" data-node-id="2116:584">
+        Tell us about your market, specifications and requirements......
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[21.429px] left-[1049px] text-[#4d351b] text-[11.33px] text-justify top-[3305px] tracking-[0.9064px] w-[185px]" data-node-id="2116:570">
+        ST25 Ruộng Rươi
+      </p>
+      <p className="[word-break:break-word] absolute font-['Unbounded:Light'] font-light leading-[21.429px] left-[1049px] text-[#4d351b] text-[11.33px] text-justify top-[3232px] tracking-[0.9064px] w-[185px]" data-node-id="2116:568">
+        Country
+      </p>
+      <CodeConnectSnippet data-node-id="2116:577" data-name="arrow_drop_down">
+        {/* Material 3 Design Kit component */}
+        <ArrowDropDown />
+      </CodeConnectSnippet>
+      <CodeConnectSnippet data-node-id="2116:579" data-name="arrow_drop_down">
+        {/* Material 3 Design Kit component */}
+        <ArrowDropDown />
+      </CodeConnectSnippet>
+      <div className="absolute contents left-0 top-[3667px]" data-node-id="2122:905">
+        <div className="absolute bg-white h-[467px] left-0 top-[3676px] w-[1440px]" data-node-id="2122:906" />
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[0] left-[224px] text-[#271d1d] text-[14px] top-[3806px] tracking-[1.12px] w-[371px]" data-node-id="2122:907">
+          <span className="leading-[normal]">{`Address: `}</span>
+          <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">{`123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam `}</span>
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[0] left-[224px] text-[#271d1d] text-[14px] top-[3871px] tracking-[1.12px] w-[371px]" data-node-id="2122:908">
+          <span className="leading-[normal]">{`Điện thoại: `}</span>
+          <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">0906325885</span>
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[652px] text-[#271d1d] text-[14px] top-[3798px] tracking-[1.12px] w-[371px]" data-node-id="2122:909">
+          Privacy Policy
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[868px] text-[#271d1d] text-[14px] top-[3798px] tracking-[1.12px] w-[371px]" data-node-id="2122:910">
+          Shopping Guide
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[652px] text-[#271d1d] text-[14px] top-[3827px] tracking-[1.12px] w-[371px]" data-node-id="2122:911">
+          Shipping Policy
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[868px] text-[#271d1d] text-[14px] top-[3827px] tracking-[1.12px] w-[371px]" data-node-id="2122:912">
+          Paymet Guide
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[652px] text-[#271d1d] text-[14px] top-[3856px] tracking-[1.12px] w-[203px]" data-node-id="2122:913">{`Return & Exchage Policy`}</p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[868px] text-[#271d1d] text-[14px] top-[3856px] tracking-[1.12px] w-[371px]" data-node-id="2122:914">
+          Delivery Guide
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold h-[22px] leading-[normal] left-[652px] text-[#271d1d] text-[14px] top-[3901px] tracking-[1.12px] w-[371px]" data-node-id="2122:915">
+          Terms of Use
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[normal] left-[868px] text-[#271d1d] text-[14px] top-[3885px] tracking-[1.12px] w-[371px]" data-node-id="2122:916">
+          Terms of Service
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[0] left-[224px] text-[#271d1d] text-[14px] top-[3917px] tracking-[1.12px] w-[371px]" data-node-id="2122:917">
+          <span className="leading-[normal]">{`CSKH: `}</span>
+          <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">1900558863</span>
+        </p>
+        <p className="[word-break:break-word] absolute font-['Unbounded:SemiBold'] font-semibold leading-[0] left-[224px] text-[#271d1d] text-[14px] top-[3963px] tracking-[1.12px] w-[371px]" data-node-id="2122:918">
+          <span className="leading-[normal]">{`Email: `}</span>
+          <span className="font-['Unbounded:Regular'] font-normal leading-[normal]">bm@gaobaominh.vn</span>
+        </p>
+        <p className="[word-break:break-word] absolute font-['UTM_Talling:Regular'] leading-[normal] left-[679px] not-italic text-[#4d351b] text-[24.36px] top-[3756px] tracking-[1.9488px] whitespace-nowrap" data-node-id="2122:919">
+          POLICIES
+        </p>
+        <p className="[word-break:break-word] absolute font-['UTM_Talling:Regular'] leading-[normal] left-[895px] not-italic text-[#4d351b] text-[24.36px] top-[3756px] tracking-[1.9488px] whitespace-nowrap" data-node-id="2122:920">
+          Customer Guide
+        </p>
+        <p className="[word-break:break-word] absolute font-['UTM_Talling:Regular'] leading-[normal] left-[1083px] not-italic text-[#4d351b] text-[24.36px] top-[3756px] tracking-[1.9488px] whitespace-nowrap" data-node-id="2122:921">
+          CERTIFICATION
+        </p>
+        <div className="absolute left-[979px] size-[240px] top-[3730px]" data-node-id="2122:922" data-name="Fanpage BM (1) 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFanpageBm11} />
+        </div>
+        <div className="absolute left-[1142px] size-[172px] top-[3746px]" data-node-id="2122:923" data-name="Fanpage BM (2) 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFanpageBm21} />
+        </div>
+        <div className="absolute h-[156px] left-[206px] top-[3667px] w-[317px]" data-node-id="2122:924" data-name="Artboard 15 3">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgArtboard152} />
+        </div>
+        <CodeConnectSnippet data-node-id="2122:925" data-name="location_on">
+          {/* Material 3 Design Kit component */}
+          <LocationOn />
+        </CodeConnectSnippet>
+        <CodeConnectSnippet data-node-id="2122:926" data-name="Phone call">
+          {/* Simple Design System component */}
+          <PhoneCall />
+        </CodeConnectSnippet>
+        <CodeConnectSnippet data-node-id="2122:927" data-name="Phone call">
+          {/* Simple Design System component */}
+          <PhoneCall />
+        </CodeConnectSnippet>
+        <CodeConnectSnippet data-node-id="2122:928" data-name="mark_email_unread">
+          {/* Material 3 Design Kit component */}
+          <MarkEmailUnread />
+        </CodeConnectSnippet>
+        <div className="absolute left-[174px] size-[112px] top-[3964px]" data-node-id="2122:929" data-name="10 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img101} />
+        </div>
+        <div className="absolute left-[318px] size-[87px] top-[3978px]" data-node-id="2122:930" data-name="13 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img131} />
+        </div>
+        <div className="absolute left-[405px] size-[66px] top-[3989px]" data-node-id="2122:931" data-name="14 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img141} />
+        </div>
+        <div className="absolute left-[466px] size-[88px] top-[3980px]" data-node-id="2122:932" data-name="12 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img121} />
+        </div>
+        <CodeConnectSnippet data-node-id="2122:933" data-name="XR/Building Blocks/Surface high/Icon button toggleable">
+          {/* Material 3 Design Kit component */}
+          <XRBuildingBlocksSurfaceHighIconButtonToggleable booleanShowFocusIndicator={false} showFocusIndicator={false} instanceSwapIconSelected="2052:212" iconSelected="2052:212" instanceSwapIcon="2052:210" icon="2052:210" variantSelected="False" selected="False" variantState="Enabled" state="Enabled">
+            <Icon />
+            <Icon />
+          </XRBuildingBlocksSurfaceHighIconButtonToggleable>
+        </CodeConnectSnippet>
+        <CodeConnectSnippet data-node-id="2122:934" data-name="XR/Building Blocks/Surface high/Icon button toggleable">
+          {/* Material 3 Design Kit component */}
+          <XRBuildingBlocksSurfaceHighIconButtonToggleable booleanShowFocusIndicator={false} showFocusIndicator={false} instanceSwapIconSelected="2052:212" iconSelected="2052:212" instanceSwapIcon="2052:210" icon="2052:210" variantSelected="False" selected="False" variantState="Enabled" state="Enabled">
+            <Icon />
+            <Icon />
+          </XRBuildingBlocksSurfaceHighIconButtonToggleable>
+        </CodeConnectSnippet>
+        <CodeConnectSnippet data-node-id="2122:935" data-name="XR/Building Blocks/Surface high/Icon button toggleable">
+          {/* Material 3 Design Kit component */}
+          <XRBuildingBlocksSurfaceHighIconButtonToggleable booleanShowFocusIndicator={false} showFocusIndicator={false} instanceSwapIconSelected="2052:212" iconSelected="2052:212" instanceSwapIcon="2052:210" icon="2052:210" variantSelected="False" selected="False" variantState="Enabled" state="Enabled">
+            <Icon />
+            <Icon />
+          </XRBuildingBlocksSurfaceHighIconButtonToggleable>
+        </CodeConnectSnippet>
+      </div>
+    </div>
+  );
+}

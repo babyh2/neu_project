@@ -34,4 +34,12 @@ next.config.ts giữ cacheComponents=true, partialPrefetching=true và @tailwind
 
 ## Giai đoạn Product (2026-11-07)
 
-Home và Product passing theo QA cấu trúc với placeholder. `/products` trả 200; route detail và các trang chưa triển khai trả 404. Product dùng `src/content/product.ts`, `site.ts`, `registry-types.ts` và các components trong `src/components/product/`; Header/MobileNavigation dùng shared navigation, Home re-export ID để tương thích. Product không dùng Footer theo frame. [Product acceptance](evidence/product-acceptance.md) ghi giới hạn visual/font/URL. Xem ADR004 và [Product contracts](product-implementation.md).
+Home và Product passing theo QA cấu trúc với placeholder. `/products` trả 200; route detail và các trang chưa triển khai trả 404. Product dùng `src/content/product.ts`, `site.ts`, `registry-types.ts` và các components trong `src/components/product/`; Header/MobileNavigation dùng shared navigation, Home re-export ID để tương thích. Product hiện chưa render Footer; yêu cầu mới PRODUCT-05 sẽ dùng chung Footer/Home theo ADR005. [Product acceptance](evidence/product-acceptance.md) ghi giới hạn visual/font/URL. Xem ADR004 và [Product contracts](product-implementation.md).
+
+## Đích mở rộng được duyệt — chưa code
+
+PRODUCT-05 chuyển footer data sang site.ts, Home giữ alias; Footer dùng nguồn chung, page Product lắp sau main. ORIGINS-01..04 thêm route `/rice-origins`, typed content và components/rice-origins, CSS scoped; không chuyển shell vào root layout gây duplicate chrome. Hiện route này chưa tồn tại; Header/logo/nav giữ nguyên, bản đồ tĩnh không SDK/API. [Contract mới](rice-origins-implementation.md) sở hữu interfaces và [plan](plans/active/footer-origins.md) sở hữu thứ tự file.
+
+## Ba trang cuối — đích được duyệt, chưa code
+
+Route App Router `/partners`, `/insights`, `/contact` + typed content/component folder riêng theo [contracts](remaining-pages-implementation.md). Shared Header/Footer/site data và primitives giữ nguyên; không root-shell refactor, không alias singular route. InquiryForm client island chỉ validation/demo in-memory; Contact native fields không submit theo metadata hiện có. Không API/ServerAction/storage/email, insight listing không CMS/detail. UI gate -00 phải xác minh Figma trước, style scoped không tác động trang trước.

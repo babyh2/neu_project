@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-11-07T00:39:41.416Z",
+  "baseline": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+  "snapshot": "6c053670f0f55e211db41f3eaa8320d2c9f872e2b18755df5d601f11c0cd2e4e",
+  "head": "6cbb740a7e9d7da2cfeece3af74495344179c30a",
+  "index_before": "2696c121637147b3ced09a758aafddd7c55571affe9c4ef8a62e1c98bfe1eb1f",
+  "index_after": "1e927aa03263fefa6f74904f0b15cd0430be6e40ff20bf9be140bdc8a9c1e8d1",
+  "index_bytes_match": false,
+  "index_staged_entries_equal_original_HEAD": true,
+  "staged_diff_empty": true,
+  "index_note": "Raw index bytes changed after Git status refreshed cache metadata for restored files. All staged blob IDs/modes still equal the original HEAD and staged diff is empty. No stage/reset/index restoration performed.",
+  "changed_existing": [
+    "scripts/check.mjs",
+    "src/content/assets.ts",
+    "tests/next-server.test.mjs"
+  ],
+  "added": [
+    "src/app/rice-origins/page.tsx",
+    "src/components/rice-origins/origins.css",
+    "src/components/rice-origins/OriginsHero.tsx",
+    "src/components/rice-origins/RiceOriginsPage.tsx",
+    "src/content/rice-origins.ts",
+    "tests/rice-origins-contracts.test.mjs"
+  ],
+  "unchanged_existing_files": 134,
+  "old_asset_values_preserved": [
+    "brandLogo",
+    "paperTexture",
+    "heroComposite",
+    "storyField",
+    "productSt25",
+    "productSengCu",
+    "productHeroArtwork",
+    "collectionQueen",
+    "collectionLuxury",
+    "collectionHighQuality",
+    "collectionAroma",
+    "collectionOcop",
+    "productCollection",
+    "originsField",
+    "storyHeritage",
+    "storySt25",
+    "storyDongPhu",
+    "certification1",
+    "certification2",
+    "fontHeading",
+    "fontNavigation",
+    "fontBody"
+  ],
+  "links_unchanged": true
+}

@@ -54,7 +54,7 @@
         "Tokens ước lượng ghi rõ; CSS hero/container co được, không overflow tại 1440 và 390; browser screenshot và keyboard check được lưu."
       ],
       "depends_on": ["HARNESS-01"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": [
         "npm run check",
         "Browser 1440/390",
@@ -66,6 +66,12 @@
           "checked_at": "2026-11-06T12:07:00Z",
           "snapshot": "1328c6eef34f5bfb90e94d15d4ebf56227d09b3f7b4b4c39f3249f564222fca2",
           "result": "Production browser at 1440/390, keyboard menu, registry true/null/error fixture restored, and full check passed; imagery/font pending."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -80,7 +86,7 @@
         "Mobile stack dễ đọc, ảnh placeholder không nhảy bố cục; xem browser 1440/390, không overflow."
       ],
       "depends_on": ["HOME-01"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": ["npm run check", "Browser 1440/390; đối chiếu design/home.md"],
       "evidence": [
         {
@@ -88,6 +94,12 @@
           "checked_at": "2026-11-06T12:10:14Z",
           "snapshot": "fb2fb69adbaaacd3da19d59be201883a932ec3eedf35b29bec8308eb307c4b93",
           "result": "Production Chromium 1440/390 confirmed stats, Story content and responsive stack; full check passed with media/font placeholders."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -102,7 +114,7 @@
         "Có bằng chứng browser desktop/mobile; tên dài không tràn, placeholder giữ tỷ lệ, link null/true đúng contract."
       ],
       "depends_on": ["HOME-02"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": ["npm run check", "Browser 1440/390; test card link states"],
       "evidence": [
         {
@@ -110,6 +122,12 @@
           "checked_at": "2026-11-06T12:21:22Z",
           "snapshot": "a5a82a76dfe73066d662094fce65a5423b0002f200717d9d2f0ed88260a74d87",
           "result": "Production Chromium 1440/390 screenshots and DOM, nullable/fixture/error behavior, full check; owner media and final fonts pending."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -124,7 +142,7 @@
         "Không thêm Connected by care hay Rice Identity Card; browser 1440/390 xác minh stack và placeholder."
       ],
       "depends_on": ["HOME-03"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": ["npm run check", "Browser 1440/390"],
       "evidence": [
         {
@@ -138,6 +156,12 @@
           "checked_at": "2026-11-06T12:32:14Z",
           "snapshot": "79b68a1531c2ae97d63c0a1e68c84a3db45216182f13a6fa39360febca51f8cd",
           "result": "Production Chromium matrix, responsive screenshots, keyboard, contrast, registry fixture/error and full check passed for placeholder Home; owner media and release content pending."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -153,7 +177,7 @@
         "Desktop/mobile và keyboard được xem; footer không đè cột hoặc cắt nội dung."
       ],
       "depends_on": ["HOME-04"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": ["npm run check", "Browser 1440/390; kiểm tra footer links"],
       "evidence": [
         {
@@ -167,6 +191,18 @@
           "checked_at": "2026-11-06T12:32:14Z",
           "snapshot": "79b68a1531c2ae97d63c0a1e68c84a3db45216182f13a6fa39360febca51f8cd",
           "result": "Production Chromium matrix, responsive screenshots, keyboard, contrast, registry fixture/error and full check passed for placeholder Home; owner media and release content pending."
+        },
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-06T23:53:22.128Z",
+          "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+          "result": "Reverified HOME-05 on UI snapshot 5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87 after shared footer/data change and ADR005 supersession. Relevant DOM/header/main/sections, five-width responsive/shared footer, keyboard/fixtures and full check passed on that snapshot; historical evidence retained. Subsequent unrelated new docs do not invalidate this UI evidence."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -183,7 +219,7 @@
         "Full check đạt; feature evidence ánh xạ tiêu chí; PROGRESS bàn giao tài nguyên thiếu và trạng thái chưa phát hành trung thực."
       ],
       "depends_on": ["HOME-05"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": [
         "npm run check",
         "Browser matrix và report theo docs/testing.md",
@@ -195,6 +231,18 @@
           "checked_at": "2026-11-06T12:32:14Z",
           "snapshot": "79b68a1531c2ae97d63c0a1e68c84a3db45216182f13a6fa39360febca51f8cd",
           "result": "Production Chromium matrix, responsive screenshots, keyboard, contrast, registry fixture/error and full check passed for placeholder Home; owner media and release content pending."
+        },
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-06T23:53:22.128Z",
+          "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+          "result": "Reverified HOME-06 on UI snapshot 5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87 after shared footer/data change and ADR005 supersession. Relevant DOM/header/main/sections, five-width responsive/shared footer, keyboard/fixtures and full check passed on that snapshot; historical evidence retained. Subsequent unrelated new docs do not invalidate this UI evidence."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -211,7 +259,7 @@
         "Full check đạt và audit bàn giao tìm được mục tiêu/lệnh/file đầu/criteria/việc tiếp theo; Product UI chưa báo xong."
       ],
       "depends_on": ["HARNESS-01", "HOME-06"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": ["npm run check", "Preservation hashes", "Đọc product-harness audit"],
       "evidence": [
         {
@@ -231,6 +279,12 @@
           "checked_at": "2026-11-06T17:36:53.579Z",
           "snapshot": "c46157ac5d1e55a55ba9f73f72d35eb6e5f5cf02e8aea8db789497157a890c98",
           "result": "Repository entry points identify Product design/contracts, first file-level step, checks and three context-bounded sessions; current-agent audit, no Product browser QA claim."
+        },
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-06T23:53:22.128Z",
+          "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+          "result": "Reverified HARNESS-02 on UI snapshot 5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87 after shared footer/data change and ADR005 supersession. Relevant DOM/header/main/sections, five-width responsive/shared footer, keyboard/fixtures and full check passed on that snapshot; historical evidence retained. Subsequent unrelated new docs do not invalidate this UI evidence."
         }
       ],
       "blocker": null
@@ -242,12 +296,12 @@
       "acceptance_criteria": [
         "GET /products trả200 với metadata Product, một H1 đúng Discover the character of Vietnamese rice., eyebrow/description và hero placeholder; chưa render section rỗng.",
         "Shared registry IDs/navigation được tách khỏi home.ts với compatibility; Header/mobile nhận current page mặc định Home, aria-current Product kể cả href null.",
-        "IDs ảnh/collection/order có typed references và src/href null; không đổi asset/link values cũ, products.href vẫn null; không Footer/backend/cart/filter.",
+        "IDs ảnh/collection/order có typed references và src/href null; không đổi asset/link values cũ, products.href vẫn null; footer chung theo ADR005/PRODUCT-05; không backend/cart/filter.",
         "Smoke Product200/Home200 và missing/private404, lint/types/build/tests đạt; browser 1440/390, keyboard và fixture null/true/error đã lưu evidence và khôi phục registry.",
         "Home 1440/390/text/menu không đổi sau shared refactor; CSS không bleed, chưa gọi placeholder/font fallback là pixel match."
       ],
       "depends_on": ["HARNESS-02", "HOME-06"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": [
         "npm run check",
         "Browser Product/Home 1440/390",
@@ -259,6 +313,18 @@
           "checked_at": "2026-11-06T18:15:56.157Z",
           "snapshot": "ec5a70f2b77d611ab00beead91ea91f187e90803de4766a6dea666c4f6ebb265",
           "result": "Full check passed; Chrome Product/Home 1440/390, keyboard menu/current page, fixture true/null/error and Home header/menu regression verified. Registry restored byte-for-byte."
+        },
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-06T23:53:22.128Z",
+          "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+          "result": "Reverified PRODUCT-01 on UI snapshot 5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87 after shared footer/data change and ADR005 supersession. Relevant DOM/header/main/sections, five-width responsive/shared footer, keyboard/fixtures and full check passed on that snapshot; historical evidence retained. Subsequent unrelated new docs do not invalidate this UI evidence."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -273,7 +339,7 @@
         "Mobile đọc title→ảnh→rows, không overflow/cắttext; ảnhnull/error giữ wrapper và alt, browser 1440/390 + full check có evidence."
       ],
       "depends_on": ["PRODUCT-01"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": ["npm run check", "Browser 1440/390, DOM order, exact profile data"],
       "evidence": [
         {
@@ -281,6 +347,18 @@
           "checked_at": "2026-11-06T18:21:09Z",
           "snapshot": "9cb8f36e27dfd6f6744f1a7dff051364db110ba6510028bea3697778056e652d",
           "result": "RiceProfile implementation and full check pass; Chrome 1440/390 layout, copy/DOM order, image true/null/error fixture and registry restore verified at 2026-11-06T18:27:13Z."
+        },
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-06T23:53:22.128Z",
+          "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+          "result": "Reverified PRODUCT-02 on UI snapshot 5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87 after shared footer/data change and ADR005 supersession. Relevant DOM/header/main/sections, five-width responsive/shared footer, keyboard/fixtures and full check passed on that snapshot; historical evidence retained. Subsequent unrelated new docs do not invalidate this UI evidence."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -290,12 +368,12 @@
       "kind": "product",
       "behavior": "Năm collection cards và CTA cấu hình được, bố cục desktop 3+2 giữa.",
       "acceptance_criteria": [
-        "Nền nâu, BAO MINH giữa/dividers, đúng 5 titles theo spec; desktop 3+2 căn giữa, mobile1 cột, không thêmFooter.",
+        "Nền nâu, BAO MINH giữa/dividers, đúng 5 titles theo spec; desktop 3+2 căn giữa, mobile1 cột, footer chung theo ADR005/PRODUCT-05.",
         "Mỗi card có imageId/orderLinkId riêng và ORDER NOW null/disabled rõ; link thật chỉ qua fixture, không nested anchors/checkout/URL đoán.",
         "Browser 1440/768/390 kiểm tra hàng cuối, title dài, 5 CTA states/keyboard và fixture image error/null/true; full check/evidence đạt và registry được restore."
       ],
       "depends_on": ["PRODUCT-02"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": [
         "npm run check",
         "Browser grid 1440/768/390",
@@ -307,6 +385,18 @@
           "checked_at": "2026-11-06T18:32:50Z",
           "snapshot": "7e4d22fe834e11ebb9753c776b5028fb0f2e31c90382dd2c2783281116d17c55",
           "result": "Five collections, full check, Chrome 1440/768/390 grid, CTA and image fixture states, registry restore and Home regression passed for placeholders."
+        },
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-06T23:53:22.128Z",
+          "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+          "result": "Reverified PRODUCT-03 on UI snapshot 5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87 after shared footer/data change and ADR005 supersession. Relevant DOM/header/main/sections, five-width responsive/shared footer, keyboard/fixtures and full check passed on that snapshot; historical evidence retained. Subsequent unrelated new docs do not invalidate this UI evidence."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -316,14 +406,14 @@
       "kind": "product",
       "behavior": "Product tích hợp được QA cấu trúc/responsive/a11y và regression Home trước bàn giao.",
       "acceptance_criteria": [
-        "Đủ header/hero/ST25/Séng Cù/collections theo frame, không footer/filter/cart; report1440 đối chiếu Figma và ghi sai khác do placeholder/font.",
+        "Đủ header/hero/ST25/Séng Cù/collections theo frame, footer chung theo ADR005/PRODUCT-05, không filter/cart; report1440 đối chiếu Figma và ghi sai khác do placeholder/font.",
         "Product browser 1440/1024/768/390/320 không overflow/text đè/CTA cắt, screenshots bền; một H1, headings/alt/focus/menu/Escape/aria/contrast theo testing.md.",
         "Fixtures src/href true/null/error hoạt động, registry restore; Product200/Home200 và private/unimplemented404; không request ngoài chưa được duyệt.",
         "Regression Home 1440/390 và keyboard/text/section count được ghi; invalidation/reverification Home liên quan có bằng chứng nếu shared code thay đổi.",
         "Full check đạt, evidence ánh xạ PRODUCT-01..04, PROGRESS và danh sách tài nguyên thiếu rõ; không claim production-ready hay pixel-perfect."
       ],
       "depends_on": ["PRODUCT-03"],
-      "status": "passing",
+      "status": "needs_verification",
       "verification": [
         "npm run check",
         "Product browser5 viewport + Home regression",
@@ -335,8 +425,922 @@
           "checked_at": "2026-11-06T18:44:27Z",
           "snapshot": "db7590c2307081b09e2fd40c148e74fdf7f39e20175a17060f9b0d12c9c28dd4",
           "result": "Production Chromium five viewports, Product structure/accessibility, local registry true/null/error with exact restore, route matrix, Home 1440/390 regression and full check passed for placeholders."
+        },
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-06T23:53:22.128Z",
+          "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+          "result": "Reverified PRODUCT-04 on UI snapshot 5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87 after shared footer/data change and ADR005 supersession. Relevant DOM/header/main/sections, five-width responsive/shared footer, keyboard/fixtures and full check passed on that snapshot; historical evidence retained. Subsequent unrelated new docs do not invalidate this UI evidence."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
         }
       ],
+      "blocker": null
+    },
+    {
+      "id": "HARNESS-03",
+      "kind": "foundation",
+      "behavior": "Yêu cầu Product dùng footer chung như Home có contract, scope override và kế hoạch kiểm chứng không sửa UI.",
+      "acceptance_criteria": [
+        "ADR005 ghi yêu cầu mới thay no-footer; reference Product mới có footer, giữ evidence/reference cũ và QA theo snapshot cũ.",
+        "PRODUCT-05 có file-level plan, nullable/shared data contract và prompt; README/AGENTS/PROGRESS dẫn đúng bước đầu.",
+        "Src/public/config/dependencies và staged content giữ nguyên; baseline/full check và preservation/audit có snapshot/time thật."
+      ],
+      "depends_on": ["HARNESS-02", "PRODUCT-04", "HOME-06"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Preservation hashes và handoff audit"],
+      "evidence": [
+        {
+          "path": "docs/evidence/expansion-harness-check.json",
+          "checked_at": "2026-11-06T23:26:43.528Z",
+          "snapshot": "0f78ec2bfe0bb870e5e1e7c022957276e4402301d8e5ff8b2207d507a6301dce",
+          "result": "Full eleven-step check passed; schema/negative tests and existing Home/Product production smoke passed. No new UI implementation."
+        },
+        {
+          "path": "docs/evidence/expansion-harness-preservation.json",
+          "checked_at": "2026-11-06T23:27:13.108Z",
+          "snapshot": "0f78ec2bfe0bb870e5e1e7c022957276e4402301d8e5ff8b2207d507a6301dce",
+          "result": "Protected file hashes, original feature records, HEAD and staged content preserved."
+        },
+        {
+          "path": "docs/evidence/expansion-harness-audit.md",
+          "checked_at": "2026-11-06T23:27:13.108Z",
+          "snapshot": "0f78ec2bfe0bb870e5e1e7c022957276e4402301d8e5ff8b2207d507a6301dce",
+          "result": "Repository-only handoff audit locates scope, Figma references/contracts, first file-level action, checks and sequential session prompts; implementation remains not_started."
+        },
+        {
+          "path": "docs/evidence/harness-03-reaudit.md",
+          "checked_at": "2026-11-06T23:31:23.413Z",
+          "snapshot": "0f78ec2bfe0bb870e5e1e7c022957276e4402301d8e5ff8b2207d507a6301dce",
+          "result": "Audit-only rerun: pinned doctor and full check 11/11 passed on the existing harness snapshot; scope/contracts/prompt and preservation rechecked. No UI/browser acceptance claim or implementation started."
+        },
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-06T23:53:22.128Z",
+          "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+          "result": "Reverified HARNESS-03 on UI snapshot 5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87 after shared footer/data change and ADR005 supersession. Relevant DOM/header/main/sections, five-width responsive/shared footer, keyboard/fixtures and full check passed on that snapshot; historical evidence retained. Subsequent unrelated new docs do not invalidate this UI evidence."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HARNESS-04",
+      "kind": "foundation",
+      "behavior": "Rice Origins có spec Figma, contracts, feature dependencies và prompt đủ để phiên mới triển khai tuần tự.",
+      "acceptance_criteria": [
+        "Đúng frame2004:62, có PNG/XML và copy ba vùng/ba factors, phân biệt quan sát với giả định mobile/map tĩnh/assets pending.",
+        "ORIGINS IDs được validator chấp nhận; negative tests dependency/cycle/single-active/evidence/status vẫn đạt.",
+        "Plan tới cấp file, 5 implementation prompts và 2 harness prompts có dependency/stop/evidence gates; audit tìm được việc tiếp theo chỉ từ repo.",
+        "Full check/preservation đạt; không tạo UI Rice Origins hoặc đổi registry/links/.agent; product tasks còn not_started."
+      ],
+      "depends_on": ["HARNESS-03"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Schema negative tests", "Preservation và handoff audit"],
+      "evidence": [
+        {
+          "path": "docs/evidence/expansion-harness-check.json",
+          "checked_at": "2026-11-06T23:26:43.528Z",
+          "snapshot": "0f78ec2bfe0bb870e5e1e7c022957276e4402301d8e5ff8b2207d507a6301dce",
+          "result": "Full eleven-step check passed; schema/negative tests and existing Home/Product production smoke passed. No new UI implementation."
+        },
+        {
+          "path": "docs/evidence/expansion-harness-preservation.json",
+          "checked_at": "2026-11-06T23:27:13.108Z",
+          "snapshot": "0f78ec2bfe0bb870e5e1e7c022957276e4402301d8e5ff8b2207d507a6301dce",
+          "result": "Protected file hashes, original feature records, HEAD and staged content preserved."
+        },
+        {
+          "path": "docs/evidence/expansion-harness-audit.md",
+          "checked_at": "2026-11-06T23:27:13.108Z",
+          "snapshot": "0f78ec2bfe0bb870e5e1e7c022957276e4402301d8e5ff8b2207d507a6301dce",
+          "result": "Repository-only handoff audit locates scope, Figma references/contracts, first file-level action, checks and sequential session prompts; implementation remains not_started."
+        },
+        {
+          "path": "docs/evidence/harness-04-reaudit.md",
+          "checked_at": "2026-11-06T23:34:05.722Z",
+          "snapshot": "0f78ec2bfe0bb870e5e1e7c022957276e4402301d8e5ff8b2207d507a6301dce",
+          "result": "Audit-only rerun: frame2004:62 PNG/XML/spec, nullable contracts, ORIGINS schema negative tests and seven prompts rechecked. Pinned doctor/full check 11/11 and preservation passed. No UI implementation/browser acceptance claim."
+        },
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-06T23:53:22.128Z",
+          "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+          "result": "Reverified HARNESS-04 on UI snapshot 5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87 after shared footer/data change and ADR005 supersession. Relevant DOM/header/main/sections, five-width responsive/shared footer, keyboard/fixtures and full check passed on that snapshot; historical evidence retained. Subsequent unrelated new docs do not invalidate this UI evidence."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "PRODUCT-05",
+      "kind": "product",
+      "behavior": "Product có đúng một footer dùng chung component/data như Home, giữ Header/logo và regression baseline.",
+      "acceptance_criteria": [
+        "Product render Footer sau main đúng một lần, markup/contact/social/policies/certification giống Home; không thêm Home sections/contact band hoặc đổi nav/logo.",
+        "Footer đọc siteContent.footer, homeContent.footer giữ cùng reference; values/registry href/src cũ không đổi, null/error không vỡ, không bịa contact links/chứng nhận.",
+        "HTTP smoke thay no-footer bằng parity/one-footer/outside-main, giữ toàn section assertions/route404; full check đạt.",
+        "Home/Product1440/390 và footer320/768/1024 không overflow/cắt/đè; keyboard và fixture src true/null/error, href true/null có ảnh/report và registry restore byte-for-byte.",
+        "Report product-05 gắn snapshot/time, ghi scope supersession và invalidation/reverification HOME-05/06, PRODUCT-01/03/04 liên quan; chưa claim production-ready."
+      ],
+      "depends_on": ["HARNESS-03", "PRODUCT-04", "HOME-06"],
+      "status": "needs_verification",
+      "verification": [
+        "npm run check",
+        "Browser footer parity/Home/Product regression",
+        "Registry fixtures + restore"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-06T23:53:22.128Z",
+          "snapshot": "5600eba89e03f4711cf0f40058e3502cf7afd84bccd8b73182d778306573cf87",
+          "result": "UI/contract/production five-width browser/keyboard and twelve fixture cases passed; byte restore verified. Earlier full check passed11/11; latest full check fails format in two newly added docs outside this session. Keep needs_verification pending current full-check gate."
+        },
+        {
+          "path": "docs/evidence/product-05.md",
+          "checked_at": "2026-11-07T00:10:06.515Z",
+          "snapshot": "29ed1a7151a4a50f81b5d58c8c290e6588202db6dce078ade1979ccf3836dbd2",
+          "result": "Final gate closed after remaining-pages harness completed: pinned full check11/11 passed, all QA app/public/config/dependency entries unchanged, registry restoration hashes and55durable screenshots verified. Existing five-width browser/keyboard/twelve-fixture evidence remains valid. Placeholder scope only."
+        },
+        {
+          "path": "docs/evidence/product-05-recheck.json",
+          "checked_at": "2026-11-07T00:10:06.515Z",
+          "snapshot": "29ed1a7151a4a50f81b5d58c8c290e6588202db6dce078ade1979ccf3836dbd2",
+          "result": "All eleven checks passed on the completed harness: doctor, dependency tree, format, docs/schema, syntax, lint, route types, strict types, contract tests, production build and HTTP smoke."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "ORIGINS-01",
+      "kind": "product",
+      "behavior": "Route Rice Origins render hero với shared Header/logo/Footer và typed registry contracts.",
+      "acceptance_criteria": [
+        "GET /rice-origins200 với title Rice Origins | Bao Minh, một main/một H1 Every grain has a place of origin., eyebrow đúng spec và một Header/Footer; không section stub rỗng.",
+        "Nav/logo/languages/order giữ nguyên, không thêm item; activeLinkId riceOrigins không đánh Home/Product current sai; riceOrigins.href vẫn null và reservedPath giữ /rice-origins/.",
+        "Typed data tách Home, đúng năm asset IDs mới null theo contract; assets/links cũ giữ values; ảnh hero true/null/error giữ layout/semantics và restore registry.",
+        "Tests contracts được thêm vào full runner, smoke Home/Product200 và missing/private/region-detail404 giữ; full check + browser1440/390/keyboard/shared chrome regression có evidence."
+      ],
+      "depends_on": ["HARNESS-04", "PRODUCT-05"],
+      "status": "needs_verification",
+      "verification": [
+        "npm run check",
+        "Browser hero1440/390 và Home/Product regression",
+        "Fixture/route/typed data checks"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/origins-01.md",
+          "checked_at": "2026-11-07T00:38:25.881Z",
+          "snapshot": "6c053670f0f55e211db41f3eaa8320d2c9f872e2b18755df5d601f11c0cd2e4e",
+          "result": "Route/contracts/hero only: full11/11, production1440/390 and Home/Product regression, six keyboard/menu cases and six true/null/error image + local/null phone href fixture cases passed. Registries restored byte-for-byte; shared code and old values preserved. Placeholder scope, assets/fonts/business URLs pending."
+        },
+        {
+          "path": "docs/evidence/origins-01-check.json",
+          "checked_at": "2026-11-07T00:33:16.408Z",
+          "snapshot": "6c053670f0f55e211db41f3eaa8320d2c9f872e2b18755df5d601f11c0cd2e4e",
+          "result": "Pinned full check passed all eleven steps including explicit Origins contracts, production build and Home/Product/Origins HTTP200 plus private/missing/region404."
+        },
+        {
+          "path": "docs/evidence/origins-01-fixture.json",
+          "checked_at": "2026-11-07T00:32:46.667Z",
+          "snapshot": "6c053670f0f55e211db41f3eaa8320d2c9f872e2b18755df5d601f11c0cd2e4e",
+          "result": "Hero true/null/error at1440/390 preserves geometry and decorative semantics; local/null phone href. Assets/links backup and SHA-256 restore matched byte-for-byte; temporary SVG deleted."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "ORIGINS-02",
+      "kind": "product",
+      "behavior": "Bản đồ minh họa và ba thẻ vùng trồng thể hiện đúng thiết kế, có fallback truy cập được.",
+      "acceptance_criteria": [
+        "Explore map eyebrow/heading/intro đúng spec gồm disclaimer và ghi typo feeatured; map trái, đúng ba cards Hai Phong/Northwest/Dong Phu phải theo thứ tự, featured rice/copy đủ.",
+        "Northwest gộp Lao Cai - Dien Bien; map qua AssetImage có alt và ba thẻ văn bản luôn hiện khi map null/error; không tọa độ/SDK/pins/tabs/detail route hoặc fake clickable cards.",
+        "Browser1440/768/390/320 kiểm reading order/map/card dài không overflow/cắt; null/true/error thumbnails/map fixtures và restore byte-for-byte có evidence; full check đạt."
+      ],
+      "depends_on": ["ORIGINS-01"],
+      "status": "needs_verification",
+      "verification": [
+        "npm run check",
+        "Browser map/cards1440/768/390/320",
+        "Local asset fixtures + restore"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/origins-02.md",
+          "checked_at": "2026-11-07T00:47:00.024Z",
+          "snapshot": "55c3c49d352a72070bab680301bb518c8cc3215aa44675c6cd5420b499d6ba3b",
+          "result": "Production browser 1440/768/390/320, twelve local map/thumbnail true/null/error cases with byte-for-byte restore, exact copy/order/IDs and HTTP assertions passed; placeholder structural QA only. See final full check report."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "ORIGINS-03",
+      "kind": "product",
+      "behavior": "Land shapes the grains có ba factors theo spec và responsive dễ đọc.",
+      "acceptance_criteria": [
+        "Đúng eyebrow/H2/intro và ba H3 Natural conditions/Local knowledge/Rice character cùng copy theo spec; nền olive/ba thẻ trắng, không thêm icons/CTA/claims.",
+        "Desktop3 cột, mobile stack; browser1440/768/390/320 và zoom200% không cắt/đè; contrast body4.5:1/large3:1 theo testing, ghi mọi sai khác màu cần thiết.",
+        "Typed data/HTTP assertions meaningful, full check và browser screenshots/report snapshot/time đạt; không làm hồi quy sections trước/shared chrome."
+      ],
+      "depends_on": ["ORIGINS-02"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Browser factors + zoom/contrast"],
+      "evidence": [
+        {
+          "path": "docs/evidence/origins-03.md",
+          "checked_at": "2026-11-07T00:55:06.247Z",
+          "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+          "result": "Exact three static factors, typed/HTTP checks, production browser 1440/768/390/320 and actual Chrome 200% zoom, contrast and previous-section/chrome parity passed. Placeholder structural QA only; see full check and durable screenshots."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "ORIGINS-04",
+      "kind": "product",
+      "behavior": "Rice Origins tích hợp được QA với placeholders và regression Home/Product trước bàn giao.",
+      "acceptance_criteria": [
+        "Đủ Header/hero/map+3regions/place+3factors/Footer, đúng copy/order/landmarks; report1440 đối chiếu Figma ghi mobile/static-map/placeholder/font/copy assumptions.",
+        "Browser1440/1024/768/390/320 và zoom200% không overflow/cắt/đè; heading/alt/keyboard/menu/Escape/aria/focus/contrast theo testing có screenshots bền.",
+        "Assets true/null/error và shared footer href true/null qua fixtures local hoạt động/restore byte-for-byte; ba routes200, missing/private/region-detail404; không request ngoài chưa được duyệt.",
+        "Home/Product1440/390 và shared Header/Footer/text/menu regression có evidence, mọi invalidation liên quan được reverify, full check đạt.",
+        "Report rice-origins-acceptance ánh xạ ORIGINS-01..04 và PRODUCT-05, features/PROGRESS bàn giao nguồn ảnh/font/href/copy pending; không claim pixel-perfect hoặc production-ready."
+      ],
+      "depends_on": ["ORIGINS-03"],
+      "status": "needs_verification",
+      "verification": [
+        "npm run check",
+        "5-viewport browser matrix + regression",
+        "Criteria mapping và fixture restore"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/rice-origins-acceptance.md",
+          "checked_at": "2026-11-07T01:10:46.579Z",
+          "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+          "result": "Integrated production5viewport/actual200%zoom,9keyboard/menu cases,13route checks,Home/Product1440/390 parity,18local image/link fixture cases and byte-for-byte restore passed. Full final check linked in report. Placeholder structural QA only; resources/editorial pending."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "HARNESS-05",
+      "kind": "foundation",
+      "behavior": "Harness hiện có bao phủ ba trang còn lại và QA sáu page, với visual gates và prompts implementation tuần tự.",
+      "acceptance_criteria": [
+        "Specs/XML đúng Partner2004:100, Insight2004:113, Contact2004:78; có high-fidelity context/PNG đối chiếu và evidence3task -00; thiếu context khi design đổi phải reverify trước UI.",
+        "ADR006/contracts/file-level plan phân định local demo forms, slug theo registry, shared Header/logo/Footer, nullable resources và không mở backend/detail/CMS ngoài scope.",
+        "Features/schema hỗ trợ PARTNER/INSIGHT/CONTACT/SITE; tests positive/negative giữ dependency/cycle/single-active/evidence/status gates, không làm yếu assertion cũ.",
+        "Prompts triển khai theo feature và global QA có read/check/stop/handoff gates; README/AGENTS/PROGRESS tìm được next action, không yêu cầu phiên mới xây lại harness.",
+        "Baseline và full checks đã chạy có kết quả thật; docs/schema/test harness đạt, failure nguồn cũ nếu có phân biệt rõ; harness không ghi source/public/config/deps/staged, kiểm so hashes và ghi rõ mọi delta ngoài lượt harness; feature objects cũ giữ nguyên."
+      ],
+      "depends_on": ["HARNESS-01"],
+      "status": "passing",
+      "verification": [
+        "npm run check",
+        "Schema negative tests + docs limits/links",
+        "Preservation hashes + repository handoff audit"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/remaining-pages-harness-check.json",
+          "checked_at": "2026-11-06T23:58:33.130Z",
+          "snapshot": "8881bb69691aa2829e6ed895dee27c50f6225d88207283c15c5b92e90cc69d79",
+          "result": "Final full eleven-step check passed, including schema negative tests and existing production smoke; no new UI implementation."
+        },
+        {
+          "path": "docs/evidence/remaining-pages-harness-preservation.json",
+          "checked_at": "2026-11-06T23:58:39.812Z",
+          "snapshot": "8881bb69691aa2829e6ed895dee27c50f6225d88207283c15c5b92e90cc69d79",
+          "result": "Harness authored no app-source/config/dependency writes; all protected hashes except external assets.ts fixture restore match baseline. Both asset hashes and HEAD-empty diff recorded. Old feature records/HEAD/staged content preserved."
+        },
+        {
+          "path": "docs/evidence/remaining-pages-harness-audit.md",
+          "checked_at": "2026-11-06T23:58:39.812Z",
+          "snapshot": "8881bb69691aa2829e6ed895dee27c50f6225d88207283c15c5b92e90cc69d79",
+          "result": "Repository-only handoff audit locates three metadata-backed specs, visual blockers, contracts/file-level plan, 14 implementation prompts and six-page final QA matrix. UI design gates remain blocked and product tasks not_started."
+        },
+        {
+          "path": "docs/evidence/design-gates-completion.md",
+          "checked_at": "2026-11-07T00:24:35.625Z",
+          "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+          "result": "After Figma upgrade, all three full contexts/native screenshots reviewed; specs/asset slots/contracts/prompts completed, full check and preservation passed. Design preparation decoupled from UI sequence without bypassing prior-page dependencies."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "PARTNER-00",
+      "kind": "product",
+      "behavior": "Thiết kế Partner được đối chiếu high-fidelity context và screenshot thật trước implementation.",
+      "acceptance_criteria": [
+        "Đọc frame2004:100 bằng Figma context+screenshot, xử lý sparse child nodes khi cần; PNG lưu bền và mở xem được, không dùng metadata-only để khẳng định visual.",
+        "Spec/contract cập nhật copy/layout/colors/artwork slots/interactions và mobile assumptions có layer mapping; mọi thay đổi metadata cũ được ghi trace, không tải business assets/font khi chưa cấp.",
+        "Report -00 có thời điểm thật/snapshot/nguồn/ảnh, code UI chưa tạo; quota còn lỗi giữ blocked, không bỏ gate hoặc đổi task UI thành passing."
+      ],
+      "depends_on": ["HARNESS-05"],
+      "status": "needs_verification",
+      "verification": [
+        "Figma design context + screenshot",
+        "Review reference PNG/spec/contract",
+        "npm run check-docs"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/partner-00.md",
+          "checked_at": "2026-11-07T00:24:35.625Z",
+          "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+          "result": "Full high-fidelity context and native PNG reviewed, layer-slot/copy/style mapping recorded, interactions/mobile/resource assumptions explicit; no UI implementation."
+        },
+        {
+          "path": "docs/evidence/design-gates-reference-manifest.json",
+          "checked_at": "2026-11-07T00:24:35.625Z",
+          "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+          "result": "Correct frame/native PNG dimensions, SHA-256, context node count and reviewed reference paths verified; temporary asset URLs removed."
+        },
+        {
+          "path": "docs/evidence/design-gates-check.json",
+          "checked_at": "2026-11-07T00:24:15.733Z",
+          "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+          "result": "Full eleven-step check passed. Dependency test keeps UI blocked by preceding page despite completed design preparation."
+        },
+        {
+          "path": "docs/evidence/partner-00-reaudit.json",
+          "checked_at": "2026-11-07T01:14:20.138Z",
+          "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+          "result": "Existing passing gate audited using stored full context/XML/spec and reopened native PNG with matching hash; no repeat Figma call or UI implementation. Full checks and preservation recorded in linked reports."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "PARTNER-01",
+      "kind": "product",
+      "behavior": "Partner route/hero/capabilities dùng chung chrome, typed content và CTA nullable.",
+      "acceptance_criteria": [
+        "GET /partners200, metadata Partners | Bao Minh, một H1 Your partner for Vietnamese specialty rice, đúng eyebrow/description và3 capabilities theo spec, không section stub.",
+        "Header active partners/nav/logo/languages/ORDER nguyên, Footer shared sau main đúng1; requestQuote null qua ConfiguredLink, partners.href giữ null/reservedPath, registry values cũ giữ.",
+        "Contract test thêm explicit runner; smoke thay /partners404 thành200/H1/metadata/chrome, giữ private/missing checks; full check + browser1440/390/keyboard/fixture restore và regression liên quan có evidence."
+      ],
+      "depends_on": ["PARTNER-00", "ORIGINS-04"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Browser/evidence theo plan"],
+      "evidence": [
+        {
+          "path": "docs/evidence/partner-01.md",
+          "checked_at": "2026-11-07T01:29:56.620Z",
+          "snapshot": "60137c23bd005f097fc2dd20f0b36ebd6876a9c39ecf9fb69fc754a55e5e87dc",
+          "result": "Partner route/hero/three capabilities accepted structurally with placeholders; full criterion mapping, observed Figma differences and resource/copy limitations recorded."
+        },
+        {
+          "path": "docs/evidence/partner-01-browser.json",
+          "checked_at": "2026-11-07T01:29:56.620Z",
+          "snapshot": "60137c23bd005f097fc2dd20f0b36ebd6876a9c39ecf9fb69fc754a55e5e87dc",
+          "result": "Production Chrome156 at1440/768/390/320; keyboard/menu/current/focus passed, six Home/Product/Origins regression cases preserve header/main/footer markup and geometry; no outbound requests/runtime exceptions."
+        },
+        {
+          "path": "docs/evidence/partner-01-fixture.json",
+          "checked_at": "2026-11-07T01:29:56.620Z",
+          "snapshot": "60137c23bd005f097fc2dd20f0b36ebd6876a9c39ecf9fb69fc754a55e5e87dc",
+          "result": "Six local true/null/error cases for four shared image IDs and requestQuote; true CTA keyboard navigation to Product, lazy-image error fallback; registry byte equality and hashes restored."
+        },
+        {
+          "path": "docs/evidence/partner-01-check.json",
+          "checked_at": "2026-11-07T01:29:24.743Z",
+          "snapshot": "60137c23bd005f097fc2dd20f0b36ebd6876a9c39ecf9fb69fc754a55e5e87dc",
+          "result": "Final full eleven-step check passed after registry restoration, including explicit Partner contracts, production build and HTTP200/404 smoke."
+        },
+        {
+          "path": "docs/evidence/partner-01-preservation.json",
+          "checked_at": "2026-11-07T01:29:56.620Z",
+          "snapshot": "60137c23bd005f097fc2dd20f0b36ebd6876a9c39ecf9fb69fc754a55e5e87dc",
+          "result": "HEAD/index and preexisting shared source/config/deps preserved; links adds nullable requestQuote only; old resource values unchanged, measured contrast meets thresholds, no prior UI behavior invalidated."
+        },
+        {
+          "path": "docs/evidence/partner-acceptance.md",
+          "checked_at": "2026-11-07T04:54:56.435Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Mobile AX H1 corrected; 5-viewport heading/chrome/CTA, local resource fixtures, routes, previous page regression and full check reverified."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "PARTNER-02",
+      "kind": "product",
+      "behavior": "Partner models/supply chain/buyer information có đủ cấu trúc/copy và disclaimer.",
+      "acceptance_criteria": [
+        "Đúng4 models,4 supply steps ol theo thứ tự,3 buyer cards; headings/copy/numbering đúng spec, giữ disclaimer storytelling; không invent supplier/MOQ/catalogue download.",
+        "Models static nếu chưa xác minh selection; arrows decorative, semantic reading order, không render screenshot diagram thành UI.",
+        "Browser1440/768/390/320 kiểm count/order/long text/contrast không overflow; typed/HTTP checks và full check có report snapshot/time/ảnh."
+      ],
+      "depends_on": ["PARTNER-01"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Browser/evidence theo plan"],
+      "evidence": [
+        {
+          "path": "docs/evidence/partner-02.md",
+          "checked_at": "2026-11-07T01:39:41.460Z",
+          "snapshot": "cbf33362f09283bf1ceded8b344e3ffab601267142b11cd8c99564bb5c580a26",
+          "result": "Four models, ordered four-step storytelling supply chain and three buyer cards accepted structurally; criterion mapping and reference/mobile limitations recorded."
+        },
+        {
+          "path": "docs/evidence/partner-02-browser.json",
+          "checked_at": "2026-11-07T01:39:41.460Z",
+          "snapshot": "cbf33362f09283bf1ceded8b344e3ffab601267142b11cd8c99564bb5c580a26",
+          "result": "Production Chrome156 at1440/768/390/320: exact copy/order/count, static controls, semantic ol/AX, contrast and overflow passed; prior Partner sections/chrome unchanged."
+        },
+        {
+          "path": "docs/evidence/partner-02-fixture.json",
+          "checked_at": "2026-11-07T01:39:41.460Z",
+          "snapshot": "cbf33362f09283bf1ceded8b344e3ffab601267142b11cd8c99564bb5c580a26",
+          "result": "Six local texture true/null/error cases at1440/390; registries restored byte-for-byte and by SHA-256."
+        },
+        {
+          "path": "docs/evidence/partner-02-check.json",
+          "checked_at": "2026-11-07T01:39:41.460Z",
+          "snapshot": "cbf33362f09283bf1ceded8b344e3ffab601267142b11cd8c99564bb5c580a26",
+          "result": "Full eleven-step check passed after registry restore, with typed contracts, production build and HTTP assertions4+4+3."
+        },
+        {
+          "path": "docs/evidence/partner-02-preservation.json",
+          "checked_at": "2026-11-07T01:39:41.460Z",
+          "snapshot": "cbf33362f09283bf1ceded8b344e3ffab601267142b11cd8c99564bb5c580a26",
+          "result": "HEAD/index and unrelated source preserved; no shared behavior invalidation."
+        },
+        {
+          "path": "docs/evidence/partner-acceptance.md",
+          "checked_at": "2026-11-07T04:54:56.435Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Four model cards, ordered four-step supply and three buyers, responsive images and contrast reverified; implementation unchanged."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "PARTNER-03",
+      "kind": "product",
+      "behavior": "Partner inquiry demo local có validation/accessibility và không truyền dữ liệu.",
+      "acceptance_criteria": [
+        "Đúng9fields,6required và SUBMIT INQUIRY theo spec, labels thật/native selects; options demo có ghi giả định, không mô tả như tồn kho/yêu cầu mua thật.",
+        "Empty/whitespace/invalid email hiện inline errors có aria-describedby/invalid/announcement, focus lỗi đầu; sửa hợp lệ hiện Demo only. Nothing was sent. và disclaimer prototype luôn thấy.",
+        "Submit/Enter preventDefault, không HTTP/GET-query/ServerAction/email/CRM/storage hoặc success giả; reload mất draft, dữ liệu QA hoàn toàn giả.",
+        "Pure validation tests có negative/valid cases; browser1440/390/320 keyboard/select/correct-and-resubmit/no-network/no-persist và full check có evidence."
+      ],
+      "depends_on": ["PARTNER-02"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Browser/evidence theo plan"],
+      "evidence": [
+        {
+          "path": "docs/evidence/partner-03.md",
+          "checked_at": "2026-11-07T04:33:43.220Z",
+          "snapshot": "c742198b64bf997967bcbfa4e62175cf6b843dc51a5775de929db728be0e3031",
+          "result": "Nine-field/six-required local inquiry; criteria mapped, final visual reviewed, full check passed; resources/editorial remain pending."
+        },
+        {
+          "path": "docs/evidence/partner-03-browser.json",
+          "checked_at": "2026-11-07T04:33:43.220Z",
+          "snapshot": "c742198b64bf997967bcbfa4e62175cf6b843dc51a5775de929db728be0e3031",
+          "result": "Production Chrome 1440/390/320 invalid/correct/resubmit, native keyboard, inline ARIA/focus, no requests/query/persist, reload clears; previous five sections/chrome match baseline."
+        },
+        {
+          "path": "docs/evidence/partner-03-browser-extra.json",
+          "checked_at": "2026-11-07T04:33:43.220Z",
+          "snapshot": "c742198b64bf997967bcbfa4e62175cf6b843dc51a5775de929db728be0e3031",
+          "result": "Text contrast >=5.0019:1; native last options; empty IDB/cache/storage/cookie; no-JavaScript Enter does not submit GET."
+        },
+        {
+          "path": "docs/evidence/partner-03-check.json",
+          "checked_at": "2026-11-07T04:33:43.220Z",
+          "snapshot": "c742198b64bf997967bcbfa4e62175cf6b843dc51a5775de929db728be0e3031",
+          "result": "Final npm run check exit0, 11/11, Node24.22.2/npm11.19.1 at matching snapshot."
+        },
+        {
+          "path": "docs/evidence/partner-03-fixture.json",
+          "checked_at": "2026-11-07T04:33:43.220Z",
+          "snapshot": "c742198b64bf997967bcbfa4e62175cf6b843dc51a5775de929db728be0e3031",
+          "result": "Fake local data only, fixture hash/backup, unchanged registries equal byte-for-byte."
+        },
+        {
+          "path": "docs/evidence/partner-03-visual-manifest.json",
+          "checked_at": "2026-11-07T04:33:43.220Z",
+          "snapshot": "c742198b64bf997967bcbfa4e62175cf6b843dc51a5775de929db728be0e3031",
+          "result": "Nine final empty/invalid/demo section PNGs opened and reviewed; 13 screenshot hashes/dimensions."
+        },
+        {
+          "path": "docs/evidence/partner-03-preservation.json",
+          "checked_at": "2026-11-07T04:33:43.220Z",
+          "snapshot": "c742198b64bf997967bcbfa4e62175cf6b843dc51a5775de929db728be0e3031",
+          "result": "Git index unchanged; only seven scoped source/test files changed, shared/config/deps/.agent and other feature objects preserved."
+        },
+        {
+          "path": "docs/evidence/partner-acceptance.md",
+          "checked_at": "2026-11-07T04:54:56.435Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Nine fields/six required, invalid-correct-resubmit, keyboard/no network/no persist, reload on five viewports reverified; form implementation unchanged."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "PARTNER-04",
+      "kind": "product",
+      "behavior": "Partner được QA tích hợp và regression các page trước.",
+      "acceptance_criteria": [
+        "Report partner-acceptance ánh xạ PARTNER-00..03; frame1440 đối chiếu thật, đầy đủ sections/form/chrome, font/assets/mobile/copy assumptions ghi rõ.",
+        "Browser1440/1024/768/390/320+zoom200%, headings/alt/focus/menu/Escape/current/contrast/labels/validation/disabled CTA đạt; screenshots bền theo viewport.",
+        "Fixture image/link true/null/error cần thiết và restore byte-for-byte, route/private/detail checks đúng, previous pages1440/390 regression + full check đạt; không claim gửi inquiry/production-ready."
+      ],
+      "depends_on": ["PARTNER-03"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Browser/evidence theo plan"],
+      "evidence": [
+        {
+          "path": "docs/evidence/partner-acceptance.md",
+          "checked_at": "2026-11-07T04:54:56.435Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Integrated Partner QA: reference, five viewports, actual Chrome 200% observation and durable equivalent reflow captures, form, fixtures, previous-page regression and full check."
+        },
+        {
+          "path": "docs/evidence/partner-04-browser.json",
+          "checked_at": "2026-11-07T04:54:56.435Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Five viewports, AX headings, native menu/Escape/current/contrast, CTA, previous-page regression and routes."
+        },
+        {
+          "path": "docs/evidence/partner-04-form-browser.json",
+          "checked_at": "2026-11-07T04:54:56.435Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Five viewport form invalid/correct/resubmit, keyboard/select/textarea/no submit network or persist with fake data."
+        },
+        {
+          "path": "docs/evidence/partner-04-actual-zoom.json",
+          "checked_at": "2026-11-07T04:54:56.435Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Actual Chrome 200% observed hero/footer and invalid form focus; reset100%; durable complementary reflow images linked."
+        },
+        {
+          "path": "docs/evidence/partner-04-fixture.json",
+          "checked_at": "2026-11-07T04:54:56.435Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Six local image/link fixture cases; all registries restored byte-for-byte and neutral fixture deleted."
+        },
+        {
+          "path": "docs/evidence/partner-04-preservation.json",
+          "checked_at": "2026-11-07T04:54:56.435Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Git index and shared code unchanged; only scoped H1 accessibility fix and smoke assertion."
+        },
+        {
+          "path": "docs/evidence/partner-04-check.json",
+          "checked_at": "2026-11-07T04:56:50.816Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Full eleven-step npm run check passed with runtime pin at matching snapshot."
+        },
+        {
+          "path": "docs/evidence/partner-04-visual-manifest.json",
+          "checked_at": "2026-11-07T04:54:56.435Z",
+          "snapshot": "9c6c4794bd3a8a6ad7d541ee96aff38e80d960d7179ed971ca58f4434df36e3d",
+          "result": "Reviewed reference, section/footer matrix, form, fixture and zoom reflow captures; screenshot paths and hashes."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "INSIGHT-00",
+      "kind": "product",
+      "behavior": "Thiết kế Insight được đối chiếu high-fidelity context và screenshot thật trước implementation.",
+      "acceptance_criteria": [
+        "Đọc frame2004:113 bằng Figma context+screenshot, xử lý sparse child nodes khi cần; PNG lưu bền và mở xem được, không dùng metadata-only để khẳng định visual.",
+        "Spec/contract cập nhật copy/layout/colors/artwork slots/interactions và mobile assumptions có layer mapping; mọi thay đổi metadata cũ được ghi trace, không tải business assets/font khi chưa cấp.",
+        "Report -00 có thời điểm thật/snapshot/nguồn/ảnh, code UI chưa tạo; quota còn lỗi giữ blocked, không bỏ gate hoặc đổi task UI thành passing."
+      ],
+      "depends_on": ["HARNESS-05"],
+      "status": "needs_verification",
+      "verification": [
+        "Figma design context + screenshot",
+        "Review reference PNG/spec/contract",
+        "npm run check-docs"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/insight-00.md",
+          "checked_at": "2026-11-07T00:24:35.625Z",
+          "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+          "result": "Full high-fidelity context and native PNG reviewed, layer-slot/copy/style mapping recorded, interactions/mobile/resource assumptions explicit; no UI implementation."
+        },
+        {
+          "path": "docs/evidence/design-gates-reference-manifest.json",
+          "checked_at": "2026-11-07T00:24:35.625Z",
+          "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+          "result": "Correct frame/native PNG dimensions, SHA-256, context node count and reviewed reference paths verified; temporary asset URLs removed."
+        },
+        {
+          "path": "docs/evidence/design-gates-check.json",
+          "checked_at": "2026-11-07T00:24:15.733Z",
+          "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+          "result": "Full eleven-step check passed. Dependency test keeps UI blocked by preceding page despite completed design preparation."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "INSIGHT-01",
+      "kind": "product",
+      "behavior": "Insight route/hero/featured story có shared chrome, typed content và nullable CTA.",
+      "acceptance_criteria": [
+        "GET /insights200 metadata Insight | Bao Minh, H1 Stories from the fields and beyond., eyebrow/description và featured Thirty years with Vietnamese rice. đúng spec; không topics stub.",
+        "Header active insights/Footer shared, hero cùng source lặp4vịtrí theo gate; featured panel xám imageId:null và CTA ID riêng nullable, không article route/byline/date/filter/CMS hoặc URL bịa; registry cũ giữ nguyên.",
+        "Contracts test thêm runner, HTTP200/metadata/H1/chrome và article-missing404; full check/browser1440/390/keyboard/asset true/null/error và href true/null fixture restore có evidence."
+      ],
+      "depends_on": ["INSIGHT-00", "PARTNER-04"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Browser/evidence theo plan"],
+      "evidence": [
+        {
+          "path": "docs/evidence/insight-01.md",
+          "checked_at": "2026-11-07T05:08:24.455Z",
+          "snapshot": "9df8bc9034e0a8d7c3c225a2614db7931cf8ccf14fab4a5ea6d1c6ffed197735",
+          "result": "Production browser 1440/390 and keyboard, true/null/error asset and true/null link fixtures restored, full check 11/11; resources pending."
+        },
+        {
+          "path": "docs/evidence/insight-acceptance.md",
+          "checked_at": "2026-11-07T05:36:26.230Z",
+          "snapshot": "65b7acf0d52777227ef327a79229c6b7b75334315549e5e6282cc00edf6db80f",
+          "result": "Reverified current Insight snapshot: five native Chrome responsive viewports, actual zoom 200%, keyboard/menu/focus/AX/contrast, integrated true/null/error fixtures restored, four previous pages at 1440/390, and full check 11/11. Placeholder resources/editorial remain pending."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "INSIGHT-02",
+      "kind": "product",
+      "behavior": "Insight có6 topic cards đúng copy/order và grid responsive.",
+      "acceptance_criteria": [
+        "Explore topics/Knowledge rooted in the land. đúng;6 cards3×2 desktop,tablet2/mobile1, đúng thứ tự/title/description/EXPLORE; featured ngoài grid.",
+        "Mỗi CTA/media ID riêng, href/src nullable, không nested anchors/detail pages/filter/pagination hoặc image substitution chưa xác minh.",
+        "Browser1440/768/390/320 long title/order/CTA/null/error/true states và restore registry, data/HTTP/full checks đạt với evidence snapshot/time/ảnh."
+      ],
+      "depends_on": ["INSIGHT-01"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Browser/evidence theo plan"],
+      "evidence": [
+        {
+          "path": "docs/evidence/insight-02.md",
+          "checked_at": "2026-11-07T05:11:29.937Z",
+          "snapshot": "14d325d37865e91c887fd24b41ebbd15da58f45189551abdc6f8c528df01fe80",
+          "result": "Six responsive cards, fixture true/null/error and long title, restored registries, browser and full check passed; integration QA remains."
+        },
+        {
+          "path": "docs/evidence/insight-acceptance.md",
+          "checked_at": "2026-11-07T05:36:26.230Z",
+          "snapshot": "65b7acf0d52777227ef327a79229c6b7b75334315549e5e6282cc00edf6db80f",
+          "result": "Reverified current Insight snapshot: five native Chrome responsive viewports, actual zoom 200%, keyboard/menu/focus/AX/contrast, integrated true/null/error fixtures restored, four previous pages at 1440/390, and full check 11/11. Placeholder resources/editorial remain pending."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "INSIGHT-03",
+      "kind": "product",
+      "behavior": "Insight tích hợp đạt QA browser/a11y/fixtures và regression.",
+      "acceptance_criteria": [
+        "Report insight-acceptance mapping INSIGHT-00..02, desktop so Figma, đủ featured+grid6 và shared chrome, typo/editorial/placeholder limitations rõ.",
+        "Browser5viewport1440/1024/768/390/320+zoom200%, keyboard/menu/Escape/current/headings/alt/focus/contrast không overflow/cắt/đè, screenshot bền.",
+        "Route200/private/missing/detail404, src/href fixtures restore byte-for-byte, previous pages1440/390 regression và full check đạt; chưa production-ready."
+      ],
+      "depends_on": ["INSIGHT-02"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Browser/evidence theo plan"],
+      "evidence": [
+        {
+          "path": "docs/evidence/insight-acceptance.md",
+          "checked_at": "2026-11-07T05:15:29.144Z",
+          "snapshot": "14d325d37865e91c887fd24b41ebbd15da58f45189551abdc6f8c528df01fe80",
+          "result": "Full check 11/11; integrated browser, zoom, accessibility and previous-page regression remain unverified."
+        },
+        {
+          "path": "docs/evidence/insight-acceptance.md",
+          "checked_at": "2026-11-07T05:36:26.230Z",
+          "snapshot": "65b7acf0d52777227ef327a79229c6b7b75334315549e5e6282cc00edf6db80f",
+          "result": "Reverified current Insight snapshot: five native Chrome responsive viewports, actual zoom 200%, keyboard/menu/focus/AX/contrast, integrated true/null/error fixtures restored, four previous pages at 1440/390, and full check 11/11. Placeholder resources/editorial remain pending."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "CONTACT-00",
+      "kind": "product",
+      "behavior": "Thiết kế Contact được đối chiếu high-fidelity context và screenshot thật trước implementation.",
+      "acceptance_criteria": [
+        "Đọc frame2004:78 bằng Figma context+screenshot, xử lý sparse child nodes khi cần; PNG lưu bền và mở xem được, không dùng metadata-only để khẳng định visual.",
+        "Spec/contract cập nhật copy/layout/colors/artwork slots/interactions và mobile assumptions có layer mapping; mọi thay đổi metadata cũ được ghi trace, không tải business assets/font khi chưa cấp.",
+        "Report -00 có thời điểm thật/snapshot/nguồn/ảnh, code UI chưa tạo; quota còn lỗi giữ blocked, không bỏ gate hoặc đổi task UI thành passing."
+      ],
+      "depends_on": ["HARNESS-05"],
+      "status": "needs_verification",
+      "verification": [
+        "Figma design context + screenshot",
+        "Review reference PNG/spec/contract",
+        "npm run check-docs"
+      ],
+      "evidence": [
+        {
+          "path": "docs/evidence/contact-00.md",
+          "checked_at": "2026-11-07T00:24:35.625Z",
+          "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+          "result": "Full high-fidelity context and native PNG reviewed, layer-slot/copy/style mapping recorded, interactions/mobile/resource assumptions explicit; no UI implementation."
+        },
+        {
+          "path": "docs/evidence/design-gates-reference-manifest.json",
+          "checked_at": "2026-11-07T00:24:35.625Z",
+          "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+          "result": "Correct frame/native PNG dimensions, SHA-256, context node count and reviewed reference paths verified; temporary asset URLs removed."
+        },
+        {
+          "path": "docs/evidence/design-gates-check.json",
+          "checked_at": "2026-11-07T00:24:15.733Z",
+          "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
+          "result": "Full eleven-step check passed. Dependency test keeps UI blocked by preceding page despite completed design preparation."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "CONTACT-01",
+      "kind": "product",
+      "behavior": "Contact route/company contacts giữ copy riêng và shared chrome.",
+      "acceptance_criteria": [
+        "GET /contact200 metadata Contact | Bao Minh, một H1 BAO MINH COMPANY, address/hotline/email đúng Contact spec; không sửa footer contact copy để ép giống.",
+        "Header current contact và Footer shared đúng1 sau main; phone/email dùng existing registry null, không auto tel/mailto/maps URL; không map/body fields stub hoặc nút gửi bịa.",
+        "Contract test thêm runner, HTTP metadata/H1/contacts/chrome/private404, full check + browser1440/390/320/href true/null fixture restore có evidence."
+      ],
+      "depends_on": ["CONTACT-00", "INSIGHT-03"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Browser/evidence theo plan"],
+      "evidence": [
+        {
+          "path": "docs/evidence/contact-implementation.md",
+          "checked_at": "2026-11-07T05:41:56.964Z",
+          "snapshot": "ff5ffe33757218334bf563ebcb1411a818cc853a97a6c693ba61ae5f4cdbf486",
+          "result": "Implementation and automated check completed; browser acceptance and fixtures remain outstanding."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "CONTACT-02",
+      "kind": "product",
+      "behavior": "Contact có bốn trường nhập demo có labels, không tạo submit/delivery giả.",
+      "acceptance_criteria": [
+        "CONTACT US và Full name/Email/Phone number/Message đúng order, native text/email/tel/textarea labels thật, không required tự thêm; responsive không cắt/đè footer.",
+        "Theo design evidence hiện tại không submit button/action, no GET/HTTP/email/storage; Enter không gửi/đưa data vào URL; notice demo rõ và không claim delivery.",
+        "Browser1440/768/390/320+zoom200%, Tab/labels/native controls/textarea/no-submit/no-persist; full check và report snapshot/time/screenshots đạt. Nếu gate mới có submit/map phải cập nhật scope trước code."
+      ],
+      "depends_on": ["CONTACT-01"],
+      "status": "needs_verification",
+      "verification": ["npm run check", "Browser/evidence theo plan"],
+      "evidence": [
+        {
+          "path": "docs/evidence/contact-implementation.md",
+          "checked_at": "2026-11-07T05:41:56.964Z",
+          "snapshot": "ff5ffe33757218334bf563ebcb1411a818cc853a97a6c693ba61ae5f4cdbf486",
+          "result": "Implementation and automated check completed; browser acceptance and fixtures remain outstanding."
+        },
+        {
+          "path": "docs/evidence/layout-resources.md",
+          "checked_at": "2026-11-07T07:12:56.378Z",
+          "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
+          "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "CONTACT-03",
+      "kind": "product",
+      "behavior": "Contact được QA tích hợp và regression năm page trước.",
+      "acceptance_criteria": [
+        "Report contact-acceptance mapping CONTACT-00..02, frame1440 đối chiếu, contact fields và shared chrome/copy đúng, địa chỉ/editorial/assets pending nêu rõ.",
+        "Browser1440/1024/768/390/320+zoom200%, keyboard/menu/Escape/current/headings/alt/focus/contrast/long contact text đạt, không overflow/cắt hoặc submit ngoài ý muốn.",
+        "Phone/email href true/null và src fixtures cần thiết restore byte-for-byte, route/private404 đúng; previous pages1440/390 regression và full check đạt; không claim gửi contact/production-ready."
+      ],
+      "depends_on": ["CONTACT-02"],
+      "status": "not_started",
+      "verification": ["npm run check", "Browser/evidence theo plan"],
+      "evidence": [],
+      "blocker": null
+    },
+    {
+      "id": "SITE-01",
+      "kind": "product",
+      "behavior": "Sáu page được nghiệm thu cấu trúc tích hợp, shared chrome/regression và bàn giao tài nguyên trung thực.",
+      "acceptance_criteria": [
+        "GET /,/products,/rice-origins,/partners,/insights,/contact200 đúng title/H1/chrome/copy; missing/private/detail chưa duyệt404, không redirect giả/aliases phát sinh.",
+        "6pages×5viewport1440/1024/768/390/320 và zoom200% có ảnh/report per-page, không overflow/cắt/đè; desktop đối chiếu Figma và mobile assumptions rõ.",
+        "Shared Header/logo/Footer parity6pages, correct active/menu/Escape/keyboard/focus/headings/alt/contrast; Home/Product section/text/collection regression giữ và invalidation được reverify.",
+        "All registry image true/null/error and href true/null fixtures local cần thiết có restore hash; links pending disabled/không fake anchors, không request ngoài chưa duyệt; form Partner chỉ demo/no-network, Contact không submit bịa.",
+        "Full check đạt; site-acceptance report mapping all criteria/checks/snapshot/time/screenshots và tài nguyên/URL/copy pending, features/PROGRESS chuẩn; chưa production-ready hoặc gửi form/deploy thật."
+      ],
+      "depends_on": [
+        "HOME-06",
+        "PRODUCT-05",
+        "ORIGINS-04",
+        "PARTNER-04",
+        "INSIGHT-03",
+        "CONTACT-03"
+      ],
+      "status": "not_started",
+      "verification": [
+        "npm run check",
+        "Six-page browser/route/fixture/a11y matrix",
+        "docs/evidence/site-acceptance.md criteria mapping"
+      ],
+      "evidence": [],
       "blocker": null
     }
   ]

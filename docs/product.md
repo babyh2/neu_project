@@ -20,6 +20,14 @@ HOME-01..06 passing với [QA placeholder](evidence/home-acceptance.md), [plan c
 
 ## Quy tắc tài nguyên và ngoài phạm vi
 
-Chủ dự án cung cấp ảnh/font/URL sau; src/href=null hợp lệ, chỉ dùng placeholder có semantics đúng. /products là route kỹ thuật được lên kế hoạch; không tự gán business href hoặc bật Home menu. Không Footer Product vì frame không có; không filter/search/price/cart/checkout/forms/API/DB/i18n, detail pages hoặc UI các trang chưa duyệt.
+Chủ dự án cung cấp ảnh/font/URL sau; src/href=null hợp lệ, chỉ dùng placeholder có semantics đúng. /products là route kỹ thuật được lên kế hoạch; không tự gán business href hoặc bật Home menu. Footer Product được duyệt theo yêu cầu mới/ADR005; không filter/search/price/cart/checkout/forms/API/DB/i18n, detail pages hoặc UI các trang chưa duyệt.
 
 Chỉ kết luận Product hoàn thành cấu trúc khi PRODUCT-01..04 passing với criteria/evidence. Full check đạt chưa thay browser QA; tài nguyên placeholder chưa là pixel match hoặc xác nhận marketing claims.
+
+## Phạm vi mới ngày 2026-11-07
+
+[ADR005](decisions/005-shared-footer-rice-origins.md) thay no-footer lịch sử. PRODUCT-05 thêm shared Footer giống Home; ORIGINS-01..04 triển khai trang thứ ba `/rice-origins` với Header/logo/Footer nguyên, hero, bản đồ minh họa + ba vùng và ba factors. [Plan hiện hành](plans/active/footer-origins.md), [spec](design/rice-origins.md), [contract](rice-origins-implementation.md), [prompts](prompts/expansion/README.md). HARNESS-03/04 chỉ chuẩn bị harness, product tasks chưa được triển khai. Resources vẫn null; không mở region detail, map SDK hoặc navigation mới. PRODUCT-01..04 passing thuộc snapshot trước footer, không chứng minh PRODUCT-05.
+
+## Ba trang cuối được duyệt
+
+Partner `/partners`, Insight listing `/insights`, Contact `/contact` theo [ADR006](decisions/006-remaining-pages-harness.md), [plan](plans/active/remaining-pages.md) và [contracts](remaining-pages-implementation.md). Partner inquiry và Contact fields là UI demo local, không gửi/store dữ liệu. Đây là ngoại lệ có giới hạn cho quy tắc no-forms ở giai đoạn Home/Product/Origins; không mở backend/API/CRM/article details/CMS. SITE-01 nghiệm thu cấu trúc toàn6page, không production-ready. Thứ tự phụ thuộc và trạng thái thực chỉ theo features.json.

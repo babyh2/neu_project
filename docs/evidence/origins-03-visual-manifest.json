@@ -1,0 +1,66 @@
+{
+  "checked_at": "2026-11-07T00:55:06.247Z",
+  "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+  "files": [
+    {
+      "path": "docs/evidence/visual/origins-03-1440.png",
+      "sha256": "31831385746cbe85b423b0077436a218da2f0d9520084dabd9ace4bbcdf3a565",
+      "width": 1425,
+      "height": 2563
+    },
+    {
+      "path": "docs/evidence/visual/origins-03-1440-section.png",
+      "sha256": "cd9348e1376c673bee9bc3b6ed0608b261f58413e3e32767f22dc5b271217843",
+      "width": 1425,
+      "height": 520
+    },
+    {
+      "path": "docs/evidence/visual/origins-03-768.png",
+      "sha256": "e2fdb41883474b257dda88fed10e26e21fcf969a3f188e5c15a9caac93b6c67c",
+      "width": 753,
+      "height": 3599
+    },
+    {
+      "path": "docs/evidence/visual/origins-03-768-section.png",
+      "sha256": "ecd2ba69eda9f7b4c02ba0df9b01e2ff94e8cec90c5f64a67bb4b0baf186eb3a",
+      "width": 753,
+      "height": 884
+    },
+    {
+      "path": "docs/evidence/visual/origins-03-390.png",
+      "sha256": "82182ce98b427e02d49126e75d887a2cd094959655c7c6793cb0fd5301a895f1",
+      "width": 375,
+      "height": 4218
+    },
+    {
+      "path": "docs/evidence/visual/origins-03-390-section.png",
+      "sha256": "404eb218433511df2da5b43426e786068f341d9de834895a512680ee33b078e2",
+      "width": 375,
+      "height": 994
+    },
+    {
+      "path": "docs/evidence/visual/origins-03-320.png",
+      "sha256": "b0176a87c3fd4c70b0dcd97d92a8b5e5277010cce3e153a87f8a04cd3b506f9f",
+      "width": 305,
+      "height": 4421
+    },
+    {
+      "path": "docs/evidence/visual/origins-03-320-section.png",
+      "sha256": "24cd86321373b404703269aff7d52ce78faa053b9c9eb7855664d625f0467ece",
+      "width": 305,
+      "height": 1097
+    },
+    {
+      "path": "docs/evidence/visual/origins-03-1440-zoom200.png",
+      "sha256": "1de1fb5b7fd83a58be99ae89f9219ec547ac7132c523f5797359fd76e9d87241",
+      "width": 1424,
+      "height": 7286
+    },
+    {
+      "path": "docs/evidence/visual/origins-03-1440-zoom200-section.png",
+      "sha256": "cb49865a0a1e7b9b6bfcf6f57a87a07da1b9ec64724945f3d4ba39768253be26",
+      "width": 1425,
+      "height": 1816
+    }
+  ]
+}

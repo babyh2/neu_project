@@ -1,0 +1,98 @@
+/* Estimated from frame 2004:62; supplied artwork and fonts remain pending. */
+.rice-origins-hero {
+  position: relative;
+  min-width: 0;
+  border-bottom: 12px solid var(--olive);
+  background: var(--background);
+}
+
+.rice-origins-hero-inner {
+  position: relative;
+  z-index: 1;
+  padding-block: 73px 220px;
+  min-height: 533px;
+}
+
+.rice-origins-hero-eyebrow {
+  margin: 0 0 12px;
+  font: 500 14px/1.4 var(--font-body);
+  letter-spacing: 0.03em;
+}
+
+.rice-origins-hero-heading {
+  max-width: 690px;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font: 700 clamp(48px, 5.4vw, 78px)/1.2 var(--font-heading);
+  letter-spacing: -0.025em;
+}
+
+.rice-origins-hero-heading span {
+  display: block;
+  color: var(--gold-ink);
+}
+
+.rice-origins-hero-artwork {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: 210px;
+  pointer-events: none;
+}
+
+.rice-origins-hero-artwork .asset-placeholder {
+  border: 0;
+  background: linear-gradient(to top, #b5bf8259, transparent);
+}
+
+.rice-origins-hero-artwork img {
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+@media (max-width: 600px) {
+  .rice-origins-hero-inner {
+    width: calc(100% - 36px);
+    min-height: 550px;
+    padding-block: 58px 210px;
+  }
+
+  .rice-origins-hero-eyebrow {
+    font-size: 12px;
+  }
+
+  .rice-origins-hero-heading {
+    font-size: clamp(38px, 11vw, 54px);
+  }
+
+  .rice-origins-hero-artwork {
+    height: 190px;
+  }
+}
+
+.rice-origins-hero {
+  overflow: hidden;
+  background-image: var(--paper-texture);
+  background-position: center -90px;
+  background-size: 1440px auto;
+}
+.rice-origins-hero-artwork {
+  inset: auto 0 0;
+  height: auto;
+  aspect-ratio: 1440 / 623;
+}
+.rice-origins-hero-artwork img {
+  object-fit: contain;
+}
+@media (max-width: 850px) {
+  .rice-origins-hero-inner {
+    min-height: 0;
+    padding-block: 54px 26px;
+  }
+  .rice-origins-hero-heading {
+    font-size: clamp(38px, 6vw, 64px);
+  }
+  .rice-origins-hero-artwork {
+    position: relative;
+  }
+}

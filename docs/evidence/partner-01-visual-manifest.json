@@ -1,0 +1,196 @@
+{
+  "checked_at": "2026-11-07T01:28:49.795Z",
+  "snapshot": "60137c23bd005f097fc2dd20f0b36ebd6876a9c39ecf9fb69fc754a55e5e87dc",
+  "screenshots": [
+    {
+      "path": "docs/evidence/visual/partner-01-1440.png",
+      "sha256": "f20fc9f3e8130e9e92445d60d49585bf079dc8b909f12c1b9bf58aed569ce1b4",
+      "bytes": 167119,
+      "width": 1440,
+      "height": 1825
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-320.png",
+      "sha256": "e800877b470df731248bf7e0d1b7e2001f4d1f6af3e72ba7d794edefeb45e628",
+      "bytes": 123207,
+      "width": 320,
+      "height": 2747
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-390.png",
+      "sha256": "9b942fe0c008b4b76fd963355dab4828d104250ef0d82a3f4f5775e0e4a0785c",
+      "bytes": 123841,
+      "width": 390,
+      "height": 2457
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-768.png",
+      "sha256": "a3b551500a54e513e6382eeb18ab7d49f826cdc49cdbd6c9e0edc008a546ac5e",
+      "bytes": 130098,
+      "width": 768,
+      "height": 2293
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-after-home-1440.png",
+      "sha256": "17232a17d104d118df6c88c599c556fd4b3519f44b255b7802814756e7d7fce8",
+      "bytes": 805641,
+      "width": 1425,
+      "height": 5051
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-after-home-390.png",
+      "sha256": "6033577247fbf62fadf49364e30acaa4540aa96fe9169df229ac4ff1127dfdbc",
+      "bytes": 632885,
+      "width": 375,
+      "height": 7330
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-after-products-1440.png",
+      "sha256": "b02e6231f7e6adc530232b12afdb361538dffdad30b614fad460e1fc43e66001",
+      "bytes": 647427,
+      "width": 1425,
+      "height": 3942
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-after-products-390.png",
+      "sha256": "d0ebd55994d7f54e65ba5a9bac15a89fa222e8a92e335422aad243b77028f44d",
+      "bytes": 539310,
+      "width": 375,
+      "height": 6096
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-after-rice-origins-1440.png",
+      "sha256": "31831385746cbe85b423b0077436a218da2f0d9520084dabd9ace4bbcdf3a565",
+      "bytes": 336662,
+      "width": 1425,
+      "height": 2563
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-after-rice-origins-390.png",
+      "sha256": "82182ce98b427e02d49126e75d887a2cd094959655c7c6793cb0fd5301a895f1",
+      "bytes": 240852,
+      "width": 375,
+      "height": 4218
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-before-home-1440.png",
+      "sha256": "17232a17d104d118df6c88c599c556fd4b3519f44b255b7802814756e7d7fce8",
+      "bytes": 805641,
+      "width": 1425,
+      "height": 5051
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-before-home-390.png",
+      "sha256": "6033577247fbf62fadf49364e30acaa4540aa96fe9169df229ac4ff1127dfdbc",
+      "bytes": 632885,
+      "width": 375,
+      "height": 7330
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-before-products-1440.png",
+      "sha256": "b02e6231f7e6adc530232b12afdb361538dffdad30b614fad460e1fc43e66001",
+      "bytes": 647427,
+      "width": 1425,
+      "height": 3942
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-before-products-390.png",
+      "sha256": "d0ebd55994d7f54e65ba5a9bac15a89fa222e8a92e335422aad243b77028f44d",
+      "bytes": 539310,
+      "width": 375,
+      "height": 6096
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-before-rice-origins-1440.png",
+      "sha256": "31831385746cbe85b423b0077436a218da2f0d9520084dabd9ace4bbcdf3a565",
+      "bytes": 336662,
+      "width": 1425,
+      "height": 2563
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-before-rice-origins-390.png",
+      "sha256": "82182ce98b427e02d49126e75d887a2cd094959655c7c6793cb0fd5301a895f1",
+      "bytes": 240852,
+      "width": 375,
+      "height": 4218
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-fixture-error-1440.png",
+      "sha256": "bef1137a100c45a30accf7130910f2e696b15e9e332846affb41e2d717122060",
+      "bytes": 169193,
+      "width": 1425,
+      "height": 1825
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-fixture-error-390.png",
+      "sha256": "809d734e4d5a31d7686ce15a60cde0ae0e8659905ff5ec9978fd802150ae841e",
+      "bytes": 125543,
+      "width": 375,
+      "height": 2482
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-fixture-focus-1440.png",
+      "sha256": "2d6875c50cd0fab814a9514cb597109c77c8e9a7f0cc30ce3b388478f24149ae",
+      "bytes": 77284,
+      "width": 1425,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-fixture-focus-390.png",
+      "sha256": "715fc53b0bd5746bc1538c0ae56428662263911c5b2a29fe8e53b16a588261d6",
+      "bytes": 53406,
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-fixture-null-1440.png",
+      "sha256": "bef1137a100c45a30accf7130910f2e696b15e9e332846affb41e2d717122060",
+      "bytes": 169193,
+      "width": 1425,
+      "height": 1825
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-fixture-null-390.png",
+      "sha256": "809d734e4d5a31d7686ce15a60cde0ae0e8659905ff5ec9978fd802150ae841e",
+      "bytes": 125543,
+      "width": 375,
+      "height": 2482
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-fixture-true-1440.png",
+      "sha256": "66f49c3a03801f5ffb47ee463c9a121a09591a6566f9e803513db606e6cda326",
+      "bytes": 179248,
+      "width": 1425,
+      "height": 1825
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-fixture-true-390.png",
+      "sha256": "0382f891b4d86863ef62b4eae668377a37c11b0a7cad9f65235033326d7bc2b6",
+      "bytes": 121082,
+      "width": 375,
+      "height": 2479
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-focus-1440.png",
+      "sha256": "8895c4168c7684177aa9409d3c9ec69a677cbf4dcd44ee1827e21ead2609983e",
+      "bytes": 73300,
+      "width": 1425,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-focus-390.png",
+      "sha256": "eac9755bf8a85249bad76994e8bd4bb5fd27f04a8933a0bf9515aace7667ff7d",
+      "bytes": 52407,
+      "width": 375,
+      "height": 900
+    },
+    {
+      "path": "docs/evidence/visual/partner-01-menu-390.png",
+      "sha256": "64cca976b90fab7a576b7c1b9e792475ab836b7f2139001aaeb7cd0275c5406f",
+      "bytes": 35824,
+      "width": 375,
+      "height": 900
+    }
+  ],
+  "manual_review": "Opened Partner1440/768/390/320, menu390, fixture true/error390 and fixture focus1440; baseline/after regression validated by DOM/geometry equality. No pixel-perfect claim."
+}

@@ -1,0 +1,3619 @@
+{
+  "started_at": "2026-11-07T01:06:37.107Z",
+  "checked_at": "2026-11-07T01:07:49.104Z",
+  "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
+  "backup": "artifacts/origins04/assets.ts and links.ts",
+  "restored": {
+    "assets": {
+      "before": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6",
+      "after": "9610efa87f3562c809160dc56ecfa216dcb862c59602ed8a22942e351a27bad6"
+    },
+    "links": {
+      "before": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173",
+      "after": "333013164168a282e950807c9c26e39e5e7030f36f506f72492a5b624c39f173"
+    },
+    "publicFixtureRemoved": true
+  },
+  "assetIds": [
+    "originsHeroArtwork",
+    "originsMap",
+    "originsHaiPhong",
+    "originsNorthwest",
+    "originsDongPhu",
+    "brandLogo",
+    "certification1",
+    "certification2"
+  ],
+  "linkIds": [
+    "phone",
+    "customerCare",
+    "email",
+    "facebook",
+    "shopee",
+    "lazada",
+    "tiktok",
+    "policy1",
+    "policy2",
+    "policy3",
+    "policy4"
+  ],
+  "results": [
+    {
+      "state": "true",
+      "path": "/rice-origins",
+      "width": 1440,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><img src=\"/assets/qa-origins04.svg\" alt=\"Bao Minh\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <a class=\"\" href=\"/products\">0906325885</a></p><p><strong>CSKH:</strong> <a class=\"\" href=\"/products\">1900558863</a></p><p><strong>Email:</strong> <a class=\"\" href=\"/products\">bm@gaobaominh.vn</a></p><div class=\"footer-social\"><a class=\"social-link\" href=\"/products\">Facebook</a><a class=\"social-link\" href=\"/products\">Shopee</a><a class=\"social-link\" href=\"/products\">Lazada</a><a class=\"social-link\" href=\"/products\">TikTok</a></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Certification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Verification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 1425,
+        "height": 412.5
+      },
+      "footerLinks": [
+        {
+          "text": "BAO MINH",
+          "href": "/"
+        },
+        {
+          "text": "0906325885",
+          "href": "/products"
+        },
+        {
+          "text": "1900558863",
+          "href": "/products"
+        },
+        {
+          "text": "bm@gaobaominh.vn",
+          "href": "/products"
+        },
+        {
+          "text": "Facebook",
+          "href": "/products"
+        },
+        {
+          "text": "Shopee",
+          "href": "/products"
+        },
+        {
+          "text": "Lazada",
+          "href": "/products"
+        },
+        {
+          "text": "TikTok",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        }
+      ],
+      "pending": 0,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 187.5,
+            "y": 26,
+            "width": 32,
+            "height": 38
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame rice-origins-hero-artwork",
+          "rect": {
+            "x": 0,
+            "y": 413,
+            "width": 1425,
+            "height": 210
+          },
+          "hidden": "true",
+          "alt": "",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame rice-origins-regions-map",
+          "rect": {
+            "x": 187.5,
+            "y": 927.265625,
+            "width": 473.484375,
+            "height": 424.78125
+          },
+          "hidden": null,
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 712.984375,
+            "y": 947.265625,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Chi Minh - Hai Phong",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 712.984375,
+            "y": 1136.265625,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Lao Cai - Dien Bien",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 712.984375,
+            "y": 1325.265625,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Dong Phu - Ha Noi",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 187.5,
+            "y": 2144.4375,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1038.34375,
+            "y": 2204.234375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1133.34375,
+            "y": 2204.234375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        }
+      ],
+      "hero": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 545
+      },
+      "heading": {
+        "x": 187.5,
+        "y": 194.59375,
+        "width": 690,
+        "height": 186.625
+      },
+      "regionCards": [
+        {
+          "text": "COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 692.984375,
+            "y": 927.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1116.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1305.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        }
+      ],
+      "factorCards": [
+        {
+          "text": "Natural conditionsDocument soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "rect": {
+            "x": 187.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Local knowledgeShow the farmers, cooperative and traditional practices that are part of each growing story",
+          "rect": {
+            "x": 545.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Rice characterExplain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "rect": {
+            "x": 903.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          }
+        }
+      ],
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": [],
+      "focus": [
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/",
+          "text": "BAO MINH",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "0906325885",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "1900558863",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "bm@gaobaominh.vn",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Facebook",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Shopee",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Lazada",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "TikTok",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        }
+      ],
+      "clicked": {
+        "path": "/products",
+        "title": "Product | Bao Minh"
+      },
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-true-rice-origins-1440.png",
+        "docs/evidence/visual/origins-04-fixture-true-rice-origins-1440-page.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "true",
+      "path": "/rice-origins",
+      "width": 390,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><img src=\"/assets/qa-origins04.svg\" alt=\"Bao Minh\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <a class=\"\" href=\"/products\">0906325885</a></p><p><strong>CSKH:</strong> <a class=\"\" href=\"/products\">1900558863</a></p><p><strong>Email:</strong> <a class=\"\" href=\"/products\">bm@gaobaominh.vn</a></p><div class=\"footer-social\"><a class=\"social-link\" href=\"/products\">Facebook</a><a class=\"social-link\" href=\"/products\">Shopee</a><a class=\"social-link\" href=\"/products\">Lazada</a><a class=\"social-link\" href=\"/products\">TikTok</a></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Certification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Verification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 375,
+        "height": 740.578125
+      },
+      "footerLinks": [
+        {
+          "text": "BAO MINH",
+          "href": "/"
+        },
+        {
+          "text": "0906325885",
+          "href": "/products"
+        },
+        {
+          "text": "1900558863",
+          "href": "/products"
+        },
+        {
+          "text": "bm@gaobaominh.vn",
+          "href": "/products"
+        },
+        {
+          "text": "Facebook",
+          "href": "/products"
+        },
+        {
+          "text": "Shopee",
+          "href": "/products"
+        },
+        {
+          "text": "Lazada",
+          "href": "/products"
+        },
+        {
+          "text": "TikTok",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        }
+      ],
+      "pending": 0,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 18,
+            "y": 20.5,
+            "width": 28,
+            "height": 31
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame rice-origins-hero-artwork",
+          "rect": {
+            "x": 0,
+            "y": 432,
+            "width": 375,
+            "height": 190
+          },
+          "hidden": "true",
+          "alt": "",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame rice-origins-regions-map",
+          "rect": {
+            "x": 18,
+            "y": 970.359375,
+            "width": 339,
+            "height": 304.125
+          },
+          "hidden": null,
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 38,
+            "y": 1326.484375,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Chi Minh - Hai Phong",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 38,
+            "y": 1668.078125,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Lao Cai - Dien Bien",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 38,
+            "y": 2009.671875,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Dong Phu - Ha Noi",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 18,
+            "y": 3412.625,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 18,
+            "y": 3962.71875,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 113,
+            "y": 3962.71875,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        }
+      ],
+      "hero": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 562
+      },
+      "heading": {
+        "x": 18,
+        "y": 158.796875,
+        "width": 339,
+        "height": 154.453125
+      },
+      "regionCards": [
+        {
+          "text": "COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1306.484375,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1648.078125,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 1989.671875,
+            "width": 339,
+            "height": 325.59375
+          }
+        }
+      ],
+      "factorCards": [
+        {
+          "text": "Natural conditionsDocument soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "rect": {
+            "x": 18,
+            "y": 2647.234375,
+            "width": 339,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Local knowledgeShow the farmers, cooperative and traditional practices that are part of each growing story",
+          "rect": {
+            "x": 18,
+            "y": 2876.03125,
+            "width": 339,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Rice characterExplain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "rect": {
+            "x": 18,
+            "y": 3104.828125,
+            "width": 339,
+            "height": 204.796875
+          }
+        }
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": [],
+      "focus": [
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/",
+          "text": "BAO MINH",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "0906325885",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "1900558863",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "bm@gaobaominh.vn",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Facebook",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Shopee",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Lazada",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "TikTok",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        }
+      ],
+      "clicked": {
+        "path": "/products",
+        "title": "Product | Bao Minh"
+      },
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-true-rice-origins-390.png",
+        "docs/evidence/visual/origins-04-fixture-true-rice-origins-390-page.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "true",
+      "path": "/",
+      "width": 1440,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><img src=\"/assets/qa-origins04.svg\" alt=\"Bao Minh\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <a class=\"\" href=\"/products\">0906325885</a></p><p><strong>CSKH:</strong> <a class=\"\" href=\"/products\">1900558863</a></p><p><strong>Email:</strong> <a class=\"\" href=\"/products\">bm@gaobaominh.vn</a></p><div class=\"footer-social\"><a class=\"social-link\" href=\"/products\">Facebook</a><a class=\"social-link\" href=\"/products\">Shopee</a><a class=\"social-link\" href=\"/products\">Lazada</a><a class=\"social-link\" href=\"/products\">TikTok</a></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Certification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Verification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 1425,
+        "height": 412.5
+      },
+      "footerLinks": [
+        {
+          "text": "BAO MINH",
+          "href": "/"
+        },
+        {
+          "text": "0906325885",
+          "href": "/products"
+        },
+        {
+          "text": "1900558863",
+          "href": "/products"
+        },
+        {
+          "text": "bm@gaobaominh.vn",
+          "href": "/products"
+        },
+        {
+          "text": "Facebook",
+          "href": "/products"
+        },
+        {
+          "text": "Shopee",
+          "href": "/products"
+        },
+        {
+          "text": "Lazada",
+          "href": "/products"
+        },
+        {
+          "text": "TikTok",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        }
+      ],
+      "pending": 0,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 187.5,
+            "y": 26,
+            "width": 32,
+            "height": 38
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 187.5,
+            "y": 4632.3125,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1038.34375,
+            "y": 4692.109375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1133.34375,
+            "y": 4692.109375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": [],
+      "focus": [
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/",
+          "text": "BAO MINH",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "0906325885",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "1900558863",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "bm@gaobaominh.vn",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Facebook",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Shopee",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Lazada",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "TikTok",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        }
+      ],
+      "clicked": {
+        "path": "/products",
+        "title": "Product | Bao Minh"
+      },
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-true-home-1440.png"
+      ],
+      "events": [
+        {
+          "method": "Network.loadingFailed",
+          "params": {
+            "requestId": "57304.368",
+            "timestamp": 901548.92894,
+            "type": "Fetch",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        }
+      ]
+    },
+    {
+      "state": "true",
+      "path": "/",
+      "width": 390,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><img src=\"/assets/qa-origins04.svg\" alt=\"Bao Minh\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <a class=\"\" href=\"/products\">0906325885</a></p><p><strong>CSKH:</strong> <a class=\"\" href=\"/products\">1900558863</a></p><p><strong>Email:</strong> <a class=\"\" href=\"/products\">bm@gaobaominh.vn</a></p><div class=\"footer-social\"><a class=\"social-link\" href=\"/products\">Facebook</a><a class=\"social-link\" href=\"/products\">Shopee</a><a class=\"social-link\" href=\"/products\">Lazada</a><a class=\"social-link\" href=\"/products\">TikTok</a></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Certification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Verification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 375,
+        "height": 740.578125
+      },
+      "footerLinks": [
+        {
+          "text": "BAO MINH",
+          "href": "/"
+        },
+        {
+          "text": "0906325885",
+          "href": "/products"
+        },
+        {
+          "text": "1900558863",
+          "href": "/products"
+        },
+        {
+          "text": "bm@gaobaominh.vn",
+          "href": "/products"
+        },
+        {
+          "text": "Facebook",
+          "href": "/products"
+        },
+        {
+          "text": "Shopee",
+          "href": "/products"
+        },
+        {
+          "text": "Lazada",
+          "href": "/products"
+        },
+        {
+          "text": "TikTok",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        }
+      ],
+      "pending": 0,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 18,
+            "y": 20.5,
+            "width": 28,
+            "height": 31
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 18,
+            "y": 6524.6875,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 18,
+            "y": 7074.78125,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 113,
+            "y": 7074.78125,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": [],
+      "focus": [
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/",
+          "text": "BAO MINH",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "0906325885",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "1900558863",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "bm@gaobaominh.vn",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Facebook",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Shopee",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Lazada",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "TikTok",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        }
+      ],
+      "clicked": {
+        "path": "/products",
+        "title": "Product | Bao Minh"
+      },
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-true-home-390.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "true",
+      "path": "/products",
+      "width": 1440,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><img src=\"/assets/qa-origins04.svg\" alt=\"Bao Minh\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <a class=\"\" href=\"/products\">0906325885</a></p><p><strong>CSKH:</strong> <a class=\"\" href=\"/products\">1900558863</a></p><p><strong>Email:</strong> <a class=\"\" href=\"/products\">bm@gaobaominh.vn</a></p><div class=\"footer-social\"><a class=\"social-link\" href=\"/products\">Facebook</a><a class=\"social-link\" href=\"/products\">Shopee</a><a class=\"social-link\" href=\"/products\">Lazada</a><a class=\"social-link\" href=\"/products\">TikTok</a></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Certification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Verification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 1425,
+        "height": 412.5
+      },
+      "footerLinks": [
+        {
+          "text": "BAO MINH",
+          "href": "/"
+        },
+        {
+          "text": "0906325885",
+          "href": "/products"
+        },
+        {
+          "text": "1900558863",
+          "href": "/products"
+        },
+        {
+          "text": "bm@gaobaominh.vn",
+          "href": "/products"
+        },
+        {
+          "text": "Facebook",
+          "href": "/products"
+        },
+        {
+          "text": "Shopee",
+          "href": "/products"
+        },
+        {
+          "text": "Lazada",
+          "href": "/products"
+        },
+        {
+          "text": "TikTok",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        }
+      ],
+      "pending": 0,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 187.5,
+            "y": 26,
+            "width": 32,
+            "height": 38
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 187.5,
+            "y": 3523.59375,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1038.34375,
+            "y": 3583.390625,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1133.34375,
+            "y": 3583.390625,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": [],
+      "focus": [
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/",
+          "text": "BAO MINH",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "0906325885",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "1900558863",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "bm@gaobaominh.vn",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Facebook",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Shopee",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Lazada",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "TikTok",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        }
+      ],
+      "clicked": {
+        "path": "/products",
+        "title": "Product | Bao Minh"
+      },
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-true-products-1440.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "true",
+      "path": "/products",
+      "width": 390,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><img src=\"/assets/qa-origins04.svg\" alt=\"Bao Minh\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <a class=\"\" href=\"/products\">0906325885</a></p><p><strong>CSKH:</strong> <a class=\"\" href=\"/products\">1900558863</a></p><p><strong>Email:</strong> <a class=\"\" href=\"/products\">bm@gaobaominh.vn</a></p><div class=\"footer-social\"><a class=\"social-link\" href=\"/products\">Facebook</a><a class=\"social-link\" href=\"/products\">Shopee</a><a class=\"social-link\" href=\"/products\">Lazada</a><a class=\"social-link\" href=\"/products\">TikTok</a></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-policy\"><h2>POLICIES</h2><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a><a class=\"\" href=\"/products\">Privacy Policy</a></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Certification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span><span class=\"asset-frame certification-image\"><img src=\"/assets/qa-origins04.svg\" alt=\"Verification artwork pending\" loading=\"lazy\" width=\"739\" height=\"663\"></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 375,
+        "height": 740.578125
+      },
+      "footerLinks": [
+        {
+          "text": "BAO MINH",
+          "href": "/"
+        },
+        {
+          "text": "0906325885",
+          "href": "/products"
+        },
+        {
+          "text": "1900558863",
+          "href": "/products"
+        },
+        {
+          "text": "bm@gaobaominh.vn",
+          "href": "/products"
+        },
+        {
+          "text": "Facebook",
+          "href": "/products"
+        },
+        {
+          "text": "Shopee",
+          "href": "/products"
+        },
+        {
+          "text": "Lazada",
+          "href": "/products"
+        },
+        {
+          "text": "TikTok",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "/products"
+        }
+      ],
+      "pending": 0,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 18,
+            "y": 20.5,
+            "width": 28,
+            "height": 31
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 18,
+            "y": 5290.546875,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 18,
+            "y": 5840.640625,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 113,
+            "y": 5840.640625,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending",
+          "loaded": true,
+          "placeholder": false
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": [],
+      "focus": [
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/",
+          "text": "BAO MINH",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "0906325885",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "1900558863",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "bm@gaobaominh.vn",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Facebook",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Shopee",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Lazada",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "TikTok",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        },
+        {
+          "tag": "A",
+          "footer": true,
+          "href": "/products",
+          "text": "Privacy Policy",
+          "visible": true,
+          "outline": "solid",
+          "width": "3px"
+        }
+      ],
+      "clicked": {
+        "path": "/products",
+        "title": "Product | Bao Minh"
+      },
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-true-products-390.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "null",
+      "path": "/rice-origins",
+      "width": 1440,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 1425,
+        "height": 488.890625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 187.5,
+            "y": 26,
+            "width": 32,
+            "height": 38
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-hero-artwork",
+          "rect": {
+            "x": 0,
+            "y": 413,
+            "width": 1425,
+            "height": 210
+          },
+          "hidden": "true",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-regions-map",
+          "rect": {
+            "x": 187.5,
+            "y": 927.265625,
+            "width": 473.484375,
+            "height": 424.78125
+          },
+          "hidden": null,
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 712.984375,
+            "y": 947.265625,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 712.984375,
+            "y": 1136.265625,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 712.984375,
+            "y": 1325.265625,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 187.5,
+            "y": 2144.4375,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1038.34375,
+            "y": 2204.234375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1133.34375,
+            "y": 2204.234375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 545
+      },
+      "heading": {
+        "x": 187.5,
+        "y": 194.59375,
+        "width": 690,
+        "height": 186.625
+      },
+      "regionCards": [
+        {
+          "text": "COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 692.984375,
+            "y": 927.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1116.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1305.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        }
+      ],
+      "factorCards": [
+        {
+          "text": "Natural conditionsDocument soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "rect": {
+            "x": 187.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Local knowledgeShow the farmers, cooperative and traditional practices that are part of each growing story",
+          "rect": {
+            "x": 545.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Rice characterExplain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "rect": {
+            "x": 903.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          }
+        }
+      ],
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-null-rice-origins-1440.png",
+        "docs/evidence/visual/origins-04-fixture-null-rice-origins-1440-page.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "null",
+      "path": "/rice-origins",
+      "width": 390,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 375,
+        "height": 860.15625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 18,
+            "y": 20.5,
+            "width": 28,
+            "height": 31
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-hero-artwork",
+          "rect": {
+            "x": 0,
+            "y": 432,
+            "width": 375,
+            "height": 190
+          },
+          "hidden": "true",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-regions-map",
+          "rect": {
+            "x": 18,
+            "y": 970.359375,
+            "width": 339,
+            "height": 304.125
+          },
+          "hidden": null,
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 38,
+            "y": 1326.484375,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 38,
+            "y": 1668.078125,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 38,
+            "y": 2009.671875,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 18,
+            "y": 3412.625,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 18,
+            "y": 4082.296875,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 113,
+            "y": 4082.296875,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 562
+      },
+      "heading": {
+        "x": 18,
+        "y": 158.796875,
+        "width": 339,
+        "height": 154.453125
+      },
+      "regionCards": [
+        {
+          "text": "COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1306.484375,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1648.078125,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 1989.671875,
+            "width": 339,
+            "height": 325.59375
+          }
+        }
+      ],
+      "factorCards": [
+        {
+          "text": "Natural conditionsDocument soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "rect": {
+            "x": 18,
+            "y": 2647.234375,
+            "width": 339,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Local knowledgeShow the farmers, cooperative and traditional practices that are part of each growing story",
+          "rect": {
+            "x": 18,
+            "y": 2876.03125,
+            "width": 339,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Rice characterExplain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "rect": {
+            "x": 18,
+            "y": 3104.828125,
+            "width": 339,
+            "height": 204.796875
+          }
+        }
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-null-rice-origins-390.png",
+        "docs/evidence/visual/origins-04-fixture-null-rice-origins-390-page.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "null",
+      "path": "/",
+      "width": 1440,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 1425,
+        "height": 488.890625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 187.5,
+            "y": 26,
+            "width": 32,
+            "height": 38
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 187.5,
+            "y": 4632.3125,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1038.34375,
+            "y": 4692.109375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1133.34375,
+            "y": 4692.109375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-null-home-1440.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "null",
+      "path": "/",
+      "width": 390,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 375,
+        "height": 860.15625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 18,
+            "y": 20.5,
+            "width": 28,
+            "height": 31
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 18,
+            "y": 6524.6875,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 18,
+            "y": 7194.359375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 113,
+            "y": 7194.359375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-null-home-390.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "null",
+      "path": "/products",
+      "width": 1440,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 1425,
+        "height": 488.890625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 187.5,
+            "y": 26,
+            "width": 32,
+            "height": 38
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 187.5,
+            "y": 3523.59375,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1038.34375,
+            "y": 3583.390625,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1133.34375,
+            "y": 3583.390625,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-null-products-1440.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "null",
+      "path": "/products",
+      "width": 390,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 375,
+        "height": 860.15625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 18,
+            "y": 20.5,
+            "width": 28,
+            "height": 31
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 18,
+            "y": 5290.546875,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 18,
+            "y": 5960.21875,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 113,
+            "y": 5960.21875,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-null-products-390.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "error",
+      "path": "/rice-origins",
+      "width": 1440,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 1425,
+        "height": 488.890625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 187.5,
+            "y": 26,
+            "width": 32,
+            "height": 38
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-hero-artwork",
+          "rect": {
+            "x": 0,
+            "y": 413,
+            "width": 1425,
+            "height": 210
+          },
+          "hidden": "true",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-regions-map",
+          "rect": {
+            "x": 187.5,
+            "y": 927.265625,
+            "width": 473.484375,
+            "height": 424.78125
+          },
+          "hidden": null,
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 712.984375,
+            "y": 947.265625,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 712.984375,
+            "y": 1136.265625,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 712.984375,
+            "y": 1325.265625,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 187.5,
+            "y": 2144.4375,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1038.34375,
+            "y": 2204.234375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1133.34375,
+            "y": 2204.234375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": {
+        "x": 0,
+        "y": 90,
+        "width": 1425,
+        "height": 545
+      },
+      "heading": {
+        "x": 187.5,
+        "y": 194.59375,
+        "width": 690,
+        "height": 186.625
+      },
+      "regionCards": [
+        {
+          "text": "COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 692.984375,
+            "y": 927.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1116.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        },
+        {
+          "text": "ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 692.984375,
+            "y": 1305.265625,
+            "width": 544.5,
+            "height": 173
+          }
+        }
+      ],
+      "factorCards": [
+        {
+          "text": "Natural conditionsDocument soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "rect": {
+            "x": 187.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Local knowledgeShow the farmers, cooperative and traditional practices that are part of each growing story",
+          "rect": {
+            "x": 545.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Rice characterExplain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "rect": {
+            "x": 903.5,
+            "y": 1793.640625,
+            "width": 334,
+            "height": 204.796875
+          }
+        }
+      ],
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-error-rice-origins-1440.png",
+        "docs/evidence/visual/origins-04-fixture-error-rice-origins-1440-page.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "error",
+      "path": "/rice-origins",
+      "width": 390,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 375,
+        "height": 860.15625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 18,
+            "y": 20.5,
+            "width": 28,
+            "height": 31
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-hero-artwork",
+          "rect": {
+            "x": 0,
+            "y": 432,
+            "width": 375,
+            "height": 190
+          },
+          "hidden": "true",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-regions-map",
+          "rect": {
+            "x": 18,
+            "y": 970.359375,
+            "width": 339,
+            "height": 304.125
+          },
+          "hidden": null,
+          "alt": "Illustrative map showing the Hai Phong, Northwest and Dong Phu growing areas — Map image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 38,
+            "y": 1326.484375,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Chi Minh - Hai Phong — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 38,
+            "y": 1668.078125,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Lao Cai - Dien Bien — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame rice-origins-region-image",
+          "rect": {
+            "x": 38,
+            "y": 2009.671875,
+            "width": 135,
+            "height": 133
+          },
+          "hidden": null,
+          "alt": "Rice growing area in Dong Phu - Ha Noi — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 18,
+            "y": 3412.625,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 18,
+            "y": 4082.296875,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 113,
+            "y": 4082.296875,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": {
+        "x": 0,
+        "y": 72,
+        "width": 375,
+        "height": 562
+      },
+      "heading": {
+        "x": 18,
+        "y": 158.796875,
+        "width": 339,
+        "height": 154.453125
+      },
+      "regionCards": [
+        {
+          "text": "COASTAL FIELDSChi Minh - Hai PhongFeatured rice: ST25 Ruộng RươiRice cultivation associated with the local rice-ragworm ecosystem and alluvial soil.",
+          "rect": {
+            "x": 18,
+            "y": 1306.484375,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "NORTHWEST HIGHLANDSLao Cai - Dien BienFeatured rice: Séng Cù KhoángA highland rice story shaped by local varieties and traditional farming practices.",
+          "rect": {
+            "x": 18,
+            "y": 1648.078125,
+            "width": 339,
+            "height": 325.59375
+          }
+        },
+        {
+          "text": "ORGANIC GROWING AREADONG PHU - HA NOIFeatured rice: Organic JaponicaA growing-area collaboration and an organic rice story to document in more detail.",
+          "rect": {
+            "x": 18,
+            "y": 1989.671875,
+            "width": 339,
+            "height": 325.59375
+          }
+        }
+      ],
+      "factorCards": [
+        {
+          "text": "Natural conditionsDocument soil, water, climate, terrain and the local conditions relevant to each rice-growing area.",
+          "rect": {
+            "x": 18,
+            "y": 2647.234375,
+            "width": 339,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Local knowledgeShow the farmers, cooperative and traditional practices that are part of each growing story",
+          "rect": {
+            "x": 18,
+            "y": 2876.03125,
+            "width": 339,
+            "height": 204.796875
+          }
+        },
+        {
+          "text": "Rice characterExplain how the variety, growing region and cooking characteristics come together in the final grain.",
+          "rect": {
+            "x": 18,
+            "y": 3104.828125,
+            "width": 339,
+            "height": 204.796875
+          }
+        }
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-error-rice-origins-390.png",
+        "docs/evidence/visual/origins-04-fixture-error-rice-origins-390-page.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "error",
+      "path": "/",
+      "width": 1440,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 1425,
+        "height": 488.890625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 187.5,
+            "y": 26,
+            "width": 32,
+            "height": 38
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 187.5,
+            "y": 4632.3125,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1038.34375,
+            "y": 4692.109375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1133.34375,
+            "y": 4692.109375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-error-home-1440.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "error",
+      "path": "/",
+      "width": 390,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 375,
+        "height": 860.15625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 18,
+            "y": 20.5,
+            "width": 28,
+            "height": 31
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 18,
+            "y": 6524.6875,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 18,
+            "y": 7194.359375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 113,
+            "y": 7194.359375,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-error-home-390.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "error",
+      "path": "/products",
+      "width": 1440,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 1425,
+        "height": 488.890625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 187.5,
+            "y": 26,
+            "width": 32,
+            "height": 38
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 187.5,
+            "y": 3523.59375,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1038.34375,
+            "y": 3583.390625,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 1133.34375,
+            "y": 3583.390625,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-error-products-1440.png"
+      ],
+      "events": []
+    },
+    {
+      "state": "error",
+      "path": "/products",
+      "width": 390,
+      "footer": "<footer class=\"site-footer\"><div class=\"page-container footer-grid\"><div class=\"footer-contact\"><a class=\"footer-brand\" href=\"/\"><span class=\"asset-frame footer-logo\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Bao Minh — Image pending\"><span>Image pending</span></span></span><span>BAO MINH</span></a><p><strong>Address:</strong> <!-- -->123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam</p><p><strong>Điện thoại:</strong> <span class=\"\" aria-disabled=\"true\">0906325885<span class=\"pending-label\">Coming soon</span></span></p><p><strong>CSKH:</strong> <span class=\"\" aria-disabled=\"true\">1900558863<span class=\"pending-label\">Coming soon</span></span></p><p><strong>Email:</strong> <span class=\"\" aria-disabled=\"true\">bm@gaobaominh.vn<span class=\"pending-label\">Coming soon</span></span></p><div class=\"footer-social\"><span class=\"social-link\" aria-disabled=\"true\">Facebook<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Shopee<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">Lazada<span class=\"pending-label\">Coming soon</span></span><span class=\"social-link\" aria-disabled=\"true\">TikTok<span class=\"pending-label\">Coming soon</span></span></div></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-policy\"><h2>POLICIES</h2><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span><span class=\"\" aria-disabled=\"true\">Privacy Policy<span class=\"pending-label\">Coming soon</span></span></div><div class=\"footer-certification\"><h2>CERTIFICATION</h2><div><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Certification artwork pending — Certification pending\"><span>Certification pending</span></span></span><span class=\"asset-frame certification-image\"><span class=\"asset-placeholder\" role=\"img\" aria-label=\"Verification artwork pending — Certification pending\"><span>Certification pending</span></span></span></div></div></div></footer>",
+      "footerRect": {
+        "width": 375,
+        "height": 860.15625
+      },
+      "footerLinks": [
+        {
+          "text": "Image pendingBAO MINH",
+          "href": "/"
+        }
+      ],
+      "pending": 15,
+      "nested": false,
+      "images": [
+        {
+          "class": "asset-frame brand-image",
+          "rect": {
+            "x": 18,
+            "y": 20.5,
+            "width": 28,
+            "height": 31
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Bao Minh logo pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame footer-logo",
+          "rect": {
+            "x": 18,
+            "y": 5290.546875,
+            "width": 43,
+            "height": 45
+          },
+          "hidden": null,
+          "alt": "Bao Minh — Image pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 18,
+            "y": 5960.21875,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Certification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        },
+        {
+          "class": "asset-frame certification-image",
+          "rect": {
+            "x": 113,
+            "y": 5960.21875,
+            "width": 86,
+            "height": 70.484375
+          },
+          "hidden": null,
+          "alt": "Verification artwork pending — Certification pending",
+          "loaded": false,
+          "placeholder": true
+        }
+      ],
+      "hero": null,
+      "heading": null,
+      "regionCards": [],
+      "factorCards": [],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": [],
+      "focus": null,
+      "clicked": null,
+      "screenshots": [
+        "docs/evidence/visual/origins-04-fixture-error-products-390.png"
+      ],
+      "events": []
+    }
+  ]
+}
