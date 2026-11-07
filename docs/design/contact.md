@@ -1,3 +1,5 @@
+> Chủ dự án duyệt ngày 2026-11-07: nhúng Google Maps bằng kích thước khung nhập liệu, theo [contract cập nhật](../contracts.md). Giới hạn no-map bên dưới là baseline lịch sử. Form tiếp tục demo local.
+
 # Contact — đặc tả đã đối chiếu Figma context và screenshot
 
 [Figma2004:78](https://www.figma.com/design/DIheyYC86d4X7oJ9LxJWrt/Website-reBeat?node-id=2004-78),1440×1651; [XML nguồn](../reference/contact-metadata.xml). Đã nhận context đầy đủ và [PNG1440×1651](../reference/contact-current.png), mở xem đối chiếu ngày2026-11-07. [Context prototype bỏ URL tạm](../reference/contact-design-context.txt). Không suy ra bản đồ chỉ vì khoảng trống phải.

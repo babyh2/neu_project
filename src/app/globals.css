@@ -38,6 +38,42 @@ button:focus-visible {
   outline: 3px solid var(--gold);
   outline-offset: 4px;
 }
+/* Lift only working controls; article links move their whole card once. */
+:where(a[href]:not(.card-cover-link), button:enabled:not([aria-disabled="true"])) {
+  display: inline-block;
+}
+:where(
+  a[href]:not(.card-cover-link),
+  button:enabled:not([aria-disabled="true"]),
+  .product-collection-card:has(a[href]),
+  .insight-card:has(a[href])
+) {
+  transition:
+    translate 160ms ease,
+    opacity 160ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  :where(
+    a[href]:not(.card-cover-link),
+    button:enabled:not([aria-disabled="true"]),
+    .product-collection-card:has(a[href]),
+    .insight-card:has(a[href])
+  ):hover {
+    translate: 0 -3px;
+    opacity: 0.88;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(
+    a[href]:not(.card-cover-link),
+    button:enabled:not([aria-disabled="true"]),
+    .product-collection-card:has(a[href]),
+    .insight-card:has(a[href])
+  ) {
+    transition: none;
+    translate: none;
+  }
+}
 .page-container {
   width: min(100% - 48px, 1050px);
   margin-inline: auto;
@@ -877,7 +913,7 @@ button:focus-visible {
   width: 100%;
   max-width: min(1050px, calc(100% - 48px));
 }
-.product-page .nav-current {
+.site-header .nav-current {
   color: var(--olive);
   text-decoration: underline;
   text-decoration-color: var(--gold);
@@ -1410,4 +1446,21 @@ body,
     width: 230px;
     height: 104px;
   }
+}
+
+/* Extend the accessible link across each article without nested anchors. */
+.product-collection-card,
+.insight-card {
+  position: relative;
+}
+.card-cover-link::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  content: "";
+}
+.product-collection-card:focus-within,
+.insight-card:focus-within {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
 }

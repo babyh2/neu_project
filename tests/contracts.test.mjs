@@ -37,9 +37,54 @@ test("links preserve future route intent without fabricating working destination
   assert.equal(links.home.href, "/");
   const safeHref = /^(\/(?!\/)|https:\/\/|mailto:|tel:)/;
   for (const [id, value] of Object.entries(links)) {
-    assert.ok(value.href === null || (safeHref.test(value.href) && !value.href.includes("#")), id);
+    assert.ok(
+      value.href === null ||
+        (safeHref.test(value.href) &&
+          (!value.href.includes("#") ||
+            value.href === "https://www.lazada.vn/#?" ||
+            /^\/(?!\/)[^#]*#[a-z][a-z0-9-]*$/.test(value.href))),
+      id,
+    );
     assert.ok(value.reservedPath === null || /^\/(?!\/)/.test(value.reservedPath), id);
     assert.ok(![undefined, "", "#"].includes(value.href), id);
   }
   assert.equal(links.products.reservedPath, "/products/");
+});
+
+test("owner-supplied navigation keeps section targets and exact article/social URLs", () => {
+  const heritage = "https://vcci.com.vn/tin-tuc/bao-minh-dua-thuong-hieu-gao-viet-vuon-tam-quoc-te";
+  const st25 =
+    "https://gaobaominh.vn/han-hoan-chi-minh-hai-phong-voi-mot-mua-lua-st25-ruong-ruoi-dai-thang";
+  const dongPhu =
+    "https://tienphong.vn/ha-noi-day-manh-chuoi-gia-tri-gao-huu-co-dong-phu-post1852496.tpo";
+  const expected = {
+    order: "/contact/",
+    productSt25: "/products/#product-profile-st25",
+    productSengCu: "/products/#product-profile-seng-cu",
+    productCollections: "/products/#product-collections-title",
+    insightTopics: "/insights/#insight-topics-title",
+    requestQuote: "/partners/#partner-inquiry",
+    storyHeritage: heritage,
+    insightHeritage: heritage,
+    storySt25: st25,
+    insightSt25: st25,
+    storyDongPhu: dongPhu,
+    insightDongPhu: dongPhu,
+    insightIndonesia:
+      "https://gaobaominh.vn/gui-tinh-yeu-nong-san-viet-den-indonesia-gao-bao-minh-cung-tai-nang-tre-ngoai-giao-tai-jakarta",
+    insightFoodSafety:
+      "https://gaobaominh.vn/gao-bao-minh-tham-gia-hoi-thao-chuyen-doi-so-trong-an-toan-thuc-pham-thu-do-2026",
+    insightQueenRice:
+      "https://gaobaominh.vn/bo-suu-tap-queen-rice-tinh-hoa-tu-hanh-trinh-gieo-tam-vao-hat-gao-bao-minh",
+    facebook: "https://www.facebook.com/baominhrice/",
+    shopee: "https://shopee.vn/baominh060723",
+    lazada: "https://www.lazada.vn/#?",
+    tiktok: "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+  };
+  for (const [id, href] of Object.entries(expected)) assert.equal(links[id].href, href, id);
+  const map = new URL(links.contactMap.href);
+  assert.equal(map.origin, "https://www.google.com");
+  assert.equal(map.pathname, "/maps");
+  assert.equal(map.searchParams.get("q"), "123 Dinh Cong Ha, Hanoi, Vietnam");
+  assert.equal(map.searchParams.get("output"), "embed");
 });

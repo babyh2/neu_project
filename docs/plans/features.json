@@ -72,6 +72,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -100,6 +118,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -128,6 +164,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -162,6 +216,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -203,6 +275,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -243,6 +333,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -325,6 +433,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -359,6 +485,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -397,6 +541,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -437,6 +599,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -576,6 +756,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -621,6 +819,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -653,6 +869,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -681,6 +915,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -715,6 +967,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -805,6 +1075,18 @@
           "checked_at": "2026-11-07T01:14:20.138Z",
           "snapshot": "6de5f874f046d613a7928a7bad5ac169f992479a3cb78d241ecb751dc46d3841",
           "result": "Existing passing gate audited using stored full context/XML/spec and reopened native PNG with matching hash; no repeat Figma call or UI implementation. Full checks and preservation recorded in linked reports."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -863,6 +1145,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -921,6 +1221,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -992,6 +1310,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -1062,6 +1398,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -1100,6 +1454,18 @@
           "checked_at": "2026-11-07T00:24:15.733Z",
           "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
           "result": "Full eleven-step check passed. Dependency test keeps UI blocked by preceding page despite completed design preparation."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -1134,6 +1500,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -1168,6 +1552,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -1202,6 +1604,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -1240,6 +1660,18 @@
           "checked_at": "2026-11-07T00:24:15.733Z",
           "snapshot": "67041d3a356cec482c4da51e753420218e810580f95682597e4636255bc47873",
           "result": "Full eleven-step check passed. Dependency test keeps UI blocked by preceding page despite completed design preparation."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -1268,6 +1700,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null
@@ -1296,6 +1746,24 @@
           "checked_at": "2026-11-07T07:12:56.378Z",
           "snapshot": "3c6ffc8fd9896dce233737c63f9c405dafcc8b17fe881314d8cb826e49a19ce5",
           "result": "Owner-supplied image/layout scope verified against Figma; production check 11/11 and 30 route/viewport E2E cases passed, including hero alpha/text collision and demo form. Full historical feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/typography.md",
+          "checked_at": "2026-11-07T09:33:05.809Z",
+          "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+          "result": "Owner-selected local UVN Nhat Ky/UTM Talling/Unbounded verified: 7 loaded FontFaces and expected computed family on 30 route/viewport cases, no external font request, layout/hero text alpha and demo form checks passed; full check 11/11. Historical full feature acceptance remains needs_verification."
+        },
+        {
+          "path": "docs/evidence/navigation.md",
+          "checked_at": "2026-11-07T13:33:23.922Z",
+          "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+          "result": "Owner-approved URL/menu/map scope passed 135 production Chrome E2E cases. Historical acceptance remains needs_verification; shared navigation/footer and Contact map invalidate earlier null-link/no-map evidence in this scope."
+        },
+        {
+          "path": "docs/evidence/interactions.md",
+          "checked_at": "2026-11-07T13:45:40.650Z",
+          "snapshot": "902c3117f713c7656cb4d8903b29e89a583bf0cc1d5e0aae35706a2ca4e621f0",
+          "result": "Owner-requested Coming soon removal and hover scope passed 167 production Chrome E2E cases, including 30 route/viewport checks, 30 hover checks, reduced motion and touch. Earlier pending-label visuals are invalidated; historical full acceptance remains needs_verification."
         }
       ],
       "blocker": null

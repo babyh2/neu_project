@@ -11,7 +11,7 @@ export function Stories() {
           <h2 id="stories-heading" className="section-heading">
             Stories worth sharing
           </h2>
-          <ConfiguredLink linkId="insights" className="section-view-link">
+          <ConfiguredLink linkId="insightTopics" className="section-view-link">
             READ INSIGHT
           </ConfiguredLink>
         </div>

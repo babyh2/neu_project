@@ -1,0 +1,8299 @@
+{
+  "checked_at": "2026-11-07T09:33:05.809Z",
+  "result": "passed",
+  "fallback": true,
+  "escape": true,
+  "form": {
+    "invalid": 6,
+    "demo": true,
+    "errors": 0,
+    "search": "",
+    "storage": 0,
+    "reset": true,
+    "mutations": []
+  },
+  "errors": [],
+  "externalFontRequests": [],
+  "results": [
+    {
+      "width": 1440,
+      "name": "home",
+      "path": "/",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 187.5,
+        "y": 275,
+        "width": 650,
+        "height": 175.5
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/heroComposite.png",
+          "natural": [
+            1440,
+            1031
+          ],
+          "frame": {
+            "x": 0,
+            "y": 17.75,
+            "width": 1425,
+            "height": 1020.25
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/storyField.png",
+          "natural": [
+            450,
+            450
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 1238.5,
+            "width": 491,
+            "height": 427.15625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/homeSt25.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 193.5,
+            "y": 2123.546875,
+            "width": 301.328125,
+            "height": 221.8125
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/homeSengCu.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 561.828125,
+            "y": 2123.546875,
+            "width": 301.328125,
+            "height": 221.8125
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/productCollection.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 930.15625,
+            "y": 2123.546875,
+            "width": 301.34375,
+            "height": 221.828125
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsField.png",
+          "natural": [
+            540,
+            340
+          ],
+          "frame": {
+            "x": 722.921875,
+            "y": 2929.3125,
+            "width": 514.578125,
+            "height": 325.671875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storyHeritage.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 188.5,
+            "y": 4083.53125,
+            "width": 324.65625,
+            "height": 197.953125
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storySt25.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 550.15625,
+            "y": 4083.53125,
+            "width": 324.671875,
+            "height": 197.96875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storyDongPhu.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 911.828125,
+            "y": 4083.53125,
+            "width": 324.65625,
+            "height": 197.953125
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 4669.359375,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 4999.75,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 241.5,
+            "y": 4999.75,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 295.5,
+            "y": 4999.75,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 349.5,
+            "y": 4999.75,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 403.5,
+            "y": 4999.75,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 1003.625,
+            "y": 4762.703125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 1122.625,
+            "y": 4762.703125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/products",
+      "expectedDestination": "/products",
+      "screenshot": "home-1440.png"
+    },
+    {
+      "width": 1440,
+      "name": "products",
+      "path": "/products",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 187.5,
+        "y": 196.1875,
+        "width": 850,
+        "height": 155.71875
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productHeroArtwork.png",
+          "natural": [
+            1440,
+            807
+          ],
+          "frame": {
+            "x": 0,
+            "y": 43.9375,
+            "width": 1425,
+            "height": 798.59375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productSt25.png",
+          "natural": [
+            462,
+            368
+          ],
+          "frame": {
+            "x": 188.5,
+            "y": 808.78125,
+            "width": 487,
+            "height": 403.4375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productSengCu.png",
+          "natural": [
+            462,
+            368
+          ],
+          "frame": {
+            "x": 749.5,
+            "y": 1620.03125,
+            "width": 487,
+            "height": 403.4375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionQueen.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 235,
+            "y": 2478.5,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionLuxury.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 574,
+            "y": 2478.5,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionHighQuality.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 913,
+            "y": 2478.5,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionAroma.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 404.5,
+            "y": 2963.5,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionOcop.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 743.5,
+            "y": 2963.5,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 3548.5,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 3878.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 241.5,
+            "y": 3878.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 295.5,
+            "y": 3878.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 349.5,
+            "y": 3878.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 403.5,
+            "y": 3878.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 1003.625,
+            "y": 3641.84375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 1122.625,
+            "y": 3641.84375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/rice-origins",
+      "expectedDestination": "/rice-origins",
+      "screenshot": "products-1440.png"
+    },
+    {
+      "width": 1440,
+      "name": "rice-origins",
+      "path": "/rice-origins",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 187.5,
+        "y": 194.59375,
+        "width": 690,
+        "height": 186.625
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsHeroArtwork.png",
+          "natural": [
+            1440,
+            623
+          ],
+          "frame": {
+            "x": 0,
+            "y": 6.5,
+            "width": 1425,
+            "height": 616.5
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsMap.png",
+          "natural": [
+            739,
+            663
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 874.375,
+            "width": 473.484375,
+            "height": 424.78125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsHaiPhong.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 712.984375,
+            "y": 894.375,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsNorthwest.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 712.984375,
+            "y": 1083.375,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsDongPhu.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 712.984375,
+            "y": 1292.96875,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 2128.734375,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 2459.125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 241.5,
+            "y": 2459.125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 295.5,
+            "y": 2459.125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 349.5,
+            "y": 2459.125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 403.5,
+            "y": 2459.125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 1003.625,
+            "y": 2222.078125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 1122.625,
+            "y": 2222.078125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/partners",
+      "expectedDestination": "/partners",
+      "screenshot": "rice-origins-1440.png"
+    },
+    {
+      "width": 1440,
+      "name": "partners",
+      "path": "/partners",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 187.5,
+        "y": 167,
+        "width": 940,
+        "height": 283.171875
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 720,
+            "width": 1425,
+            "height": 574.109375
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 1855.453125,
+            "width": 1425,
+            "height": 627.171875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 3002.3125,
+            "width": 1425,
+            "height": 909
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 3953.3125,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 4283.703125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 241.5,
+            "y": 4283.703125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 295.5,
+            "y": 4283.703125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 349.5,
+            "y": 4283.703125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 403.5,
+            "y": 4283.703125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 1003.625,
+            "y": 4046.65625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 1122.625,
+            "y": 4046.65625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/insights",
+      "expectedDestination": "/insights",
+      "screenshot": "partners-1440.png"
+    },
+    {
+      "width": 1440,
+      "name": "insights",
+      "path": "/insights",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 187.5,
+        "y": 198.1875,
+        "width": 760,
+        "height": 151.1875
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightHeroArtwork.png",
+          "natural": [
+            1440,
+            648
+          ],
+          "frame": {
+            "x": 0,
+            "y": 272.96875,
+            "width": 1425,
+            "height": 641.25
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightFeatured.png",
+          "natural": [
+            476,
+            258
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 750,
+            "width": 525,
+            "height": 357
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightHeritageImage.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 1352.78125,
+            "width": 324.65625,
+            "height": 182.484375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightSt25Image.png",
+          "natural": [
+            320,
+            180
+          ],
+          "frame": {
+            "x": 550.15625,
+            "y": 1352.78125,
+            "width": 324.671875,
+            "height": 182.5
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightDongPhuImage.png",
+          "natural": [
+            315,
+            144
+          ],
+          "frame": {
+            "x": 912.828125,
+            "y": 1352.78125,
+            "width": 324.65625,
+            "height": 182.484375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightIndonesiaImage.png",
+          "natural": [
+            338,
+            190
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 1875.65625,
+            "width": 324.65625,
+            "height": 182.484375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightFoodSafetyImage.png",
+          "natural": [
+            339,
+            191
+          ],
+          "frame": {
+            "x": 550.15625,
+            "y": 1875.65625,
+            "width": 324.671875,
+            "height": 182.5
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightQueenRiceImage.png",
+          "natural": [
+            339,
+            191
+          ],
+          "frame": {
+            "x": 912.828125,
+            "y": 1875.65625,
+            "width": 324.65625,
+            "height": 182.484375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 2460.53125,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 2790.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 241.5,
+            "y": 2790.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 295.5,
+            "y": 2790.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 349.5,
+            "y": 2790.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 403.5,
+            "y": 2790.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 1003.625,
+            "y": 2553.875,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 1122.625,
+            "y": 2553.875,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/contact",
+      "expectedDestination": "/contact",
+      "screenshot": "insights-1440.png"
+    },
+    {
+      "width": 1440,
+      "name": "contact",
+      "path": "/contact",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 160.5,
+        "y": 228,
+        "width": 850,
+        "height": 38.5
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 1243.984375,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 187.5,
+            "y": 1574.375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 241.5,
+            "y": 1574.375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 295.5,
+            "y": 1574.375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 349.5,
+            "y": 1574.375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 403.5,
+            "y": 1574.375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 1003.625,
+            "y": 1337.328125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 1122.625,
+            "y": 1337.328125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/",
+      "expectedDestination": "/",
+      "screenshot": "contact-1440.png"
+    },
+    {
+      "width": 1024,
+      "name": "home",
+      "path": "/",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 24,
+        "y": 275,
+        "width": 650,
+        "height": 133.375
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/heroComposite.png",
+          "natural": [
+            1440,
+            1031
+          ],
+          "frame": {
+            "x": 0,
+            "y": 315.59375,
+            "width": 1009,
+            "height": 722.40625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/storyField.png",
+          "natural": [
+            450,
+            450
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1242.09375,
+            "width": 446.5,
+            "height": 388.453125
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/homeSt25.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 30,
+            "y": 2050.453125,
+            "width": 291.65625,
+            "height": 214.59375
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/homeSengCu.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 358.65625,
+            "y": 2050.453125,
+            "width": 291.671875,
+            "height": 214.609375
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/productCollection.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 687.328125,
+            "y": 2050.453125,
+            "width": 291.65625,
+            "height": 214.59375
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsField.png",
+          "natural": [
+            540,
+            340
+          ],
+          "frame": {
+            "x": 516.21875,
+            "y": 2814.140625,
+            "width": 468.78125,
+            "height": 296.6875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storyHeritage.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 25,
+            "y": 3870.734375,
+            "width": 295,
+            "height": 179.875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storySt25.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 357,
+            "y": 3870.734375,
+            "width": 295,
+            "height": 179.875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storyDongPhu.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 689,
+            "y": 3870.734375,
+            "width": 295,
+            "height": 179.875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4456.015625,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4786.40625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 4786.40625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 4786.40625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 4786.40625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 4786.40625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4947.34375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 4947.34375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/products",
+      "expectedDestination": "/products",
+      "screenshot": null
+    },
+    {
+      "width": 1024,
+      "name": "products",
+      "path": "/products",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 24,
+        "y": 196.1875,
+        "width": 850,
+        "height": 114.375
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productHeroArtwork.png",
+          "natural": [
+            1440,
+            807
+          ],
+          "frame": {
+            "x": 0,
+            "y": 208.609375,
+            "width": 1009,
+            "height": 565.453125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productSt25.png",
+          "natural": [
+            462,
+            368
+          ],
+          "frame": {
+            "x": 25,
+            "y": 803.953125,
+            "width": 442.5,
+            "height": 366.53125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productSengCu.png",
+          "natural": [
+            462,
+            368
+          ],
+          "frame": {
+            "x": 541.5,
+            "y": 1585.171875,
+            "width": 442.5,
+            "height": 366.53125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionQueen.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 196.5,
+            "y": 2403.234375,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionLuxury.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 535.5,
+            "y": 2403.234375,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionHighQuality.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 196.5,
+            "y": 2888.234375,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionAroma.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 535.5,
+            "y": 2888.234375,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionOcop.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 366,
+            "y": 3373.234375,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 3958.234375,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4288.625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 4288.625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 4288.625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 4288.625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 4288.625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4449.5625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 4449.5625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/rice-origins",
+      "expectedDestination": "/rice-origins",
+      "screenshot": null
+    },
+    {
+      "width": 1024,
+      "name": "rice-origins",
+      "path": "/rice-origins",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 24,
+        "y": 194.59375,
+        "width": 690,
+        "height": 132.6875
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsHeroArtwork.png",
+          "natural": [
+            1440,
+            623
+          ],
+          "frame": {
+            "x": 0,
+            "y": 186.46875,
+            "width": 1009,
+            "height": 436.53125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsMap.png",
+          "natural": [
+            739,
+            663
+          ],
+          "frame": {
+            "x": 24,
+            "y": 843.9375,
+            "width": 432.078125,
+            "height": 387.640625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsHaiPhong.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 508.078125,
+            "y": 863.9375,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsNorthwest.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 508.078125,
+            "y": 1073.53125,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsDongPhu.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 508.078125,
+            "y": 1283.125,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2082.296875,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2412.6875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 2412.6875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 2412.6875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 2412.6875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 2412.6875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2573.625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 2573.625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/partners",
+      "expectedDestination": "/partners",
+      "screenshot": null
+    },
+    {
+      "width": 1024,
+      "name": "partners",
+      "path": "/partners",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 24,
+        "y": 167,
+        "width": 940,
+        "height": 201.515625
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 720,
+            "width": 1009,
+            "height": 542.640625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 1848.78125,
+            "width": 1009,
+            "height": 651.171875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 3086.09375,
+            "width": 1009,
+            "height": 927
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4055.09375,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4385.484375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 4385.484375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 4385.484375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 4385.484375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 4385.484375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4546.421875,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 4546.421875,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/insights",
+      "expectedDestination": "/insights",
+      "screenshot": null
+    },
+    {
+      "width": 1024,
+      "name": "insights",
+      "path": "/insights",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 24,
+        "y": 198.1875,
+        "width": 760,
+        "height": 107.5
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightHeroArtwork.png",
+          "natural": [
+            1440,
+            648
+          ],
+          "frame": {
+            "x": 0,
+            "y": 383.046875,
+            "width": 1009,
+            "height": 454.046875
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightFeatured.png",
+          "natural": [
+            476,
+            258
+          ],
+          "frame": {
+            "x": 24,
+            "y": 750,
+            "width": 480.5,
+            "height": 357
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightHeritageImage.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1336.234375,
+            "width": 295,
+            "height": 165.828125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightSt25Image.png",
+          "natural": [
+            320,
+            180
+          ],
+          "frame": {
+            "x": 357,
+            "y": 1336.234375,
+            "width": 295,
+            "height": 165.828125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightDongPhuImage.png",
+          "natural": [
+            315,
+            144
+          ],
+          "frame": {
+            "x": 690,
+            "y": 1336.234375,
+            "width": 295,
+            "height": 165.828125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightIndonesiaImage.png",
+          "natural": [
+            338,
+            190
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1863.453125,
+            "width": 295,
+            "height": 165.828125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightFoodSafetyImage.png",
+          "natural": [
+            339,
+            191
+          ],
+          "frame": {
+            "x": 357,
+            "y": 1863.453125,
+            "width": 295,
+            "height": 165.828125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightQueenRiceImage.png",
+          "natural": [
+            339,
+            191
+          ],
+          "frame": {
+            "x": 690,
+            "y": 1863.453125,
+            "width": 295,
+            "height": 165.828125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2452.671875,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2783.0625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 2783.0625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 2783.0625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 2783.0625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 2783.0625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2944,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 2944,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/contact",
+      "expectedDestination": "/contact",
+      "screenshot": null
+    },
+    {
+      "width": 1024,
+      "name": "contact",
+      "path": "/contact",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 110,
+        "y": 228,
+        "width": 789,
+        "height": 38.5
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1229,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1559.390625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 1559.390625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 1559.390625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 1559.390625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 1559.390625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1720.328125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 1720.328125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/",
+      "expectedDestination": "/",
+      "screenshot": null
+    },
+    {
+      "width": 768,
+      "name": "home",
+      "path": "/",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 24,
+        "y": 144,
+        "width": 600,
+        "height": 132.4375
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/heroComposite.png",
+          "natural": [
+            1440,
+            1031
+          ],
+          "frame": {
+            "x": 0,
+            "y": 293.671875,
+            "width": 753,
+            "height": 539.125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/storyField.png",
+          "natural": [
+            450,
+            450
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1184.71875,
+            "width": 336.5,
+            "height": 292.75
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/homeSt25.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 30,
+            "y": 1982.765625,
+            "width": 212.328125,
+            "height": 155.40625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/homeSengCu.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 270.328125,
+            "y": 1982.765625,
+            "width": 212.328125,
+            "height": 155.40625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/productCollection.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 510.65625,
+            "y": 1982.765625,
+            "width": 212.328125,
+            "height": 155.40625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsField.png",
+          "natural": [
+            540,
+            340
+          ],
+          "frame": {
+            "x": 379.609375,
+            "y": 2862.53125,
+            "width": 349.390625,
+            "height": 221.125
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storyHeritage.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 25,
+            "y": 3998.1875,
+            "width": 222.328125,
+            "height": 135.5625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storySt25.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 265.328125,
+            "y": 3998.1875,
+            "width": 222.328125,
+            "height": 135.5625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storyDongPhu.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 505.65625,
+            "y": 3998.1875,
+            "width": 222.328125,
+            "height": 135.5625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4598.53125,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4928.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 4928.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 4928.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 4928.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 4928.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 5089.859375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 5089.859375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/products",
+      "expectedDestination": "/products",
+      "screenshot": null
+    },
+    {
+      "width": 768,
+      "name": "products",
+      "path": "/products",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 24,
+        "y": 177.1875,
+        "width": 705,
+        "height": 111.8125
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productHeroArtwork.png",
+          "natural": [
+            1440,
+            807
+          ],
+          "frame": {
+            "x": 0,
+            "y": 243.71875,
+            "width": 753,
+            "height": 421.984375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productSt25.png",
+          "natural": [
+            462,
+            368
+          ],
+          "frame": {
+            "x": 25,
+            "y": 779.859375,
+            "width": 332.5,
+            "height": 275.328125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productSengCu.png",
+          "natural": [
+            462,
+            368
+          ],
+          "frame": {
+            "x": 395.5,
+            "y": 1542.859375,
+            "width": 332.5,
+            "height": 275.328125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionQueen.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 68.5,
+            "y": 2287.78125,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionLuxury.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 407.5,
+            "y": 2287.78125,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionHighQuality.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 68.5,
+            "y": 2772.78125,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionAroma.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 407.5,
+            "y": 2772.78125,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionOcop.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 238,
+            "y": 3257.78125,
+            "width": 277,
+            "height": 253
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 3842.78125,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4173.171875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 4173.171875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 4173.171875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 4173.171875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 4173.171875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 4334.109375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 4334.109375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/rice-origins",
+      "expectedDestination": "/rice-origins",
+      "screenshot": null
+    },
+    {
+      "width": 768,
+      "name": "rice-origins",
+      "path": "/rice-origins",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 24,
+        "y": 175.59375,
+        "width": 690,
+        "height": 110.5625
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsHeroArtwork.png",
+          "natural": [
+            1440,
+            623
+          ],
+          "frame": {
+            "x": 0,
+            "y": 312.15625,
+            "width": 753,
+            "height": 325.765625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsMap.png",
+          "natural": [
+            739,
+            663
+          ],
+          "frame": {
+            "x": 76.5,
+            "y": 905.484375,
+            "width": 600,
+            "height": 538.28125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsHaiPhong.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 44,
+            "y": 1495.765625,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsNorthwest.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 44,
+            "y": 1684.765625,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsDongPhu.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 44,
+            "y": 1873.765625,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 3052.734375,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 3383.125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 3383.125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 3383.125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 3383.125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 3383.125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 3544.0625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 3544.0625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/partners",
+      "expectedDestination": "/partners",
+      "screenshot": null
+    },
+    {
+      "width": 768,
+      "name": "partners",
+      "path": "/partners",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 24,
+        "y": 167,
+        "width": 705,
+        "height": 169.875
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 720,
+            "width": 753,
+            "height": 969.984375
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 2469.203125,
+            "width": 753,
+            "height": 896.328125
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 4194.34375,
+            "width": 753,
+            "height": 1168.671875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 5405.015625,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 5735.40625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 5735.40625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 5735.40625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 5735.40625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 5735.40625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 5896.34375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 5896.34375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/insights",
+      "expectedDestination": "/insights",
+      "screenshot": null
+    },
+    {
+      "width": 768,
+      "name": "insights",
+      "path": "/insights",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 24,
+        "y": 178.1875,
+        "width": 705,
+        "height": 112.90625
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightHeroArtwork.png",
+          "natural": [
+            1440,
+            648
+          ],
+          "frame": {
+            "x": 0,
+            "y": 339.09375,
+            "width": 753,
+            "height": 338.84375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightFeatured.png",
+          "natural": [
+            476,
+            258
+          ],
+          "frame": {
+            "x": 24,
+            "y": 638.3125,
+            "width": 352.5,
+            "height": 357
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightHeritageImage.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1219.09375,
+            "width": 340.5,
+            "height": 191.390625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightSt25Image.png",
+          "natural": [
+            320,
+            180
+          ],
+          "frame": {
+            "x": 388.5,
+            "y": 1219.09375,
+            "width": 340.5,
+            "height": 191.390625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightDongPhuImage.png",
+          "natural": [
+            315,
+            144
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1704.375,
+            "width": 340.5,
+            "height": 191.390625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightIndonesiaImage.png",
+          "natural": [
+            338,
+            190
+          ],
+          "frame": {
+            "x": 388.5,
+            "y": 1704.375,
+            "width": 340.5,
+            "height": 191.390625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightFoodSafetyImage.png",
+          "natural": [
+            339,
+            191
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2196.15625,
+            "width": 340.5,
+            "height": 191.390625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightQueenRiceImage.png",
+          "natural": [
+            339,
+            191
+          ],
+          "frame": {
+            "x": 388.5,
+            "y": 2196.15625,
+            "width": 340.5,
+            "height": 191.390625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2762.4375,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 3092.828125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 3092.828125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 3092.828125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 3092.828125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 3092.828125,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 3253.765625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 3253.765625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/contact",
+      "expectedDestination": "/contact",
+      "screenshot": null
+    },
+    {
+      "width": 768,
+      "name": "contact",
+      "path": "/contact",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 110,
+        "y": 228,
+        "width": 533,
+        "height": 38.5
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 0,
+            "width": 220,
+            "height": 90
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1229,
+            "width": 250,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1559.390625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 78,
+            "y": 1559.390625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 132,
+            "y": 1559.390625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 186,
+            "y": 1559.390625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 240,
+            "y": 1559.390625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1720.328125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 143,
+            "y": 1720.328125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/",
+      "expectedDestination": "/",
+      "screenshot": null
+    },
+    {
+      "width": 390,
+      "name": "home",
+      "path": "/",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 18,
+        "y": 130,
+        "width": 339,
+        "height": 89.6875
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/heroComposite.png",
+          "natural": [
+            1440,
+            1031
+          ],
+          "frame": {
+            "x": 0,
+            "y": 267.6875,
+            "width": 375,
+            "height": 268.484375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/storyField.png",
+          "natural": [
+            450,
+            450
+          ],
+          "frame": {
+            "x": 18,
+            "y": 830.171875,
+            "width": 339,
+            "height": 281.359375
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/homeSt25.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1929.40625,
+            "width": 327,
+            "height": 230.140625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/homeSengCu.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2371.921875,
+            "width": 327,
+            "height": 230.140625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/productCollection.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2814.4375,
+            "width": 327,
+            "height": 230.140625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsField.png",
+          "natural": [
+            540,
+            340
+          ],
+          "frame": {
+            "x": 18,
+            "y": 3933.203125,
+            "width": 339,
+            "height": 233.78125
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storyHeritage.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 19,
+            "y": 5000.375,
+            "width": 337,
+            "height": 205.484375
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storySt25.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 19,
+            "y": 5472.71875,
+            "width": 337,
+            "height": 205.484375
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storyDongPhu.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 19,
+            "y": 5945.0625,
+            "width": 337,
+            "height": 205.484375
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 6475.40625,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 6799.796875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 6799.796875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 6799.796875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 6799.796875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 6799.796875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 7253.765625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 7253.765625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/products",
+      "expectedDestination": "/products",
+      "screenshot": "home-390.png"
+    },
+    {
+      "width": 390,
+      "name": "products",
+      "path": "/products",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 18,
+        "y": 153.1875,
+        "width": 339,
+        "height": 124.78125
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productHeroArtwork.png",
+          "natural": [
+            1440,
+            807
+          ],
+          "frame": {
+            "x": 0,
+            "y": 392.53125,
+            "width": 375,
+            "height": 210.15625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productSt25.png",
+          "natural": [
+            462,
+            368
+          ],
+          "frame": {
+            "x": 19,
+            "y": 743,
+            "width": 337,
+            "height": 279.0625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productSengCu.png",
+          "natural": [
+            462,
+            368
+          ],
+          "frame": {
+            "x": 19,
+            "y": 1764.59375,
+            "width": 337,
+            "height": 279.0625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionQueen.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 33,
+            "y": 2832.1875,
+            "width": 309,
+            "height": 281.078125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionLuxury.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 33,
+            "y": 3303.1875,
+            "width": 309,
+            "height": 281.078125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionHighQuality.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 33,
+            "y": 3774.1875,
+            "width": 309,
+            "height": 281.078125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionAroma.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 33,
+            "y": 4245.1875,
+            "width": 309,
+            "height": 281.078125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionOcop.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 33,
+            "y": 4716.1875,
+            "width": 309,
+            "height": 281.078125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 5243.375,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 5567.765625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 5567.765625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 5567.765625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 5567.765625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 5567.765625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 6021.734375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 6021.734375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/rice-origins",
+      "expectedDestination": "/rice-origins",
+      "screenshot": "products-390.png"
+    },
+    {
+      "width": 390,
+      "name": "rice-origins",
+      "path": "/rice-origins",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 18,
+        "y": 158.796875,
+        "width": 339,
+        "height": 91.1875
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsHeroArtwork.png",
+          "natural": [
+            1440,
+            623
+          ],
+          "frame": {
+            "x": 0,
+            "y": 275.984375,
+            "width": 375,
+            "height": 162.234375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsMap.png",
+          "natural": [
+            739,
+            663
+          ],
+          "frame": {
+            "x": 18,
+            "y": 837.765625,
+            "width": 339,
+            "height": 304.125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsHaiPhong.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 38,
+            "y": 1193.890625,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsNorthwest.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 38,
+            "y": 1556.484375,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsDongPhu.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 38,
+            "y": 1919.078125,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 3397.625,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 3722.015625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 3722.015625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 3722.015625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 3722.015625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 3722.015625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 4175.984375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 4175.984375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/partners",
+      "expectedDestination": "/partners",
+      "screenshot": "rice-origins-390.png"
+    },
+    {
+      "width": 390,
+      "name": "partners",
+      "path": "/partners",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 18,
+        "y": 158,
+        "width": 339,
+        "height": 144.140625
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 636.703125,
+            "width": 375,
+            "height": 1099.453125
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 2968.90625,
+            "width": 375,
+            "height": 1107
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 5128.78125,
+            "width": 375,
+            "height": 1635.75
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 6776.53125,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 7100.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 7100.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 7100.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 7100.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 7100.921875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 7554.890625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 7554.890625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/insights",
+      "expectedDestination": "/insights",
+      "screenshot": "partners-390.png"
+    },
+    {
+      "width": 390,
+      "name": "insights",
+      "path": "/insights",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 18,
+        "y": 164.1875,
+        "width": 339,
+        "height": 126
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightHeroArtwork.png",
+          "natural": [
+            1440,
+            648
+          ],
+          "frame": {
+            "x": 0,
+            "y": 362.1875,
+            "width": 375,
+            "height": 168.75
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightFeatured.png",
+          "natural": [
+            476,
+            258
+          ],
+          "frame": {
+            "x": 18,
+            "y": 509.40625,
+            "width": 339,
+            "height": 183.734375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightHeritageImage.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 18,
+            "y": 1207.40625,
+            "width": 339,
+            "height": 190.546875
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightSt25Image.png",
+          "natural": [
+            320,
+            180
+          ],
+          "frame": {
+            "x": 18,
+            "y": 1691.84375,
+            "width": 339,
+            "height": 190.546875
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightDongPhuImage.png",
+          "natural": [
+            315,
+            144
+          ],
+          "frame": {
+            "x": 18,
+            "y": 2176.28125,
+            "width": 339,
+            "height": 190.546875
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightIndonesiaImage.png",
+          "natural": [
+            338,
+            190
+          ],
+          "frame": {
+            "x": 18,
+            "y": 2667.21875,
+            "width": 339,
+            "height": 190.546875
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightFoodSafetyImage.png",
+          "natural": [
+            339,
+            191
+          ],
+          "frame": {
+            "x": 18,
+            "y": 3158.15625,
+            "width": 339,
+            "height": 190.546875
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightQueenRiceImage.png",
+          "natural": [
+            339,
+            191
+          ],
+          "frame": {
+            "x": 18,
+            "y": 3621.59375,
+            "width": 339,
+            "height": 190.546875
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 4117.03125,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 4441.421875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 4441.421875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 4441.421875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 4441.421875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 4441.421875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 4895.390625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 4895.390625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/contact",
+      "expectedDestination": "/contact",
+      "screenshot": "insights-390.png"
+    },
+    {
+      "width": 390,
+      "name": "contact",
+      "path": "/contact",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 36,
+        "y": 144,
+        "width": 303,
+        "height": 33
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 1133.265625,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 1457.65625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 1457.65625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 1457.65625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 1457.65625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 1457.65625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 1911.625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 1911.625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/",
+      "expectedDestination": "/",
+      "screenshot": "contact-390.png"
+    },
+    {
+      "width": 320,
+      "name": "home",
+      "path": "/",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 18,
+        "y": 130,
+        "width": 269,
+        "height": 87.375
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/heroComposite.png",
+          "natural": [
+            1440,
+            1031
+          ],
+          "frame": {
+            "x": 0,
+            "y": 265.375,
+            "width": 305,
+            "height": 218.359375
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/storyField.png",
+          "natural": [
+            450,
+            450
+          ],
+          "frame": {
+            "x": 18,
+            "y": 777.734375,
+            "width": 269,
+            "height": 223.265625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/homeSt25.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 24,
+            "y": 1905.875,
+            "width": 257,
+            "height": 180.140625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/homeSengCu.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2320.78125,
+            "width": 257,
+            "height": 180.140625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/productCollection.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 24,
+            "y": 2752.1875,
+            "width": 257,
+            "height": 180.140625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsField.png",
+          "natural": [
+            540,
+            340
+          ],
+          "frame": {
+            "x": 18,
+            "y": 3886.34375,
+            "width": 269,
+            "height": 185.515625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storyHeritage.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 19,
+            "y": 4905.25,
+            "width": 267,
+            "height": 162.796875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storySt25.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 19,
+            "y": 5352.453125,
+            "width": 267,
+            "height": 162.796875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/storyDongPhu.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 19,
+            "y": 5782.109375,
+            "width": 267,
+            "height": 162.796875
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 6317,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 6660.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 6660.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 6660.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 6660.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 6660.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 7210.703125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 7210.703125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/products",
+      "expectedDestination": "/products",
+      "screenshot": "home-320.png"
+    },
+    {
+      "width": 320,
+      "name": "products",
+      "path": "/products",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 18,
+        "y": 153.1875,
+        "width": 269,
+        "height": 166.375
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productHeroArtwork.png",
+          "natural": [
+            1440,
+            807
+          ],
+          "frame": {
+            "x": 0,
+            "y": 482.84375,
+            "width": 305,
+            "height": 170.921875
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productSt25.png",
+          "natural": [
+            462,
+            368
+          ],
+          "frame": {
+            "x": 19,
+            "y": 805.59375,
+            "width": 267,
+            "height": 221.03125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/productSengCu.png",
+          "natural": [
+            462,
+            368
+          ],
+          "frame": {
+            "x": 19,
+            "y": 1829.90625,
+            "width": 267,
+            "height": 221.03125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionQueen.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 31,
+            "y": 2927,
+            "width": 243,
+            "height": 223.140625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionLuxury.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 31,
+            "y": 3398,
+            "width": 243,
+            "height": 223.140625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionHighQuality.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 31,
+            "y": 3869,
+            "width": 243,
+            "height": 223.140625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionAroma.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 31,
+            "y": 4340,
+            "width": 243,
+            "height": 223.140625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/collectionOcop.png",
+          "natural": [
+            290,
+            220
+          ],
+          "frame": {
+            "x": 31,
+            "y": 4811,
+            "width": 243,
+            "height": 223.140625
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 5332,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 5675.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 5675.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 5675.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 5675.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 5675.890625,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 6225.703125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 6225.703125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/rice-origins",
+      "expectedDestination": "/rice-origins",
+      "screenshot": "products-320.png"
+    },
+    {
+      "width": 320,
+      "name": "rice-origins",
+      "path": "/rice-origins",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 18,
+        "y": 158.796875,
+        "width": 269,
+        "height": 136.78125
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsHeroArtwork.png",
+          "natural": [
+            1440,
+            623
+          ],
+          "frame": {
+            "x": 0,
+            "y": 321.578125,
+            "width": 305,
+            "height": 131.953125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsMap.png",
+          "natural": [
+            739,
+            663
+          ],
+          "frame": {
+            "x": 18,
+            "y": 878.671875,
+            "width": 269,
+            "height": 241.328125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/originsHaiPhong.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 38,
+            "y": 1172,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsNorthwest.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 38,
+            "y": 1555.59375,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/originsDongPhu.png",
+          "natural": [
+            135,
+            133
+          ],
+          "frame": {
+            "x": 38,
+            "y": 1960.1875,
+            "width": 135,
+            "height": 133
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 3602.328125,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 3946.21875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 3946.21875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 3946.21875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 3946.21875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 3946.21875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 4496.03125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 4496.03125,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/partners",
+      "expectedDestination": "/partners",
+      "screenshot": "rice-origins-320.png"
+    },
+    {
+      "width": 320,
+      "name": "partners",
+      "path": "/partners",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 18,
+        "y": 158,
+        "width": 269,
+        "height": 127.640625
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 669.796875,
+            "width": 305,
+            "height": 1289.015625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 3381.125,
+            "width": 305,
+            "height": 1205.390625
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/paperTexture.png",
+          "natural": [
+            2000,
+            1410
+          ],
+          "frame": {
+            "x": 0,
+            "y": 5754.5625,
+            "width": 305,
+            "height": 1706.34375
+          },
+          "fit": "cover"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 7472.90625,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 7816.796875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 7816.796875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 7816.796875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 7816.796875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 7816.796875,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 8366.609375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 8366.609375,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/insights",
+      "expectedDestination": "/insights",
+      "screenshot": "partners-320.png"
+    },
+    {
+      "width": 320,
+      "name": "insights",
+      "path": "/insights",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 18,
+        "y": 164.1875,
+        "width": 269,
+        "height": 126
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightHeroArtwork.png",
+          "natural": [
+            1440,
+            648
+          ],
+          "frame": {
+            "x": 0,
+            "y": 386.1875,
+            "width": 305,
+            "height": 137.25
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightFeatured.png",
+          "natural": [
+            476,
+            258
+          ],
+          "frame": {
+            "x": 18,
+            "y": 514.875,
+            "width": 269,
+            "height": 145.796875
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightHeritageImage.png",
+          "natural": [
+            325,
+            199
+          ],
+          "frame": {
+            "x": 18,
+            "y": 1303.03125,
+            "width": 269,
+            "height": 151.203125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightSt25Image.png",
+          "natural": [
+            320,
+            180
+          ],
+          "frame": {
+            "x": 18,
+            "y": 1796.625,
+            "width": 269,
+            "height": 151.203125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightDongPhuImage.png",
+          "natural": [
+            315,
+            144
+          ],
+          "frame": {
+            "x": 18,
+            "y": 2269.21875,
+            "width": 269,
+            "height": 151.203125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightIndonesiaImage.png",
+          "natural": [
+            338,
+            190
+          ],
+          "frame": {
+            "x": 18,
+            "y": 2762.8125,
+            "width": 269,
+            "height": 151.203125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightFoodSafetyImage.png",
+          "natural": [
+            339,
+            191
+          ],
+          "frame": {
+            "x": 18,
+            "y": 3290.40625,
+            "width": 269,
+            "height": 151.203125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/insightQueenRiceImage.png",
+          "natural": [
+            339,
+            191
+          ],
+          "frame": {
+            "x": 18,
+            "y": 3763,
+            "width": 269,
+            "height": 151.203125
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 4267.59375,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 4611.484375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 4611.484375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 4611.484375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 4611.484375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 4611.484375,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 5161.296875,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 5161.296875,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/contact",
+      "expectedDestination": "/contact",
+      "screenshot": "insights-320.png"
+    },
+    {
+      "width": 320,
+      "name": "contact",
+      "path": "/contact",
+      "fonts": {
+        "faces": [
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "400",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UVN Nhat Ky",
+            "weight": "700",
+            "style": "italic",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UTM Talling",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Unbounded",
+            "weight": "200 900",
+            "style": "normal",
+            "status": "loaded"
+          }
+        ],
+        "heading": "\"UVN Nhat Ky\", Georgia, serif",
+        "navigation": "\"UTM Talling\", \"Arial Narrow\", sans-serif",
+        "body": "Unbounded, Arial, sans-serif"
+      },
+      "artworkTextCollisions": [],
+      "overflow": false,
+      "broken": [],
+      "footer": 1,
+      "icons": 5,
+      "h1": 1,
+      "heading": {
+        "x": 36,
+        "y": 144,
+        "width": 233,
+        "height": 66
+      },
+      "images": [
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 0,
+            "width": 190,
+            "height": 76
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/brandLogo.png",
+          "natural": [
+            1372,
+            677
+          ],
+          "frame": {
+            "x": 18,
+            "y": 1214.859375,
+            "width": 230,
+            "height": 104
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/facebookIcon.png",
+          "natural": [
+            112,
+            112
+          ],
+          "frame": {
+            "x": 18,
+            "y": 1558.75,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/shopeeIcon.png",
+          "natural": [
+            87,
+            87
+          ],
+          "frame": {
+            "x": 72,
+            "y": 1558.75,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/lazadaIcon.png",
+          "natural": [
+            66,
+            66
+          ],
+          "frame": {
+            "x": 126,
+            "y": 1558.75,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/tiktokIcon.png",
+          "natural": [
+            88,
+            88
+          ],
+          "frame": {
+            "x": 180,
+            "y": 1558.75,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/instagramIcon.png",
+          "natural": [
+            60,
+            60
+          ],
+          "frame": {
+            "x": 234,
+            "y": 1558.75,
+            "width": 46,
+            "height": 46
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification1.png",
+          "natural": [
+            240,
+            240
+          ],
+          "frame": {
+            "x": 18,
+            "y": 2108.5625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/supplied/certification2.png",
+          "natural": [
+            172,
+            172
+          ],
+          "frame": {
+            "x": 137,
+            "y": 2108.5625,
+            "width": 110,
+            "height": 110
+          },
+          "fit": "contain"
+        }
+      ],
+      "clippedText": [],
+      "clicked": true,
+      "destination": "/",
+      "expectedDestination": "/",
+      "screenshot": "contact-320.png"
+    }
+  ]
+}

@@ -45,7 +45,7 @@ test("shared footer preserves Home alias, contact copy and typed registry refere
   assert.deepEqual(footer.certifications, ["certification1", "certification2"]);
   for (const id of [
     ...footer.contacts.map(({ linkId }) => linkId),
-    ...footer.social.map(({ linkId }) => linkId),
+    "instagram",
     ...footer.policies,
   ]) {
     assert.ok(Object.hasOwn(links, id), id);
@@ -58,7 +58,7 @@ test("shared footer preserves Home alias, contact copy and typed registry refere
   }
 });
 
-test("Product has typed registry references and supplied owner assets and pending order destinations", () => {
+test("Product has typed registry references and supplied owner assets and owner-approved Contact order destinations", () => {
   assert.equal(productContent.hero.heading, "Discover the character of Vietnamese rice.");
   assert.equal(productContent.hero.eyebrow, "- THE RICE COLLECTION");
   assert.ok(Object.hasOwn(assets, productContent.hero.artworkId));
@@ -103,6 +103,6 @@ test("Product has typed registry references and supplied owner assets and pendin
     assert.equal(assets[collection.imageId].src, `/assets/supplied/${collection.imageId}.png`);
     assert.equal(assets[collection.imageId].decorative, false);
     assert.ok(Object.hasOwn(links, collection.orderLinkId));
-    assert.deepEqual(links[collection.orderLinkId], { href: null, reservedPath: null });
+    assert.deepEqual(links[collection.orderLinkId], { href: "/contact/", reservedPath: null });
   }
 });

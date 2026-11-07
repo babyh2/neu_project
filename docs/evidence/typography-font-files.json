@@ -1,0 +1,107 @@
+[
+  {
+    "path": "public/assets/fonts/unbounded-variable.woff2",
+    "sha256": "d831bbd554ad694b8bc1adeb0a7870ca6388b1636aacfa395d403d165a26913e",
+    "bytes": 260456,
+    "names": {
+      "0": "Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)",
+      "1": "Unbounded",
+      "2": "Regular",
+      "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "14": "https://scripts.sil.org/OFL"
+    },
+    "fsType": 0,
+    "vietnamese_sample": "Bảo Minh gạo ST25 Ruộng Rươi Séng Cù Khoáng Việt Nam",
+    "missing": []
+  },
+  {
+    "path": "public/assets/fonts/utm-talling-bold.woff2",
+    "sha256": "d8f21ebbd8c6b968d7dd214b60b5dd7b1e54e1e1ab3cdd661565b6bdeeca5afe",
+    "bytes": 10828,
+    "names": {
+      "0": "Thiết kế bởi Michael Đinh Kiên - \"In God We Trust - Free for everyone\" Email: fontchudepc@gmail.com; www.fontchudep.com",
+      "1": "UTM Talling",
+      "2": "Bold",
+      "13": "",
+      "14": ""
+    },
+    "fsType": 6,
+    "vietnamese_sample": "Bảo Minh gạo ST25 Ruộng Rươi Séng Cù Khoáng Việt Nam",
+    "missing": []
+  },
+  {
+    "path": "public/assets/fonts/utm-talling-regular.woff2",
+    "sha256": "f39a9b2a9c756ad0e6c2a78a3317593b76f11a91c17c8d04cdca0e29ba9a297e",
+    "bytes": 10648,
+    "names": {
+      "0": "Thiết kế bởi Michael Đinh Kiên - \"In God We Trust - Free for everyone\" Email: fontchudepc@gmail.com; www.fontchudep.com",
+      "1": "UTM Talling",
+      "2": "Regular",
+      "13": "",
+      "14": ""
+    },
+    "fsType": 6,
+    "vietnamese_sample": "Bảo Minh gạo ST25 Ruộng Rươi Séng Cù Khoáng Việt Nam",
+    "missing": []
+  },
+  {
+    "path": "public/assets/fonts/uvn-nhat-ky-bold-italic.woff2",
+    "sha256": "44a22beb21f03ca973c222351f7bdebb0e01d9a8e0acc0d481ac6a9d6a5a1d1f",
+    "bytes": 27752,
+    "names": {
+      "0": "(c) Copyright 2001 by Tom Truong. All Rights Reserved",
+      "1": "UVN Nhat Ky",
+      "2": "BoldItalic",
+      "13": "",
+      "14": ""
+    },
+    "fsType": 6,
+    "vietnamese_sample": "Bảo Minh gạo ST25 Ruộng Rươi Séng Cù Khoáng Việt Nam",
+    "missing": []
+  },
+  {
+    "path": "public/assets/fonts/uvn-nhat-ky-bold.woff2",
+    "sha256": "cc0a5a1da5ab7afa8bd07b750b4a1169f4375dc82b44e87fdf6c040892c37380",
+    "bytes": 26396,
+    "names": {
+      "0": "(c) Copyright 2001 by Tom Truong. All Rights Reserved",
+      "1": "UVN Nhat Ky",
+      "2": "Bold",
+      "13": "",
+      "14": ""
+    },
+    "fsType": 6,
+    "vietnamese_sample": "Bảo Minh gạo ST25 Ruộng Rươi Séng Cù Khoáng Việt Nam",
+    "missing": []
+  },
+  {
+    "path": "public/assets/fonts/uvn-nhat-ky-italic.woff2",
+    "sha256": "9f9891a0b6a41f9a210aee198921ea93f7315f75340974347d9dfda25582cb56",
+    "bytes": 27296,
+    "names": {
+      "0": "(c) Copyright 2001 by Tom Truong. All Rights Reserved",
+      "1": "UVN Nhat Ky",
+      "2": "Italic",
+      "13": "",
+      "14": ""
+    },
+    "fsType": 6,
+    "vietnamese_sample": "Bảo Minh gạo ST25 Ruộng Rươi Séng Cù Khoáng Việt Nam",
+    "missing": []
+  },
+  {
+    "path": "public/assets/fonts/uvn-nhat-ky-regular.woff2",
+    "sha256": "dfa67121529ddc10ef127be48b4c84ffd5bd8e0fa50eb2af4e3a12e8248ee3db",
+    "bytes": 25812,
+    "names": {
+      "0": "(c) Copyright 2001 by Tom Truong. All Rights Reserved",
+      "1": "UVN Nhat Ky",
+      "2": "Regular",
+      "13": "",
+      "14": ""
+    },
+    "fsType": 6,
+    "vietnamese_sample": "Bảo Minh gạo ST25 Ruộng Rươi Séng Cù Khoáng Việt Nam",
+    "missing": []
+  }
+]

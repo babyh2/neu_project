@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { partnerContent } from "../src/content/partner.ts";
 import { links } from "../src/content/links.ts";
 
-test("Partner hero preserves approved source copy and nullable quote destination", () => {
+test("Partner hero preserves approved source copy and owner-approved inquiry anchor", () => {
   assert.deepEqual(partnerContent.hero, {
     eyebrow: "- LAND - PEOPLE - TRADITION",
     heading: "Your partner for Vietnamese specialty rice",
@@ -14,7 +14,10 @@ test("Partner hero preserves approved source copy and nullable quote destination
     quoteLinkId: "requestQuote",
   });
   assert.equal(partnerContent.hero.headingLines.join(" "), partnerContent.hero.heading);
-  assert.deepEqual(links[partnerContent.hero.quoteLinkId], { href: null, reservedPath: null });
+  assert.deepEqual(links[partnerContent.hero.quoteLinkId], {
+    href: "/partners/#partner-inquiry",
+    reservedPath: null,
+  });
   assert.deepEqual(links.partners, { href: "/partners/", reservedPath: "/partners/" });
 });
 

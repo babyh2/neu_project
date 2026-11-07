@@ -23,7 +23,7 @@ test("Insight hero and featured preserve source copy and supplied images and nul
   assert.deepEqual(links[insightContent.featured.linkId], { href: null, reservedPath: null });
 });
 
-test("Insight topics have six distinct supplied images and nullable article destinations in design order", () => {
+test("Insight topics have six distinct supplied images and owner-approved article destinations in design order", () => {
   const cards = insightContent.topics.cards;
   assert.deepEqual(
     cards.map((card) => card.title),
@@ -40,6 +40,7 @@ test("Insight topics have six distinct supplied images and nullable article dest
   assert.equal(new Set(cards.map((card) => card.linkId)).size, 6);
   for (const card of cards) {
     assert.equal(assets[card.imageId].src, `/assets/supplied/${card.imageId}.png`);
-    assert.deepEqual(links[card.linkId], { href: null, reservedPath: null });
+    assert.ok(links[card.linkId].href.startsWith("https://"));
+    assert.equal(links[card.linkId].reservedPath, null);
   }
 });

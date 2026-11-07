@@ -29,7 +29,14 @@ export function MobileNavigation({ activeLinkId = "home" }: { activeLinkId?: Lin
         <span aria-hidden="true">{open ? "×" : "☰"}</span>
       </button>
       {open && (
-        <nav id="mobile-menu" aria-label="Mobile navigation" className="mobile-menu">
+        <nav
+          id="mobile-menu"
+          aria-label="Mobile navigation"
+          className="mobile-menu"
+          onClick={(event) => {
+            if (event.target instanceof Element && event.target.closest("a")) setOpen(false);
+          }}
+        >
           {siteContent.navigation.map((item) => (
             <ConfiguredLink
               key={item.linkId}

@@ -1,3 +1,5 @@
+> Chủ dự án duyệt ngày 2026-11-07: thêm liên kết/anchor và Google Maps theo [contract cập nhật](contracts.md). Giới hạn null/no-map bên dưới là baseline lịch sử cho phần đã được cấp. Form tiếp tục demo local.
+
 # Contracts — Partner, Insight, Contact
 
 [ADR006](decisions/006-remaining-pages-harness.md), [plan](plans/active/remaining-pages.md), [Partner](design/partner.md), [Insight](design/insight.md), [Contact](design/contact.md), [nullable chung](contracts.md). Tất cả interfaces/files dưới đây là **dự kiến**; không tạo route/stub hoặc đổi app source ở lượt harness. Ba gate -00 đã có context/PNG/reference; giữ evidence và reverify nếu design đổi trước code.

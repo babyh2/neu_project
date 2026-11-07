@@ -46,7 +46,7 @@ export const homeContent = {
     },
     {
       imageId: "productCollection",
-      linkId: "products",
+      linkId: "productCollections",
       label: "VIETNAMESE SPECIALTY COLLECTION",
       title: "Explore our portfolio",
       description:

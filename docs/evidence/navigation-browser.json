@@ -1,0 +1,1849 @@
+{
+  "checked_at": "2026-11-07T13:33:23.922Z",
+  "snapshot": "d6904e82297c0f3a5ee1f17f763df106f1f92b2fad97d179b5d274c662612e7b",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.80",
+    "revision": "@fb096c0011f9d50f0a264a9376420cdea9c421e3",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75.27"
+  },
+  "result": "passed",
+  "cases": 135,
+  "results": [
+    {
+      "type": "route-viewport",
+      "route": "/",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/products",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/products",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/rice-origins",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/partners",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/insights",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/contact",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "map": {
+        "width": 422,
+        "height": 540.296875,
+        "x": 614.5,
+        "y": 549.6875
+      },
+      "fields": {
+        "width": 422,
+        "height": 540.296875,
+        "x": 160.5,
+        "y": 549.6875
+      },
+      "screenshot": "docs/evidence/visual/navigation-contact-1440.jpg"
+    },
+    {
+      "type": "route-viewport",
+      "route": "/",
+      "width": 1024,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/products",
+      "width": 1024,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/products",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/rice-origins",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/partners",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/insights",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/contact",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "map": {
+        "width": 378.5,
+        "height": 540.296875,
+        "x": 520.5,
+        "y": 509.0625
+      },
+      "fields": {
+        "width": 378.5,
+        "height": 540.296875,
+        "x": 110,
+        "y": 509.0625
+      }
+    },
+    {
+      "type": "route-viewport",
+      "route": "/",
+      "width": 768,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/products",
+      "width": 768,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/products",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/rice-origins",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/partners",
+      "width": 768,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/partners",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/insights",
+      "width": 768,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/insights",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/contact",
+      "width": 768,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/contact",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "map": {
+        "width": 250.5,
+        "height": 592.890625,
+        "x": 392.5,
+        "y": 495.6875
+      },
+      "fields": {
+        "width": 250.5,
+        "height": 592.890625,
+        "x": 110,
+        "y": 495.6875
+      }
+    },
+    {
+      "type": "route-viewport",
+      "route": "/",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/products",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/products",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/rice-origins",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/partners",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/partners",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/insights",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/insights",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/contact",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/contact",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "map": {
+        "width": 303,
+        "height": 553.890625,
+        "x": 36,
+        "y": 1065.265625
+      },
+      "fields": {
+        "width": 303,
+        "height": 553.890625,
+        "x": 36,
+        "y": 479.375
+      },
+      "screenshot": "docs/evidence/visual/navigation-contact-390.jpg"
+    },
+    {
+      "type": "route-viewport",
+      "route": "/",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/products",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/products",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/rice-origins",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/partners",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/partners",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/insights",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/insights",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "type": "route-viewport",
+      "route": "/contact",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "nested": 0,
+      "current": [
+        {
+          "href": "/contact",
+          "decoration": "underline"
+        }
+      ],
+      "social": [
+        {
+          "href": "https://www.facebook.com/baominhrice/",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://shopee.vn/baominh060723",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.lazada.vn/#?",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "map": {
+        "width": 233,
+        "height": 553.890625,
+        "x": 29,
+        "y": 1146.859375
+      },
+      "fields": {
+        "width": 233,
+        "height": 553.890625,
+        "x": 29,
+        "y": 560.96875
+      },
+      "screenshot": "docs/evidence/visual/navigation-contact-320.jpg"
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-card:nth-child(1)",
+      "href": "/products/#product-profile-st25",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-card:nth-child(2)",
+      "href": "/products/#product-profile-seng-cu",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-card:nth-child(3)",
+      "href": "/products/#product-collections-title",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".products-section .section-view-link",
+      "href": "/products/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".business-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".stories-section .section-view-link",
+      "href": "/insights/#insight-topics-title",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".partner-quote-link",
+      "href": "/partners/#partner-inquiry",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-collection-card:nth-child(1)",
+      "href": "/contact/",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-collection-card:nth-child(2)",
+      "href": "/contact/",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-collection-card:nth-child(3)",
+      "href": "/contact/",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-collection-card:nth-child(4)",
+      "href": "/contact/",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-collection-card:nth-child(5)",
+      "href": "/contact/",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".desktop-actions .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".desktop-actions .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".desktop-actions .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".desktop-actions .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".desktop-actions .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".desktop-actions .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "external-click",
+      "selector": ".story-card:nth-child(1)",
+      "href": "https://vcci.com.vn/tin-tuc/bao-minh-dua-thuong-hieu-gao-viet-vuon-tam-quoc-te",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".story-card:nth-child(2)",
+      "href": "https://gaobaominh.vn/han-hoan-chi-minh-hai-phong-voi-mot-mua-lua-st25-ruong-ruoi-dai-thang",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".story-card:nth-child(3)",
+      "href": "https://tienphong.vn/ha-noi-day-manh-chuoi-gia-tri-gao-huu-co-dong-phu-post1852496.tpo",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(1)",
+      "href": "https://vcci.com.vn/tin-tuc/bao-minh-dua-thuong-hieu-gao-viet-vuon-tam-quoc-te",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(2)",
+      "href": "https://gaobaominh.vn/han-hoan-chi-minh-hai-phong-voi-mot-mua-lua-st25-ruong-ruoi-dai-thang",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(3)",
+      "href": "https://tienphong.vn/ha-noi-day-manh-chuoi-gia-tri-gao-huu-co-dong-phu-post1852496.tpo",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(4)",
+      "href": "https://gaobaominh.vn/gui-tinh-yeu-nong-san-viet-den-indonesia-gao-bao-minh-cung-tai-nang-tre-ngoai-giao-tai-jakarta",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(5)",
+      "href": "https://gaobaominh.vn/gao-bao-minh-tham-gia-hoi-thao-chuyen-doi-so-trong-an-toan-thuc-pham-thu-do-2026",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(6)",
+      "href": "https://gaobaominh.vn/bo-suu-tap-queen-rice-tinh-hoa-tu-hanh-trinh-gieo-tam-vao-hat-gao-bao-minh",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-card:nth-child(1)",
+      "href": "/products/#product-profile-st25",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-card:nth-child(2)",
+      "href": "/products/#product-profile-seng-cu",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-card:nth-child(3)",
+      "href": "/products/#product-collections-title",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".products-section .section-view-link",
+      "href": "/products/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".business-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".stories-section .section-view-link",
+      "href": "/insights/#insight-topics-title",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".partner-quote-link",
+      "href": "/partners/#partner-inquiry",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-collection-card:nth-child(1)",
+      "href": "/contact/",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-collection-card:nth-child(2)",
+      "href": "/contact/",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-collection-card:nth-child(3)",
+      "href": "/contact/",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-collection-card:nth-child(4)",
+      "href": "/contact/",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": ".product-collection-card:nth-child(5)",
+      "href": "/contact/",
+      "edge": true
+    },
+    {
+      "type": "internal-click",
+      "selector": "#mobile-menu .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": "#mobile-menu .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": "#mobile-menu .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": "#mobile-menu .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": "#mobile-menu .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "internal-click",
+      "selector": "#mobile-menu .order-link",
+      "href": "/contact/",
+      "edge": false
+    },
+    {
+      "type": "external-click",
+      "selector": ".story-card:nth-child(1)",
+      "href": "https://vcci.com.vn/tin-tuc/bao-minh-dua-thuong-hieu-gao-viet-vuon-tam-quoc-te",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".story-card:nth-child(2)",
+      "href": "https://gaobaominh.vn/han-hoan-chi-minh-hai-phong-voi-mot-mua-lua-st25-ruong-ruoi-dai-thang",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".story-card:nth-child(3)",
+      "href": "https://tienphong.vn/ha-noi-day-manh-chuoi-gia-tri-gao-huu-co-dong-phu-post1852496.tpo",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(1)",
+      "href": "https://vcci.com.vn/tin-tuc/bao-minh-dua-thuong-hieu-gao-viet-vuon-tam-quoc-te",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(2)",
+      "href": "https://gaobaominh.vn/han-hoan-chi-minh-hai-phong-voi-mot-mua-lua-st25-ruong-ruoi-dai-thang",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(3)",
+      "href": "https://tienphong.vn/ha-noi-day-manh-chuoi-gia-tri-gao-huu-co-dong-phu-post1852496.tpo",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(4)",
+      "href": "https://gaobaominh.vn/gui-tinh-yeu-nong-san-viet-den-indonesia-gao-bao-minh-cung-tai-nang-tre-ngoai-giao-tai-jakarta",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(5)",
+      "href": "https://gaobaominh.vn/gao-bao-minh-tham-gia-hoi-thao-chuyen-doi-so-trong-an-toan-thuc-pham-thu-do-2026",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".insight-card:nth-child(6)",
+      "href": "https://gaobaominh.vn/bo-suu-tap-queen-rice-tinh-hoa-tu-hanh-trinh-gieo-tam-vao-hat-gao-bao-minh",
+      "edge": true,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(1)",
+      "href": "https://www.facebook.com/baominhrice/",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(2)",
+      "href": "https://shopee.vn/baominh060723",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(3)",
+      "href": "https://www.lazada.vn/#?",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "external-click",
+      "selector": ".social-link:nth-child(4)",
+      "href": "https://www.tiktok.com/@nongsanbaominh.official?is_from_webapp=1&sender_device=pc",
+      "edge": false,
+      "newTab": true
+    },
+    {
+      "type": "map-network",
+      "status": 200
+    },
+    {
+      "type": "keyboard-collection",
+      "destination": "/contact"
+    },
+    {
+      "type": "contact-demo",
+      "enterNoSubmit": true,
+      "reloadClears": true
+    }
+  ]
+}

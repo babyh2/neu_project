@@ -173,7 +173,8 @@ test(
       assert.match(partnerHtml, /aria-current="page"[^>]*>PARTNERS/);
       for (const line of partnerContent.hero.headingLines) assert.ok(partnerHtml.includes(line));
       assert.ok(partnerHtml.includes(partnerContent.hero.description));
-      assert.match(partnerHtml, /aria-disabled="true">REQUEST A QUOTE<span/);
+      assert.match(partnerHtml, /href="\/partners#partner-inquiry">REQUEST A QUOTE<\/a>/);
+      assert.match(partnerHtml, /id="partner-inquiry"/);
       assert.ok(partnerHtml.includes(partnerContent.capabilitiesSection.heading));
       assert.ok(partnerHtml.includes(partnerContent.capabilitiesSection.intro));
       const capabilitySection = partnerHtml.match(

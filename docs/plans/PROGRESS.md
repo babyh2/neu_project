@@ -1,5 +1,11 @@
 ﻿# Trạng thái hiện tại
 
+- 2026-11-07: Bỏ toàn bộ Coming soon; link/button hoạt động hover nâng3px/opacity0.88, article nâng một lần; hỗ trợ reduced motion/touch. Full check11/11, Chrome E2E167/167 đạt, gồm30route/viewport không còn nhãn và30hover checks; [evidence](../evidence/interactions.md). Acceptance lịch sử giữ needs_verification; evidence có nhãn cũ không áp dụng UI mới.
+
+- 2026-11-07: Đã gắn URL/anchor owner cấp, gạch chân menu hiện tại, click toàn thẻ Product/Insight, link ngoài tab mới và Google Maps bằng kích thước Contact fields. Chrome production135/135 ca đạt; [navigation evidence](../evidence/navigation.md). Acceptance lịch sử giữ needs_verification; null-link/no-map evidence cũ không còn áp dụng cho phạm vi đã đổi. Figma hết quota trước reference map bên trái Contact; bố cục theo yêu cầu trực tiếp.
+
+- 2026-11-07: Font owner cấp đã thay fallback: UVN Nhật Ký (heading), UTM Talling (header/menu), Unbounded (body), local WOFF2 đủ tiếng Việt. Full check11/11 và Chrome E2E30/30 đạt, xác minh bảy FontFace loaded/đúng family/không request ngoài; [typography](../evidence/typography.md); evidence layout trước chỉ đúng snapshot cũ, feature acceptance giữ needs_verification.
+
 - 2026-11-07: Đối chiếu Figma sáu trang, sửa tỷ lệ/vị trí hero, khoảng chữ trên mobile, logo/footer và metadata ảnh; thêm texture export Figma. Contract/HTTP assertions đã cập nhật theo tài nguyên/đích owner cấp. Xem [layout resources](../evidence/layout-resources.md); full check11/11 và Chrome E2E30/30 đạt, gồm kiểm alpha ảnh/chữ hero, menu/Escape, form demo và ảnh lỗi. Feature acceptance cũ vẫn needs_verification; báo cáo mới chỉ xác nhận phạm vi sửa layout/tài nguyên và E2E.
 
 - Cập nhật 2026-11-07, Asia/Saigon; timestamps UTC thật trong evidence. HEAD6cbb740, index/thay đổi cũ giữ; không stage/commit/push/deploy.

@@ -1,7 +1,21 @@
+## Điều hướng và bản đồ được chủ dự án cấp — 2026-11-07
+
+Chủ dự án yêu cầu bỏ toàn bộ chữ “Coming soon” ngày2026-11-07. Link null tiếp tục là text không tương tác, không tự điền URL. Các link/button hoạt động nâng3px và giảm opacity còn0.88 khi hover bằng chuột; thẻ article nâng cả thẻ một lần. Reduced motion bỏ chuyển động, giữ phản hồi màu và focus bàn phím.
+
+Yêu cầu mới thay thế giới hạn null/no-map lịch sử trong phạm vi sau:
+
+- ORDER và năm collection cards đến Contact; ba thẻ Home đến hai hồ sơ gạo/collections trong Products. View all products đến đầu Products; Read Insight đến topics; business CTA đến Contact.
+- Quote CTA đến #partner-inquiry cùng trang; menu hiện tại gạch chân trên desktop và mobile.
+- Ba bài Home, sáu bài Insight và Facebook/Shopee/Lazada/TikTok dùng URL được cấp trong links.ts. HTTPS mở tab mới với noopener noreferrer; link nội bộ/anchor cùng tab. Instagram/featured article/policies/ngôn ngữ chưa cấp vẫn null.
+- Contact nhúng Google Maps theo địa chỉ công ty hiện có: 123 Dinh Cong Ha, Hanoi, Vietnam; không đoán tọa độ. URL iframe qua links.contactMap. Hai panel bằng width/height, cạnh nhau desktop và xếp dọc mobile. Request bản đồ được duyệt riêng; form vẫn demo local, không gửi dữ liệu nhập cho Google hoặc bên khác.
+- Figma MCP lấy được page metadata nhưng hết quota Starter trước context/PNG của reference bên trái Contact. Bố cục bản đồ theo kích thước được yêu cầu trực tiếp; chưa đối chiếu được reference đó.
+- Acceptance cũ bị ảnh hưởng giữ needs_verification; [bằng chứng mới](evidence/navigation.md) xác nhận phạm vi điều hướng/map.
+
 # Cập nhật tài nguyên đã được chủ dự án cấp — 2026-11-07
 
 Yêu cầu trực tiếp của chủ dự án ngày 2026-11-07 thay thế các giới hạn placeholder bên dưới cho phạm vi đã được cấp:
 
+- Chủ dự án đã cấp UVN Nhật Ký cho heading, UTM Talling cho header/menu và Unbounded cho body. Font local WOFF2 tại public/assets/fonts; URL/family/weight qua assets registry và FontStyles server component. Xem [nguồn font](../public/assets/fonts/SOURCES.md) và [typography evidence](evidence/typography.md).
 - Sáu đích điều hướng Home, Products, Rice Origins, Partners, Insight và Contact đã được xác nhận; Rice Origins có mục menu riêng.
 - Ảnh từ `image/` được sao chép vào `public/assets/supplied/`, giữ riêng ảnh Home/Product và tham chiếu qua assets registry. Width/height là metadata PNG thật.
 - Hai texture giấy được tải từ asset export của Figma Home 2001:11; không dùng screenshot thiết kế làm UI. URL runtime chỉ là đường dẫn nội bộ.

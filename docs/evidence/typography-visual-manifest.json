@@ -1,0 +1,114 @@
+{
+  "snapshot": "6f053ad3afa5a17a27e9c5493f3103ae42c8c45b8c905a56a8819ed03027076a",
+  "checked_at": "2026-11-07T09:33:05.809Z",
+  "images": [
+    {
+      "path": "docs/evidence/visual/typography-home-1440.jpg",
+      "route": "/",
+      "viewport": 1440,
+      "sha256": "28209102cca8800f46fffabc552a1a7fb54fdba5902ae91403aa49fe73f1c1d0"
+    },
+    {
+      "path": "docs/evidence/visual/typography-products-1440.jpg",
+      "route": "/products",
+      "viewport": 1440,
+      "sha256": "cd2e0e3f1445c5469bf5f16d499a38512c3ef965068f431f97d1c466e8a7b5d2"
+    },
+    {
+      "path": "docs/evidence/visual/typography-rice-origins-1440.jpg",
+      "route": "/rice-origins",
+      "viewport": 1440,
+      "sha256": "981dfbff2f9b2163cd9220540538c918af115ca80855a0bbc063837877180fa5"
+    },
+    {
+      "path": "docs/evidence/visual/typography-partners-1440.jpg",
+      "route": "/partners",
+      "viewport": 1440,
+      "sha256": "1e9be865b3b75503d0bdad1b76e43841a6b00cd958c037ef431f06c6383d676f"
+    },
+    {
+      "path": "docs/evidence/visual/typography-insights-1440.jpg",
+      "route": "/insights",
+      "viewport": 1440,
+      "sha256": "61ecf7f068c69f4db9ea44ef2fd14679fe2a3a5af0a512196c630e596840999a"
+    },
+    {
+      "path": "docs/evidence/visual/typography-contact-1440.jpg",
+      "route": "/contact",
+      "viewport": 1440,
+      "sha256": "c1f3771b91e458d773ab5998c34b311fe4b93a8f4a1324fa2bda4d7ead952f0e"
+    },
+    {
+      "path": "docs/evidence/visual/typography-home-390.jpg",
+      "route": "/",
+      "viewport": 390,
+      "sha256": "1c969a308c2e7332c47c71adebfe2e1bcfb296add984ec51040ca98bed5bfbe1"
+    },
+    {
+      "path": "docs/evidence/visual/typography-products-390.jpg",
+      "route": "/products",
+      "viewport": 390,
+      "sha256": "c78bfeb950ba52452553248d55c00b05ec6b989766370a0973bf976fc651c232"
+    },
+    {
+      "path": "docs/evidence/visual/typography-rice-origins-390.jpg",
+      "route": "/rice-origins",
+      "viewport": 390,
+      "sha256": "011f04300ac592d40a942a1811e708dfc5b838b6d694c873a97cd35fcec42e35"
+    },
+    {
+      "path": "docs/evidence/visual/typography-partners-390.jpg",
+      "route": "/partners",
+      "viewport": 390,
+      "sha256": "1b050a8059869acdaa4df1ddd48f6103bbbc6f054d8988b66b78f33b9814b2cb"
+    },
+    {
+      "path": "docs/evidence/visual/typography-insights-390.jpg",
+      "route": "/insights",
+      "viewport": 390,
+      "sha256": "c97b3d0f47053b7052acbe1159e471440133f92f59b7c9745cd8e6aedf294683"
+    },
+    {
+      "path": "docs/evidence/visual/typography-contact-390.jpg",
+      "route": "/contact",
+      "viewport": 390,
+      "sha256": "43d5ddefbee085291caba23f15201597010ec687cd8d9839ba8524953003a333"
+    },
+    {
+      "path": "docs/evidence/visual/typography-home-320.jpg",
+      "route": "/",
+      "viewport": 320,
+      "sha256": "04314f783455afb508620ec02c07bb809e75964951cb1c36d14488b1df381708"
+    },
+    {
+      "path": "docs/evidence/visual/typography-products-320.jpg",
+      "route": "/products",
+      "viewport": 320,
+      "sha256": "19eb06546e481b90c061ec0a577bf6db5f75b1b65e95c6bc21bd29844893774d"
+    },
+    {
+      "path": "docs/evidence/visual/typography-rice-origins-320.jpg",
+      "route": "/rice-origins",
+      "viewport": 320,
+      "sha256": "e78d1e6d475023ee4fca0cf869fd7cb34a2f7d7e88bc344d9e7cfd5ba71bcb8f"
+    },
+    {
+      "path": "docs/evidence/visual/typography-partners-320.jpg",
+      "route": "/partners",
+      "viewport": 320,
+      "sha256": "0dbc14050f0321f260c109bed641642bb2f446c626075685444770aecae8823f"
+    },
+    {
+      "path": "docs/evidence/visual/typography-insights-320.jpg",
+      "route": "/insights",
+      "viewport": 320,
+      "sha256": "a7db134f4883345fc8e602347d035e5ee58a474997460df0972df9ab6596fefc"
+    },
+    {
+      "path": "docs/evidence/visual/typography-contact-320.jpg",
+      "route": "/contact",
+      "viewport": 320,
+      "sha256": "77b5e318de6a072efbb377367ed5ed1d99d583b0052f46685fb0d1c4beed8e88"
+    }
+  ]
+}

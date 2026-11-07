@@ -12,7 +12,11 @@ export function CollectionCard({ collection }: { collection: CollectionData }) {
       />
       <div className="product-collection-copy">
         <h3>{collection.title}</h3>
-        <ConfiguredLink linkId={collection.orderLinkId} className="product-collection-order">
+        <ConfiguredLink
+          linkId={collection.orderLinkId}
+          className="product-collection-order card-cover-link"
+          ariaLabel={`Order ${collection.title}`}
+        >
           ORDER NOW
         </ConfiguredLink>
       </div>

@@ -19,7 +19,11 @@ export function InsightCard({
       <div className="insight-card-copy">
         <h3>{title}</h3>
         <p>{description}</p>
-        <ConfiguredLink linkId={linkId} className="insight-explore">
+        <ConfiguredLink
+          linkId={linkId}
+          className="insight-explore card-cover-link"
+          ariaLabel={title}
+        >
           EXPLORE
         </ConfiguredLink>
       </div>

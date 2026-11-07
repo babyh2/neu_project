@@ -53,7 +53,11 @@ export function InquiryForm() {
   }
 
   return (
-    <section className="partner-inquiry" aria-labelledby="partner-inquiry-title">
+    <section
+      id="partner-inquiry"
+      className="partner-inquiry"
+      aria-labelledby="partner-inquiry-title"
+    >
       <AssetImage assetId="paperTexture" className="partner-paper" />
       <div className="page-container partner-business-inner partner-inquiry-layout">
         <div>
