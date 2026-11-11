@@ -2,6 +2,8 @@
 
 # Contact — đặc tả đã đối chiếu Figma context và screenshot
 
+**Thiết kế body hiện hành từ 2026-11-11:** chủ dự án cấp ảnh và [trang Liên hệ](https://gaobaominh.vn/lien-he), thay thiết kế body bên dưới. Theo [ADR007](../decisions/007-languages-contact.md): khung trắng, trái40% chứa thông tin/nút cửa hàng và panel form xám, phải60% Google Maps cao toàn bộ cột; tên/email chung hàng desktop, phone/message full width, nút gửi viền kép xanh. Mobile stack; H1 mới `BAO MINH RICE OFFICE`, thông tin theo nguồn, đủ5ngôn ngữ. Form chỉ demo local/không lưu/không gửi, có accessible labels; href cửa hàng null vì nguồn404. Không phải pixel-match Figma cũ; phần dưới giữ lịch sử tham chiếu.
+
 [Figma2004:78](https://www.figma.com/design/DIheyYC86d4X7oJ9LxJWrt/Website-reBeat?node-id=2004-78),1440×1651; [XML nguồn](../reference/contact-metadata.xml). Đã nhận context đầy đủ và [PNG1440×1651](../reference/contact-current.png), mở xem đối chiếu ngày2026-11-07. [Context prototype bỏ URL tạm](../reference/contact-design-context.txt). Không suy ra bản đồ chỉ vì khoảng trống phải.
 
 Header/logo/menu/languages/ORDER giữ chung. Khung body x77/y195,1276×928. Nội dung bên trái; title `BAO MINH COMPANY` ở x163/y228. Dùng làm H1 duy nhất, không tự đổi thành Contact Us page title trong body. Metadata route dự kiến `Contact | Bao Minh`.

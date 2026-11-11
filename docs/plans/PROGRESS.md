@@ -1,5 +1,9 @@
 ﻿# Trạng thái hiện tại
 
+- 2026-11-11: **SITE-02 và CONTACT-04 passing scope mới**, theo [plan](active/languages-contact.md)/[ADR007](../decisions/007-languages-contact.md). Dropdown English/Svenska/简体中文/한국어/日本語 dịch chữ ứng dụng sáu trang, nhớ locale; Contact theo ảnh/trang nguồn, map cao toàn cột trái, form gửi demo local.
+- Full check11/11; Chrome160/160 gồm6routes×5locales×5viewports, native dropdown/labels/errors/draft, clientWidth không tràn và zoom thật200%. [Evidence cuối](../evidence/contact-redesign.md), [ngôn ngữ](../evidence/languages.md). Store URL nguồn404 giữ null; chữ ảnh/Google Maps giữ nguyên, không gửi form thật.
+- Đã reverify SITE-02 sau Contact rồi CONTACT-04; acceptance lịch sử/SITE-01 giữ trạng thái cũ, không áp dụng old EN-SE/no-submit/equal-map-field cho UI mới. HEADbb96994, không stage/commit/push/deploy; [session](sessions/2026-11-11-languages-contact.md).
+
 - 2026-11-07: Bỏ toàn bộ Coming soon; link/button hoạt động hover nâng3px/opacity0.88, article nâng một lần; hỗ trợ reduced motion/touch. Full check11/11, Chrome E2E167/167 đạt, gồm30route/viewport không còn nhãn và30hover checks; [evidence](../evidence/interactions.md). Acceptance lịch sử giữ needs_verification; evidence có nhãn cũ không áp dụng UI mới.
 
 - 2026-11-07: Đã gắn URL/anchor owner cấp, gạch chân menu hiện tại, click toàn thẻ Product/Insight, link ngoài tab mới và Google Maps bằng kích thước Contact fields. Chrome production135/135 ca đạt; [navigation evidence](../evidence/navigation.md). Acceptance lịch sử giữ needs_verification; null-link/no-map evidence cũ không còn áp dụng cho phạm vi đã đổi. Figma hết quota trước reference map bên trái Contact; bố cục theo yêu cầu trực tiếp.

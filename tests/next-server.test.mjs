@@ -67,7 +67,7 @@ test(
       assert.match(html, /rooted in the land/);
       assert.match(html, /YEARS OF RICE INDUSTRY EXPERIENCE/);
       assert.match(html, /A sense of place/);
-      assert.match(html, /Hành trình minh bạch từ cánh đồng đến bữa cơm Việt/);
+      assert.match(html, /A transparent journey from the fields to the Vietnamese table/);
       assert.match(html, /aria-label="Main navigation"/);
       assert.doesNotMatch(html, /To get started, edit|Deploy Now/);
       const resource = html.match(/(?:src|href)="(\/_next\/[^\"]+)"/);
@@ -192,7 +192,11 @@ test(
       }
       assert.equal((partnerHtml.match(/<form\b/g) ?? []).length, 1);
       assert.equal((partnerHtml.match(/<input\b/g) ?? []).length, 6);
-      assert.equal((partnerHtml.match(/<select\b/g) ?? []).length, 2);
+      assert.equal(
+        (partnerHtml.match(/<select\b/g) ?? []).length,
+        3,
+        "Two inquiry selects plus shared language selector",
+      );
       assert.equal((partnerHtml.match(/<textarea\b/g) ?? []).length, 1);
       const inquiryForm = partnerHtml.match(/<form\b[\s\S]*?<\/form>/)?.[0];
       assert.ok(inquiryForm);
@@ -277,10 +281,17 @@ test(
       const contactHtml = await contact.text();
       assert.match(contactHtml, /<title>Contact \| Bao Minh<\/title>/);
       assert.equal((contactHtml.match(/<h1\b/g) ?? []).length, 1);
-      assert.match(contactHtml, /BAO MINH COMPANY/);
+      assert.match(contactHtml, /BAO MINH RICE OFFICE/);
       assert.match(contactHtml, /aria-current="page"[^>]*>CONTACT/);
       assert.equal(footerOf(contactHtml), footerOf(html));
-      assert.doesNotMatch(contactHtml, /<form\b|<button[^>]*type="submit"/);
+      assert.equal((contactHtml.match(/<form\b/g) ?? []).length, 1);
+      const contactForm = contactHtml.match(/<form\b[\s\S]*?<\/form>/)?.[0];
+      assert.ok(contactForm);
+      assert.doesNotMatch(contactForm, /action=|formAction=|method=/);
+      assert.match(contactForm, /type="submit" disabled=""/);
+      assert.match(contactForm, /Nothing is sent or saved/);
+      assert.match(contactHtml, /class="contact-map-container"/);
+      assert.match(contactHtml, /class="contact-button contact-store" aria-disabled="true"/);
       for (const label of ["Full name", "Email", "Phone number", "Message"])
         assert.ok(contactHtml.includes(label));
       for (const path of [

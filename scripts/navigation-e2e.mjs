@@ -211,11 +211,12 @@ try {
       const observation = await evaluate(`(() => {
         const current=[...document.querySelectorAll('header a[aria-current="page"]')].filter(e=>e.getBoundingClientRect().width>0);
         const fields=document.querySelector('.contact-fields')?.getBoundingClientRect();
+        const left=document.querySelector('.contact-left')?.getBoundingClientRect();
         const map=document.querySelector('.contact-map')?.getBoundingClientRect();
         return {comingSoon:/coming\\s+soon/i.test(document.body.innerText),overflow:document.documentElement.scrollWidth>innerWidth, h1:document.querySelectorAll('h1').length,
           nested:document.querySelectorAll('a a').length, current:current.map(e=>({href:e.pathname,decoration:getComputedStyle(e).textDecorationLine})),
           social:[...document.querySelectorAll('footer a.social-link')].map(e=>({href:e.href,target:e.target,rel:e.rel})),
-          map:map&&{width:map.width,height:map.height,x:map.x,y:map.y},fields:fields&&{width:fields.width,height:fields.height,x:fields.x,y:fields.y}};
+          map:map&&{width:map.width,height:map.height,x:map.x,y:map.y},fields:fields&&{width:fields.width,height:fields.height,x:fields.x,y:fields.y},left:left&&{width:left.width,height:left.height,x:left.x,y:left.y}};
       })()`);
       assert.equal(observation.overflow, false, `${route}/${width} overflow`);
       assert.equal(observation.comingSoon, false, `${route}/${width}: no Coming soon text`);
@@ -230,16 +231,20 @@ try {
         assert.match(social.rel, /noopener/);
       }
       if (observation.map) {
-        assert.ok(
-          Math.abs(observation.map.width - observation.fields.width) < 1,
-          "equal panel widths",
-        );
-        assert.ok(
-          Math.abs(observation.map.height - observation.fields.height) < 1,
-          "equal panel heights",
-        );
-        if (width > 700) assert.equal(observation.map.y, observation.fields.y);
-        else assert.ok(observation.map.y > observation.fields.y);
+        if (width >= 768) {
+          assert.ok(
+            observation.map.width > observation.left.width,
+            "Reference map column wider than office/form column",
+          );
+          assert.ok(
+            Math.abs(observation.map.height - observation.left.height) < 1,
+            "Map fills the whole office/form column",
+          );
+          assert.equal(observation.map.y, observation.left.y);
+        } else {
+          assert.ok(observation.map.y > observation.fields.y + observation.fields.height);
+          assert.ok(observation.map.height >= 360, "Usable mobile map height");
+        }
       }
       if (width <= 1100) {
         await call("Input.dispatchKeyEvent", {
@@ -359,7 +364,7 @@ try {
   await delay(250);
   assert.equal(
     await evaluate(
-      "location.pathname === '/contact' && !location.search && !document.querySelector('main form') && localStorage.length === 0 && sessionStorage.length === 0",
+      "location.pathname === '/contact' && !location.search && document.querySelectorAll('main form').length === 1 && document.querySelector('.contact-result').textContent.includes('Nothing was sent') && localStorage.length === 0 && sessionStorage.length === 0",
     ),
     true,
   );
@@ -375,7 +380,7 @@ try {
   );
   await go("/contact");
   assert.equal(await evaluate("document.querySelector('#contact-name').value"), "");
-  results.push({ type: "contact-demo", enterNoSubmit: true, reloadClears: true });
+  results.push({ type: "contact-demo", enterLocalOnly: true, reloadClears: true });
   await call("Emulation.setDeviceMetricsOverride", {
     width: 1440,
     height: 900,

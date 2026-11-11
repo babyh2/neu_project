@@ -8,7 +8,6 @@ import { productContent } from "../src/content/product.ts";
 
 test("shared navigation keeps Home compatibility and six working page destinations", () => {
   assert.equal(homeContent.navigation, siteContent.navigation);
-  assert.equal(homeContent.languages, siteContent.languages);
   assert.deepEqual(
     siteContent.navigation.map(({ linkId }) => linkId),
     ["home", "products", "riceOrigins", "partners", "insights", "contact"],

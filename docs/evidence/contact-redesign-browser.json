@@ -1,0 +1,4167 @@
+{
+  "checked_at": "2026-11-11T16:06:04.286Z",
+  "snapshot": "ff7e32912c09983a310c987c16fa099c6bb12adf5940a2dc9fb4f657e0f4258f",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.39",
+    "revision": "@9a31f0acec1854d44e49a73fbf8017598151a583",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.23"
+  },
+  "result": "passed",
+  "cases": 160,
+  "mapScreenshots": [
+    "docs/evidence/visual/contact-redesign-contact-320-en-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-390-en-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-390-sv-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-390-zh-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-390-ko-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-390-ja-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-768-en-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-1024-en-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-1440-en-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-1440-sv-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-1440-zh-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-1440-ko-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-1440-ja-map.jpg",
+    "docs/evidence/visual/contact-redesign-contact-real-zoom200-map.jpg"
+  ],
+  "results": [
+    {
+      "type": "native-selector-keyboard",
+      "key": "ArrowDown",
+      "locale": "sv",
+      "focus": true
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamese rice",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamesiskt ris",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "宝明——越南稻米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "바오민 — 베트남 쌀",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "バオミン — ベトナムのお米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Product | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Produkter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "产品 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "제품 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "製品 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Rice Origins | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Risets ursprung | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "稻米产地 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "쌀의 원산지 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お米の産地 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partners | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partner | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "合作伙伴 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "파트너 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "パートナー | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insight | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insikter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "资讯 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "인사이트 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "インサイト | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Contact | Bao Minh",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 26,
+            "y": 120,
+            "width": 253,
+            "height": 773.046875,
+            "bottom": 893.046875,
+            "right": 279
+          },
+          "map": {
+            "x": 26,
+            "y": 917.046875,
+            "width": 253,
+            "height": 360,
+            "bottom": 1277.046875,
+            "right": 279
+          },
+          "fields": {
+            "x": 26,
+            "y": 396.046875,
+            "width": 253,
+            "height": 497,
+            "bottom": 893.046875,
+            "right": 279
+          },
+          "name": {
+            "x": 42,
+            "y": 452.234375,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 496.625,
+            "right": 263
+          },
+          "email": {
+            "x": 42,
+            "y": 511.625,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 556.015625,
+            "right": 263
+          },
+          "phone": {
+            "x": 42,
+            "y": 571.015625,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 615.40625,
+            "right": 263
+          },
+          "message": {
+            "x": 42,
+            "y": 630.40625,
+            "width": 221,
+            "height": 156.34375,
+            "bottom": 786.75,
+            "right": 263
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-320-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Kontakt | Bao Minh",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 26,
+            "y": 120,
+            "width": 253,
+            "height": 792.546875,
+            "bottom": 912.546875,
+            "right": 279
+          },
+          "map": {
+            "x": 26,
+            "y": 936.546875,
+            "width": 253,
+            "height": 360,
+            "bottom": 1296.546875,
+            "right": 279
+          },
+          "fields": {
+            "x": 26,
+            "y": 396.046875,
+            "width": 253,
+            "height": 516.5,
+            "bottom": 912.546875,
+            "right": 279
+          },
+          "name": {
+            "x": 42,
+            "y": 452.234375,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 496.625,
+            "right": 263
+          },
+          "email": {
+            "x": 42,
+            "y": 511.625,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 556.015625,
+            "right": 263
+          },
+          "phone": {
+            "x": 42,
+            "y": 571.015625,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 615.40625,
+            "right": 263
+          },
+          "message": {
+            "x": 42,
+            "y": 630.40625,
+            "width": 221,
+            "height": 156.34375,
+            "bottom": 786.75,
+            "right": 263
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "联系我们 | 宝明",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 26,
+            "y": 120,
+            "width": 253,
+            "height": 746.65625,
+            "bottom": 866.65625,
+            "right": 279
+          },
+          "map": {
+            "x": 26,
+            "y": 890.65625,
+            "width": 253,
+            "height": 360,
+            "bottom": 1250.65625,
+            "right": 279
+          },
+          "fields": {
+            "x": 26,
+            "y": 369.65625,
+            "width": 253,
+            "height": 497,
+            "bottom": 866.65625,
+            "right": 279
+          },
+          "name": {
+            "x": 42,
+            "y": 425.84375,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 470.234375,
+            "right": 263
+          },
+          "email": {
+            "x": 42,
+            "y": 485.234375,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 529.625,
+            "right": 263
+          },
+          "phone": {
+            "x": 42,
+            "y": 544.625,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 589.015625,
+            "right": 263
+          },
+          "message": {
+            "x": 42,
+            "y": 604.015625,
+            "width": 221,
+            "height": 156.34375,
+            "bottom": 760.359375,
+            "right": 263
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "문의 | 바오민",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 26,
+            "y": 120,
+            "width": 253,
+            "height": 766.15625,
+            "bottom": 886.15625,
+            "right": 279
+          },
+          "map": {
+            "x": 26,
+            "y": 910.15625,
+            "width": 253,
+            "height": 360,
+            "bottom": 1270.15625,
+            "right": 279
+          },
+          "fields": {
+            "x": 26,
+            "y": 369.65625,
+            "width": 253,
+            "height": 516.5,
+            "bottom": 886.15625,
+            "right": 279
+          },
+          "name": {
+            "x": 42,
+            "y": 425.84375,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 470.234375,
+            "right": 263
+          },
+          "email": {
+            "x": 42,
+            "y": 485.234375,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 529.625,
+            "right": 263
+          },
+          "phone": {
+            "x": 42,
+            "y": 544.625,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 589.015625,
+            "right": 263
+          },
+          "message": {
+            "x": 42,
+            "y": 604.015625,
+            "width": 221,
+            "height": 156.34375,
+            "bottom": 760.359375,
+            "right": 263
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "clientWidth": 305,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お問い合わせ | バオミン",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 26,
+            "y": 120,
+            "width": 253,
+            "height": 792.546875,
+            "bottom": 912.546875,
+            "right": 279
+          },
+          "map": {
+            "x": 26,
+            "y": 936.546875,
+            "width": 253,
+            "height": 360,
+            "bottom": 1296.546875,
+            "right": 279
+          },
+          "fields": {
+            "x": 26,
+            "y": 396.046875,
+            "width": 253,
+            "height": 516.5,
+            "bottom": 912.546875,
+            "right": 279
+          },
+          "name": {
+            "x": 42,
+            "y": 452.234375,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 496.625,
+            "right": 263
+          },
+          "email": {
+            "x": 42,
+            "y": 511.625,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 556.015625,
+            "right": 263
+          },
+          "phone": {
+            "x": 42,
+            "y": 571.015625,
+            "width": 221,
+            "height": 44.390625,
+            "bottom": 615.40625,
+            "right": 263
+          },
+          "message": {
+            "x": 42,
+            "y": 630.40625,
+            "width": 221,
+            "height": 156.34375,
+            "bottom": 786.75,
+            "right": 263
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamese rice",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign--390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamesiskt ris",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign--390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "宝明——越南稻米",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign--390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "바오민 — 베트남 쌀",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign--390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "バオミン — ベトナムのお米",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign--390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Product | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-products-390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Produkter | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-products-390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "产品 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-products-390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "제품 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-products-390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "製品 | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-products-390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Rice Origins | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-rice-origins-390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Risets ursprung | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-rice-origins-390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "稻米产地 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-rice-origins-390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "쌀의 원산지 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-rice-origins-390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お米の産地 | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-rice-origins-390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partners | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-partners-390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partner | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-partners-390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "合作伙伴 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-partners-390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "파트너 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-partners-390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "パートナー | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-partners-390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insight | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-insights-390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insikter | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-insights-390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "资讯 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-insights-390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "인사이트 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-insights-390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "インサイト | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-insights-390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Contact | Bao Minh",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 26,
+            "y": 120,
+            "width": 323,
+            "height": 773.046875,
+            "bottom": 893.046875,
+            "right": 349
+          },
+          "map": {
+            "x": 26,
+            "y": 917.046875,
+            "width": 323,
+            "height": 360,
+            "bottom": 1277.046875,
+            "right": 349
+          },
+          "fields": {
+            "x": 26,
+            "y": 396.046875,
+            "width": 323,
+            "height": 497,
+            "bottom": 893.046875,
+            "right": 349
+          },
+          "name": {
+            "x": 42,
+            "y": 452.234375,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 496.625,
+            "right": 333
+          },
+          "email": {
+            "x": 42,
+            "y": 511.625,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 556.015625,
+            "right": 333
+          },
+          "phone": {
+            "x": 42,
+            "y": 571.015625,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 615.40625,
+            "right": 333
+          },
+          "message": {
+            "x": 42,
+            "y": 630.40625,
+            "width": 291,
+            "height": 156.34375,
+            "bottom": 786.75,
+            "right": 333
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Kontakt | Bao Minh",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 26,
+            "y": 120,
+            "width": 323,
+            "height": 746.65625,
+            "bottom": 866.65625,
+            "right": 349
+          },
+          "map": {
+            "x": 26,
+            "y": 890.65625,
+            "width": 323,
+            "height": 360,
+            "bottom": 1250.65625,
+            "right": 349
+          },
+          "fields": {
+            "x": 26,
+            "y": 369.65625,
+            "width": 323,
+            "height": 497,
+            "bottom": 866.65625,
+            "right": 349
+          },
+          "name": {
+            "x": 42,
+            "y": 425.84375,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 470.234375,
+            "right": 333
+          },
+          "email": {
+            "x": 42,
+            "y": 485.234375,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 529.625,
+            "right": 333
+          },
+          "phone": {
+            "x": 42,
+            "y": 544.625,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 589.015625,
+            "right": 333
+          },
+          "message": {
+            "x": 42,
+            "y": 604.015625,
+            "width": 291,
+            "height": 156.34375,
+            "bottom": 760.359375,
+            "right": 333
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "联系我们 | 宝明",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 26,
+            "y": 120,
+            "width": 323,
+            "height": 746.65625,
+            "bottom": 866.65625,
+            "right": 349
+          },
+          "map": {
+            "x": 26,
+            "y": 890.65625,
+            "width": 323,
+            "height": 360,
+            "bottom": 1250.65625,
+            "right": 349
+          },
+          "fields": {
+            "x": 26,
+            "y": 369.65625,
+            "width": 323,
+            "height": 497,
+            "bottom": 866.65625,
+            "right": 349
+          },
+          "name": {
+            "x": 42,
+            "y": 425.84375,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 470.234375,
+            "right": 333
+          },
+          "email": {
+            "x": 42,
+            "y": 485.234375,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 529.625,
+            "right": 333
+          },
+          "phone": {
+            "x": 42,
+            "y": 544.625,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 589.015625,
+            "right": 333
+          },
+          "message": {
+            "x": 42,
+            "y": 604.015625,
+            "width": 291,
+            "height": 156.34375,
+            "bottom": 760.359375,
+            "right": 333
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "문의 | 바오민",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 26,
+            "y": 120,
+            "width": 323,
+            "height": 746.65625,
+            "bottom": 866.65625,
+            "right": 349
+          },
+          "map": {
+            "x": 26,
+            "y": 890.65625,
+            "width": 323,
+            "height": 360,
+            "bottom": 1250.65625,
+            "right": 349
+          },
+          "fields": {
+            "x": 26,
+            "y": 369.65625,
+            "width": 323,
+            "height": 497,
+            "bottom": 866.65625,
+            "right": 349
+          },
+          "name": {
+            "x": 42,
+            "y": 425.84375,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 470.234375,
+            "right": 333
+          },
+          "email": {
+            "x": 42,
+            "y": 485.234375,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 529.625,
+            "right": 333
+          },
+          "phone": {
+            "x": 42,
+            "y": 544.625,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 589.015625,
+            "right": 333
+          },
+          "message": {
+            "x": 42,
+            "y": 604.015625,
+            "width": 291,
+            "height": 156.34375,
+            "bottom": 760.359375,
+            "right": 333
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "clientWidth": 375,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お問い合わせ | バオミン",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 26,
+            "y": 120,
+            "width": 323,
+            "height": 746.65625,
+            "bottom": 866.65625,
+            "right": 349
+          },
+          "map": {
+            "x": 26,
+            "y": 890.65625,
+            "width": 323,
+            "height": 360,
+            "bottom": 1250.65625,
+            "right": 349
+          },
+          "fields": {
+            "x": 26,
+            "y": 369.65625,
+            "width": 323,
+            "height": 497,
+            "bottom": 866.65625,
+            "right": 349
+          },
+          "name": {
+            "x": 42,
+            "y": 425.84375,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 470.234375,
+            "right": 333
+          },
+          "email": {
+            "x": 42,
+            "y": 485.234375,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 529.625,
+            "right": 333
+          },
+          "phone": {
+            "x": 42,
+            "y": 544.625,
+            "width": 291,
+            "height": 44.390625,
+            "bottom": 589.015625,
+            "right": 333
+          },
+          "message": {
+            "x": 42,
+            "y": 604.015625,
+            "width": 291,
+            "height": 156.34375,
+            "bottom": 760.359375,
+            "right": 333
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamese rice",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamesiskt ris",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "宝明——越南稻米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "바오민 — 베트남 쌀",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "バオミン — ベトナムのお米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Product | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Produkter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "产品 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "제품 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "製品 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Rice Origins | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Risets ursprung | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "稻米产地 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "쌀의 원산지 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お米の産地 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partners | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partner | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "合作伙伴 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "파트너 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "パートナー | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insight | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insikter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "资讯 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "인사이트 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "インサイト | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Contact | Bao Minh",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 38,
+            "y": 164,
+            "width": 270.515625,
+            "height": 782.34375,
+            "bottom": 946.34375,
+            "right": 308.515625
+          },
+          "map": {
+            "x": 328.515625,
+            "y": 164,
+            "width": 386.484375,
+            "height": 782.34375,
+            "bottom": 946.34375,
+            "right": 715
+          },
+          "fields": {
+            "x": 38,
+            "y": 449.34375,
+            "width": 270.515625,
+            "height": 497,
+            "bottom": 946.34375,
+            "right": 308.515625
+          },
+          "name": {
+            "x": 54,
+            "y": 505.53125,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 549.921875,
+            "right": 292.515625
+          },
+          "email": {
+            "x": 54,
+            "y": 564.921875,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 609.3125,
+            "right": 292.515625
+          },
+          "phone": {
+            "x": 54,
+            "y": 624.3125,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 668.703125,
+            "right": 292.515625
+          },
+          "message": {
+            "x": 54,
+            "y": 683.703125,
+            "width": 238.515625,
+            "height": 156.34375,
+            "bottom": 840.046875,
+            "right": 292.515625
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-768-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Kontakt | Bao Minh",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 38,
+            "y": 164,
+            "width": 270.515625,
+            "height": 782.34375,
+            "bottom": 946.34375,
+            "right": 308.515625
+          },
+          "map": {
+            "x": 328.515625,
+            "y": 164,
+            "width": 386.484375,
+            "height": 782.34375,
+            "bottom": 946.34375,
+            "right": 715
+          },
+          "fields": {
+            "x": 38,
+            "y": 449.34375,
+            "width": 270.515625,
+            "height": 497,
+            "bottom": 946.34375,
+            "right": 308.515625
+          },
+          "name": {
+            "x": 54,
+            "y": 505.53125,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 549.921875,
+            "right": 292.515625
+          },
+          "email": {
+            "x": 54,
+            "y": 564.921875,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 609.3125,
+            "right": 292.515625
+          },
+          "phone": {
+            "x": 54,
+            "y": 624.3125,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 668.703125,
+            "right": 292.515625
+          },
+          "message": {
+            "x": 54,
+            "y": 683.703125,
+            "width": 238.515625,
+            "height": 156.34375,
+            "bottom": 840.046875,
+            "right": 292.515625
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "联系我们 | 宝明",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 38,
+            "y": 164,
+            "width": 270.515625,
+            "height": 755.953125,
+            "bottom": 919.953125,
+            "right": 308.515625
+          },
+          "map": {
+            "x": 328.515625,
+            "y": 164,
+            "width": 386.484375,
+            "height": 755.953125,
+            "bottom": 919.953125,
+            "right": 715
+          },
+          "fields": {
+            "x": 38,
+            "y": 422.953125,
+            "width": 270.515625,
+            "height": 497,
+            "bottom": 919.953125,
+            "right": 308.515625
+          },
+          "name": {
+            "x": 54,
+            "y": 479.140625,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 292.515625
+          },
+          "email": {
+            "x": 54,
+            "y": 538.53125,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 582.921875,
+            "right": 292.515625
+          },
+          "phone": {
+            "x": 54,
+            "y": 597.921875,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 642.3125,
+            "right": 292.515625
+          },
+          "message": {
+            "x": 54,
+            "y": 657.3125,
+            "width": 238.515625,
+            "height": 156.34375,
+            "bottom": 813.65625,
+            "right": 292.515625
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "문의 | 바오민",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 38,
+            "y": 164,
+            "width": 270.515625,
+            "height": 775.453125,
+            "bottom": 939.453125,
+            "right": 308.515625
+          },
+          "map": {
+            "x": 328.515625,
+            "y": 164,
+            "width": 386.484375,
+            "height": 775.453125,
+            "bottom": 939.453125,
+            "right": 715
+          },
+          "fields": {
+            "x": 38,
+            "y": 422.953125,
+            "width": 270.515625,
+            "height": 516.5,
+            "bottom": 939.453125,
+            "right": 308.515625
+          },
+          "name": {
+            "x": 54,
+            "y": 479.140625,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 292.515625
+          },
+          "email": {
+            "x": 54,
+            "y": 538.53125,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 582.921875,
+            "right": 292.515625
+          },
+          "phone": {
+            "x": 54,
+            "y": 597.921875,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 642.3125,
+            "right": 292.515625
+          },
+          "message": {
+            "x": 54,
+            "y": 657.3125,
+            "width": 238.515625,
+            "height": 156.34375,
+            "bottom": 813.65625,
+            "right": 292.515625
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "clientWidth": 753,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お問い合わせ | バオミン",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 38,
+            "y": 164,
+            "width": 270.515625,
+            "height": 801.84375,
+            "bottom": 965.84375,
+            "right": 308.515625
+          },
+          "map": {
+            "x": 328.515625,
+            "y": 164,
+            "width": 386.484375,
+            "height": 801.84375,
+            "bottom": 965.84375,
+            "right": 715
+          },
+          "fields": {
+            "x": 38,
+            "y": 449.34375,
+            "width": 270.515625,
+            "height": 516.5,
+            "bottom": 965.84375,
+            "right": 308.515625
+          },
+          "name": {
+            "x": 54,
+            "y": 505.53125,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 549.921875,
+            "right": 292.515625
+          },
+          "email": {
+            "x": 54,
+            "y": 564.921875,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 609.3125,
+            "right": 292.515625
+          },
+          "phone": {
+            "x": 54,
+            "y": 624.3125,
+            "width": 238.515625,
+            "height": 44.390625,
+            "bottom": 668.703125,
+            "right": 292.515625
+          },
+          "message": {
+            "x": 54,
+            "y": 683.703125,
+            "width": 238.515625,
+            "height": 156.34375,
+            "bottom": 840.046875,
+            "right": 292.515625
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamese rice",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamesiskt ris",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "宝明——越南稻米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "바오민 — 베트남 쌀",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "バオミン — ベトナムのお米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Product | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Produkter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "产品 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "제품 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "製品 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Rice Origins | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Risets ursprung | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "稻米产地 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "쌀의 원산지 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お米の産地 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partners | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partner | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "合作伙伴 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "파트너 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "パートナー | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insight | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insikter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "资讯 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "인사이트 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "インサイト | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Contact | Bao Minh",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 38,
+            "y": 164,
+            "width": 375.9375,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 413.9375
+          },
+          "map": {
+            "x": 433.9375,
+            "y": 164,
+            "width": 537.0625,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 971
+          },
+          "fields": {
+            "x": 38,
+            "y": 422.953125,
+            "width": 375.9375,
+            "height": 437.609375,
+            "bottom": 860.5625,
+            "right": 413.9375
+          },
+          "name": {
+            "x": 54,
+            "y": 479.140625,
+            "width": 161.96875,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 215.96875
+          },
+          "email": {
+            "x": 235.96875,
+            "y": 479.140625,
+            "width": 161.96875,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 397.9375
+          },
+          "phone": {
+            "x": 54,
+            "y": 538.53125,
+            "width": 343.9375,
+            "height": 44.390625,
+            "bottom": 582.921875,
+            "right": 397.9375
+          },
+          "message": {
+            "x": 54,
+            "y": 597.921875,
+            "width": 343.9375,
+            "height": 156.34375,
+            "bottom": 754.265625,
+            "right": 397.9375
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-1024-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Kontakt | Bao Minh",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 38,
+            "y": 164,
+            "width": 375.9375,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 413.9375
+          },
+          "map": {
+            "x": 433.9375,
+            "y": 164,
+            "width": 537.0625,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 971
+          },
+          "fields": {
+            "x": 38,
+            "y": 422.953125,
+            "width": 375.9375,
+            "height": 437.609375,
+            "bottom": 860.5625,
+            "right": 413.9375
+          },
+          "name": {
+            "x": 54,
+            "y": 479.140625,
+            "width": 161.96875,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 215.96875
+          },
+          "email": {
+            "x": 235.96875,
+            "y": 479.140625,
+            "width": 161.96875,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 397.9375
+          },
+          "phone": {
+            "x": 54,
+            "y": 538.53125,
+            "width": 343.9375,
+            "height": 44.390625,
+            "bottom": 582.921875,
+            "right": 397.9375
+          },
+          "message": {
+            "x": 54,
+            "y": 597.921875,
+            "width": 343.9375,
+            "height": 156.34375,
+            "bottom": 754.265625,
+            "right": 397.9375
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "联系我们 | 宝明",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 38,
+            "y": 164,
+            "width": 375.9375,
+            "height": 670.171875,
+            "bottom": 834.171875,
+            "right": 413.9375
+          },
+          "map": {
+            "x": 433.9375,
+            "y": 164,
+            "width": 537.0625,
+            "height": 670.171875,
+            "bottom": 834.171875,
+            "right": 971
+          },
+          "fields": {
+            "x": 38,
+            "y": 396.5625,
+            "width": 375.9375,
+            "height": 437.609375,
+            "bottom": 834.171875,
+            "right": 413.9375
+          },
+          "name": {
+            "x": 54,
+            "y": 452.75,
+            "width": 161.96875,
+            "height": 44.390625,
+            "bottom": 497.140625,
+            "right": 215.96875
+          },
+          "email": {
+            "x": 235.96875,
+            "y": 452.75,
+            "width": 161.96875,
+            "height": 44.390625,
+            "bottom": 497.140625,
+            "right": 397.9375
+          },
+          "phone": {
+            "x": 54,
+            "y": 512.140625,
+            "width": 343.9375,
+            "height": 44.390625,
+            "bottom": 556.53125,
+            "right": 397.9375
+          },
+          "message": {
+            "x": 54,
+            "y": 571.53125,
+            "width": 343.9375,
+            "height": 156.34375,
+            "bottom": 727.875,
+            "right": 397.9375
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "문의 | 바오민",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 38,
+            "y": 164,
+            "width": 375.9375,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 413.9375
+          },
+          "map": {
+            "x": 433.9375,
+            "y": 164,
+            "width": 537.0625,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 971
+          },
+          "fields": {
+            "x": 38,
+            "y": 422.953125,
+            "width": 375.9375,
+            "height": 437.609375,
+            "bottom": 860.5625,
+            "right": 413.9375
+          },
+          "name": {
+            "x": 54,
+            "y": 479.140625,
+            "width": 161.96875,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 215.96875
+          },
+          "email": {
+            "x": 235.96875,
+            "y": 479.140625,
+            "width": 161.96875,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 397.9375
+          },
+          "phone": {
+            "x": 54,
+            "y": 538.53125,
+            "width": 343.9375,
+            "height": 44.390625,
+            "bottom": 582.921875,
+            "right": 397.9375
+          },
+          "message": {
+            "x": 54,
+            "y": 597.921875,
+            "width": 343.9375,
+            "height": 156.34375,
+            "bottom": 754.265625,
+            "right": 397.9375
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "clientWidth": 1009,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お問い合わせ | バオミン",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 38,
+            "y": 164,
+            "width": 375.9375,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 413.9375
+          },
+          "map": {
+            "x": 433.9375,
+            "y": 164,
+            "width": 537.0625,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 971
+          },
+          "fields": {
+            "x": 38,
+            "y": 422.953125,
+            "width": 375.9375,
+            "height": 437.609375,
+            "bottom": 860.5625,
+            "right": 413.9375
+          },
+          "name": {
+            "x": 54,
+            "y": 479.140625,
+            "width": 161.96875,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 215.96875
+          },
+          "email": {
+            "x": 235.96875,
+            "y": 479.140625,
+            "width": 161.96875,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 397.9375
+          },
+          "phone": {
+            "x": 54,
+            "y": 538.53125,
+            "width": 343.9375,
+            "height": 44.390625,
+            "bottom": 582.921875,
+            "right": 397.9375
+          },
+          "message": {
+            "x": 54,
+            "y": 597.921875,
+            "width": 343.9375,
+            "height": 156.34375,
+            "bottom": 754.265625,
+            "right": 397.9375
+          }
+        }
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamese rice",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign--1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamesiskt ris",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign--1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "宝明——越南稻米",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign--1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "바오민 — 베트남 쌀",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign--1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "バオミン — ベトナムのお米",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign--1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Product | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-products-1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Produkter | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-products-1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "产品 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-products-1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "제품 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-products-1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "製品 | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-products-1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Rice Origins | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-rice-origins-1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Risets ursprung | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-rice-origins-1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "稻米产地 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-rice-origins-1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "쌀의 원산지 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-rice-origins-1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お米の産地 | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-rice-origins-1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partners | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-partners-1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partner | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-partners-1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "合作伙伴 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-partners-1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "파트너 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-partners-1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "パートナー | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-partners-1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insight | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-insights-1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insikter | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-insights-1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "资讯 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-insights-1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "인사이트 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-insights-1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "インサイト | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-insights-1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Contact | Bao Minh",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 88.5,
+            "y": 164,
+            "width": 505.640625,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 594.140625
+          },
+          "map": {
+            "x": 614.140625,
+            "y": 164,
+            "width": 722.359375,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 1336.5
+          },
+          "fields": {
+            "x": 88.5,
+            "y": 422.953125,
+            "width": 505.640625,
+            "height": 437.609375,
+            "bottom": 860.5625,
+            "right": 594.140625
+          },
+          "name": {
+            "x": 104.5,
+            "y": 479.140625,
+            "width": 226.8125,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 331.3125
+          },
+          "email": {
+            "x": 351.3125,
+            "y": 479.140625,
+            "width": 226.828125,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 578.140625
+          },
+          "phone": {
+            "x": 104.5,
+            "y": 538.53125,
+            "width": 473.640625,
+            "height": 44.390625,
+            "bottom": 582.921875,
+            "right": 578.140625
+          },
+          "message": {
+            "x": 104.5,
+            "y": 597.921875,
+            "width": 473.640625,
+            "height": 156.34375,
+            "bottom": 754.265625,
+            "right": 578.140625
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Kontakt | Bao Minh",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 88.5,
+            "y": 164,
+            "width": 505.640625,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 594.140625
+          },
+          "map": {
+            "x": 614.140625,
+            "y": 164,
+            "width": 722.359375,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 1336.5
+          },
+          "fields": {
+            "x": 88.5,
+            "y": 422.953125,
+            "width": 505.640625,
+            "height": 437.609375,
+            "bottom": 860.5625,
+            "right": 594.140625
+          },
+          "name": {
+            "x": 104.5,
+            "y": 479.140625,
+            "width": 226.8125,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 331.3125
+          },
+          "email": {
+            "x": 351.3125,
+            "y": 479.140625,
+            "width": 226.828125,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 578.140625
+          },
+          "phone": {
+            "x": 104.5,
+            "y": 538.53125,
+            "width": 473.640625,
+            "height": 44.390625,
+            "bottom": 582.921875,
+            "right": 578.140625
+          },
+          "message": {
+            "x": 104.5,
+            "y": 597.921875,
+            "width": 473.640625,
+            "height": 156.34375,
+            "bottom": 754.265625,
+            "right": 578.140625
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "联系我们 | 宝明",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 88.5,
+            "y": 164,
+            "width": 505.640625,
+            "height": 670.171875,
+            "bottom": 834.171875,
+            "right": 594.140625
+          },
+          "map": {
+            "x": 614.140625,
+            "y": 164,
+            "width": 722.359375,
+            "height": 670.171875,
+            "bottom": 834.171875,
+            "right": 1336.5
+          },
+          "fields": {
+            "x": 88.5,
+            "y": 396.5625,
+            "width": 505.640625,
+            "height": 437.609375,
+            "bottom": 834.171875,
+            "right": 594.140625
+          },
+          "name": {
+            "x": 104.5,
+            "y": 452.75,
+            "width": 226.8125,
+            "height": 44.390625,
+            "bottom": 497.140625,
+            "right": 331.3125
+          },
+          "email": {
+            "x": 351.3125,
+            "y": 452.75,
+            "width": 226.828125,
+            "height": 44.390625,
+            "bottom": 497.140625,
+            "right": 578.140625
+          },
+          "phone": {
+            "x": 104.5,
+            "y": 512.140625,
+            "width": 473.640625,
+            "height": 44.390625,
+            "bottom": 556.53125,
+            "right": 578.140625
+          },
+          "message": {
+            "x": 104.5,
+            "y": 571.53125,
+            "width": 473.640625,
+            "height": 156.34375,
+            "bottom": 727.875,
+            "right": 578.140625
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "문의 | 바오민",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 88.5,
+            "y": 164,
+            "width": 505.640625,
+            "height": 670.171875,
+            "bottom": 834.171875,
+            "right": 594.140625
+          },
+          "map": {
+            "x": 614.140625,
+            "y": 164,
+            "width": 722.359375,
+            "height": 670.171875,
+            "bottom": 834.171875,
+            "right": 1336.5
+          },
+          "fields": {
+            "x": 88.5,
+            "y": 396.5625,
+            "width": 505.640625,
+            "height": 437.609375,
+            "bottom": 834.171875,
+            "right": 594.140625
+          },
+          "name": {
+            "x": 104.5,
+            "y": 452.75,
+            "width": 226.8125,
+            "height": 44.390625,
+            "bottom": 497.140625,
+            "right": 331.3125
+          },
+          "email": {
+            "x": 351.3125,
+            "y": 452.75,
+            "width": 226.828125,
+            "height": 44.390625,
+            "bottom": 497.140625,
+            "right": 578.140625
+          },
+          "phone": {
+            "x": 104.5,
+            "y": 512.140625,
+            "width": 473.640625,
+            "height": 44.390625,
+            "bottom": 556.53125,
+            "right": 578.140625
+          },
+          "message": {
+            "x": 104.5,
+            "y": 571.53125,
+            "width": 473.640625,
+            "height": 156.34375,
+            "bottom": 727.875,
+            "right": 578.140625
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "clientWidth": 1425,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お問い合わせ | バオミン",
+        "bad": [],
+        "contact": {
+          "left": {
+            "x": 88.5,
+            "y": 164,
+            "width": 505.640625,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 594.140625
+          },
+          "map": {
+            "x": 614.140625,
+            "y": 164,
+            "width": 722.359375,
+            "height": 696.5625,
+            "bottom": 860.5625,
+            "right": 1336.5
+          },
+          "fields": {
+            "x": 88.5,
+            "y": 422.953125,
+            "width": 505.640625,
+            "height": 437.609375,
+            "bottom": 860.5625,
+            "right": 594.140625
+          },
+          "name": {
+            "x": 104.5,
+            "y": 479.140625,
+            "width": 226.8125,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 331.3125
+          },
+          "email": {
+            "x": 351.3125,
+            "y": 479.140625,
+            "width": 226.828125,
+            "height": 44.390625,
+            "bottom": 523.53125,
+            "right": 578.140625
+          },
+          "phone": {
+            "x": 104.5,
+            "y": 538.53125,
+            "width": 473.640625,
+            "height": 44.390625,
+            "bottom": 582.921875,
+            "right": 578.140625
+          },
+          "message": {
+            "x": 104.5,
+            "y": 597.921875,
+            "width": 473.640625,
+            "height": 156.34375,
+            "bottom": 754.265625,
+            "right": 578.140625
+          }
+        }
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-1440-ja.jpg"
+    },
+    {
+      "type": "partner-form-localized",
+      "validation": true,
+      "draftRetained": true,
+      "demo": true,
+      "noPost": true
+    },
+    {
+      "type": "preference",
+      "navigation": true,
+      "reload": true,
+      "onlyLocaleStored": true
+    },
+    {
+      "type": "contact-local-demo",
+      "locale": "en",
+      "noPost": true,
+      "noNavigation": true,
+      "draft": true
+    },
+    {
+      "type": "contact-local-demo",
+      "locale": "sv",
+      "noPost": true,
+      "noNavigation": true,
+      "draft": true
+    },
+    {
+      "type": "contact-local-demo",
+      "locale": "zh",
+      "noPost": true,
+      "noNavigation": true,
+      "draft": true
+    },
+    {
+      "type": "contact-local-demo",
+      "locale": "ko",
+      "noPost": true,
+      "noNavigation": true,
+      "draft": true
+    },
+    {
+      "type": "contact-local-demo",
+      "locale": "ja",
+      "noPost": true,
+      "noNavigation": true,
+      "draft": true
+    },
+    {
+      "type": "contact-keyboard",
+      "tabOrder": true,
+      "focusVisible": true,
+      "enterNoQuery": true,
+      "reloadNoDraft": true
+    },
+    {
+      "type": "real-browser-zoom",
+      "factor": 2,
+      "zoom": {
+        "dpr": 2,
+        "width": 709,
+        "clientWidth": 701,
+        "scroll": 701,
+        "fields": 4
+      },
+      "screenshot": "docs/evidence/visual/contact-redesign-contact-real-zoom200.jpg"
+    }
+  ]
+}

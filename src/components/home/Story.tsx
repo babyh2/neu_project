@@ -1,3 +1,4 @@
+import { Text } from "@/components/i18n/LocaleProvider";
 import { AssetImage } from "@/components/AssetImage";
 import { homeContent } from "@/content/home";
 
@@ -12,15 +13,23 @@ export function Story() {
           label="Growing region image pending"
         />
         <div className="story-copy">
-          <p className="story-eyebrow">{story.eyebrow}</p>
+          <p className="story-eyebrow">
+            <Text>{story.eyebrow}</Text>
+          </p>
           <h2 id="story-title">
-            {story.heading}
-            <span>{story.subheading}</span>
+            <Text>{story.heading}</Text>
+            <span>
+              <Text>{story.subheading}</Text>
+            </span>
           </h2>
           {story.paragraphs.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
+            <p key={paragraph}>
+              <Text>{paragraph}</Text>
+            </p>
           ))}
-          <blockquote>{story.quote}</blockquote>
+          <blockquote>
+            <Text>{story.quote}</Text>
+          </blockquote>
         </div>
       </div>
     </section>

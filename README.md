@@ -1,5 +1,7 @@
 # Bảo Minh website — harness sáu page
 
+Yêu cầu mới 2026-11-11: [kế hoạch năm ngôn ngữ và Contact mới](docs/plans/active/languages-contact.md), [ADR007](docs/decisions/007-languages-contact.md). SITE-02 thực hiện trước CONTACT-04; trạng thái/evidence xem features.json và PROGRESS. Các đoạn backlog bên dưới là lịch sử, không thay thế yêu cầu mới.
+
 Monolith trong repository này dùng Next.js App Router, React, TypeScript strict và Tailwind 4 hiện có. **Home và Product đã QA cấu trúc với placeholder**: [Home acceptance](docs/evidence/home-acceptance.md), [Product acceptance](docs/evidence/product-acceptance.md). PRODUCT-01..04 passing cho route `/products`, Header/hero, hai hồ sơ gạo và năm collections. Ảnh/font/business href vẫn pending; chưa sẵn sàng phát hành.
 
 ## Hoàn tất website theo harness hiện có

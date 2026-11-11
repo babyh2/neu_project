@@ -1,3 +1,4 @@
+import { Text } from "@/components/i18n/LocaleProvider";
 import { AssetImage } from "@/components/AssetImage";
 import { insightContent } from "@/content/insight";
 
@@ -6,9 +7,15 @@ export function InsightHero() {
   return (
     <section className="insight-hero" aria-labelledby="insight-title">
       <div className="page-container insight-hero-content">
-        <p className="insight-eyebrow">{hero.eyebrow}</p>
-        <h1 id="insight-title">{hero.heading}</h1>
-        <p className="insight-hero-description">{hero.description}</p>
+        <p className="insight-eyebrow">
+          <Text>{hero.eyebrow}</Text>
+        </p>
+        <h1 id="insight-title">
+          <Text>{hero.heading}</Text>
+        </h1>
+        <p className="insight-hero-description">
+          <Text>{hero.description}</Text>
+        </p>
       </div>
       <div className="insight-artwork" aria-hidden="true">
         <AssetImage assetId={hero.artworkId} className="insight-artwork-image" eager />

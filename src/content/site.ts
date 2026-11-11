@@ -9,10 +9,6 @@ export const siteContent = {
     { label: "INSIGHT", linkId: "insights" },
     { label: "CONTACT", linkId: "contact" },
   ],
-  languages: [
-    { label: "EN", linkId: "languageEn" },
-    { label: "SE", linkId: "languageSe" },
-  ],
   footer: {
     address: "123 Dinh Cong Ha Street, Dinh Cong Ward, Hoang Mai District, Hanoi, Vietnam",
     contacts: [
@@ -32,7 +28,6 @@ export const siteContent = {
   },
 } as const satisfies {
   navigation: readonly { label: string; linkId: LinkId }[];
-  languages: readonly { label: string; linkId: LinkId }[];
   footer: {
     address: string;
     contacts: readonly { label: string; value: string; linkId: LinkId }[];

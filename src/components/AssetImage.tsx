@@ -1,4 +1,5 @@
 "use client";
+import { useLocale, Text } from "@/components/i18n/LocaleProvider";
 
 import { useEffect, useRef, useState } from "react";
 import { assets } from "@/content/assets";
@@ -15,6 +16,7 @@ export function AssetImage({
   label?: string;
   eager?: boolean;
 }) {
+  const { t } = useLocale();
   const asset = assets[assetId];
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
   const imageRef = useRef<HTMLImageElement>(null);
@@ -32,7 +34,7 @@ export function AssetImage({
         <img
           ref={imageRef}
           src={asset.src}
-          alt={asset.decorative ? "" : asset.alt}
+          alt={asset.decorative ? "" : t(asset.alt)}
           loading={eager ? "eager" : "lazy"}
           width={asset.width ?? undefined}
           height={asset.height ?? undefined}
@@ -42,9 +44,13 @@ export function AssetImage({
         <span
           className="asset-placeholder"
           role={asset.decorative ? undefined : "img"}
-          aria-label={asset.decorative ? undefined : `${asset.alt} — ${label}`}
+          aria-label={asset.decorative ? undefined : `${t(asset.alt)} — ${t(label)}`}
         >
-          {!asset.decorative && <span>{label}</span>}
+          {!asset.decorative && (
+            <span>
+              <Text>{label}</Text>
+            </span>
+          )}
         </span>
       )}
     </span>

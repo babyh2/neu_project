@@ -1810,6 +1810,56 @@
       ],
       "evidence": [],
       "blocker": null
+    },
+    {
+      "id": "SITE-02",
+      "kind": "product",
+      "behavior": "Six existing pages support English, Swedish, Simplified Chinese, Korean and Japanese with a shared language dropdown.",
+      "acceptance_criteria": [
+        "Five native-language options in desktop/mobile selector; selection updates all owned page text, form labels/options/errors/demo, alt/ARIA and document language/title.",
+        "Static complete translation catalogs; no translation service requests, no form persistence; selection survives route changes/reload and does not reset form drafts.",
+        "Six routes × five languages × desktop/mobile browser checks, keyboard selector, responsive/overflow and form behavior evidence; full check passes."
+      ],
+      "depends_on": ["HARNESS-01"],
+      "status": "passing",
+      "verification": ["npm run check", "node scripts/languages-contact-e2e.mjs"],
+      "evidence": [
+        {
+          "path": "docs/evidence/languages.md",
+          "checked_at": "2026-11-11T15:40:14.191Z",
+          "snapshot": "257594730970bd11500e8cc866f31665f1995fb8cae839abe9325f58d497628f",
+          "result": "153-case five-viewport matrix plus 63-case metadata/attribute follow-up and 11/11 full check passed; scoped localization only, historical acceptance unchanged."
+        },
+        {
+          "path": "docs/evidence/contact-redesign.md",
+          "checked_at": "2026-11-11T16:06:04.286Z",
+          "snapshot": "ff7e32912c09983a310c987c16fa099c6bb12adf5940a2dc9fb4f657e0f4258f",
+          "result": "160/160 Chrome cases including 150 route/locale/viewport combinations, actual 200% browser zoom, localized local forms, strict clientWidth overflow and owner-reference Contact comparison; 11/11 full check. Scoped acceptance; store URL remains null because source returns 404."
+        }
+      ],
+      "blocker": null
+    },
+    {
+      "id": "CONTACT-04",
+      "kind": "product",
+      "behavior": "Contact body follows the owner-supplied screenshot and gaobaominh.vn/lien-he reference with a full-height map beside office details and a local demo form.",
+      "acceptance_criteria": [
+        "Owner-approved reference supersedes old Contact body design: office and store button above form on left, full-height existing Google Maps on right; responsive stack at mobile.",
+        "Name/email row, full-width phone/message, accessible labels and send button with explicit local demo result; preventDefault, no request or form storage; all five languages supported.",
+        "Reference comparison, five viewports and zoom200%, keyboard/focus and form/no-network checks, previous-page regression, full check and durable snapshot/time/screenshots."
+      ],
+      "depends_on": ["SITE-02"],
+      "status": "passing",
+      "verification": ["npm run check", "node scripts/languages-contact-e2e.mjs"],
+      "evidence": [
+        {
+          "path": "docs/evidence/contact-redesign.md",
+          "checked_at": "2026-11-11T16:06:04.286Z",
+          "snapshot": "ff7e32912c09983a310c987c16fa099c6bb12adf5940a2dc9fb4f657e0f4258f",
+          "result": "160/160 Chrome cases including 150 route/locale/viewport combinations, actual 200% browser zoom, localized local forms, strict clientWidth overflow and owner-reference Contact comparison; 11/11 full check. Scoped acceptance; store URL remains null because source returns 404."
+        }
+      ],
+      "blocker": null
     }
   ]
 }

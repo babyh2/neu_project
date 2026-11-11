@@ -1,3 +1,4 @@
+import { Text } from "@/components/i18n/LocaleProvider";
 import { partnerContent } from "@/content/partner";
 import "./partner.css";
 
@@ -8,12 +9,16 @@ export function BuyerInformation() {
       <div className="page-container partner-business-inner">
         <div className="partner-section-intro">
           <div>
-            <p className="partner-eyebrow">{section.eyebrow}</p>
+            <p className="partner-eyebrow">
+              <Text>{section.eyebrow}</Text>
+            </p>
             <h2 id="partner-buyers-title" className="partner-section-heading">
-              {section.heading}
+              <Text>{section.heading}</Text>
             </h2>
           </div>
-          <p className="partner-intro-text">{section.intro}</p>
+          <p className="partner-intro-text">
+            <Text>{section.intro}</Text>
+          </p>
         </div>
         <div className="partner-cards">
           {buyerInfo.map((card, index) => (
@@ -23,10 +28,14 @@ export function BuyerInformation() {
               aria-labelledby={`buyer-${card.id}-title`}
             >
               <span className="partner-number" aria-hidden="true">
-                {String(index + 1).padStart(2, "0")}
+                <Text>{String(index + 1).padStart(2, "0")}</Text>
               </span>
-              <h3 id={`buyer-${card.id}-title`}>{card.title}</h3>
-              <p>{card.description}</p>
+              <h3 id={`buyer-${card.id}-title`}>
+                <Text>{card.title}</Text>
+              </h3>
+              <p>
+                <Text>{card.description}</Text>
+              </p>
             </article>
           ))}
         </div>

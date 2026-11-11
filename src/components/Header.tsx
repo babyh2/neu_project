@@ -4,6 +4,8 @@ import { MobileNavigation } from "./MobileNavigation";
 import { siteContent } from "@/content/site";
 import type { LinkId } from "@/content/registry-types";
 import { assets } from "@/content/assets";
+import { LanguageSelector } from "./i18n/LanguageSelector";
+import { LocalizedElement, Text } from "./i18n/LocaleProvider";
 
 export function Header({ activeLinkId = "home" }: { activeLinkId?: LinkId }) {
   return (
@@ -18,7 +20,7 @@ export function Header({ activeLinkId = "home" }: { activeLinkId?: LinkId }) {
           />
           {!assets.brandLogo.src && <span className="brand-wordmark">BAO MINH</span>}
         </ConfiguredLink>
-        <nav className="desktop-navigation" aria-label="Main navigation">
+        <LocalizedElement as="nav" className="desktop-navigation" aria-label="Main navigation">
           {siteContent.navigation.map((item) => (
             <ConfiguredLink
               key={item.linkId}
@@ -26,20 +28,14 @@ export function Header({ activeLinkId = "home" }: { activeLinkId?: LinkId }) {
               ariaCurrent={activeLinkId === item.linkId ? "page" : undefined}
               className={activeLinkId === item.linkId ? "nav-current" : ""}
             >
-              {item.label}
+              <Text>{item.label}</Text>
             </ConfiguredLink>
           ))}
-        </nav>
+        </LocalizedElement>
         <div className="desktop-actions">
-          <div className="language-links" aria-label="Languages">
-            {siteContent.languages.map((item) => (
-              <ConfiguredLink key={item.linkId} linkId={item.linkId}>
-                {item.label}
-              </ConfiguredLink>
-            ))}
-          </div>
+          <LanguageSelector />
           <ConfiguredLink linkId="order" className="order-link">
-            ORDER
+            <Text>ORDER</Text>
           </ConfiguredLink>
         </div>
         <MobileNavigation activeLinkId={activeLinkId} />

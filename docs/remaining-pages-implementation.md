@@ -2,6 +2,8 @@
 
 # Contracts — Partner, Insight, Contact
 
+**Override chủ dự án 2026-11-11:** [ADR007](decisions/007-languages-contact.md) và [plan](plans/active/languages-contact.md) là contract hiện hành cho năm ngôn ngữ và Contact body mới. Giữ shared server assembly với text leaves được dịch, địa chỉ Contact mới có chủ đích, form được phép có nút submit demo preventDefault, map cao cả cột; các đoạn no-i18n/no-submit/giữ copy Figma cũ phía dưới là baseline lịch sử đã được thay trong scope này.
+
 [ADR006](decisions/006-remaining-pages-harness.md), [plan](plans/active/remaining-pages.md), [Partner](design/partner.md), [Insight](design/insight.md), [Contact](design/contact.md), [nullable chung](contracts.md). Tất cả interfaces/files dưới đây là **dự kiến**; không tạo route/stub hoặc đổi app source ở lượt harness. Ba gate -00 đã có context/PNG/reference; giữ evidence và reverify nếu design đổi trước code.
 
 ## Shared chrome và routing

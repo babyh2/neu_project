@@ -1,3 +1,7 @@
+## Thay đổi chủ dự án ngày 2026-11-11
+
+[ADR007](decisions/007-languages-contact.md) và [plan](plans/active/languages-contact.md) bổ sung năm ngôn ngữ, thay EN/SE bằng dropdown; text thuộc ứng dụng được dịch bằng catalog tĩnh. Contact body theo ảnh và trang nguồn mới: thông tin/form bên trái, map cao toàn cột phải, nút gửi demo local. Các giới hạn layout hai panel bằng nhau/no-submit/ngôn ngữ chỉ link bên dưới là lịch sử cho scope đã thay. Store URL nguồn trả404 nên registry giữ null. Không đổi form sang gửi thật.
+
 ## Điều hướng và bản đồ được chủ dự án cấp — 2026-11-07
 
 Chủ dự án yêu cầu bỏ toàn bộ chữ “Coming soon” ngày2026-11-07. Link null tiếp tục là text không tương tác, không tự điền URL. Các link/button hoạt động nâng3px và giảm opacity còn0.88 khi hover bằng chuột; thẻ article nâng cả thẻ một lần. Reduced motion bỏ chuyển động, giữ phản hồi màu và focus bàn phím.

@@ -5,7 +5,7 @@
 | Bắt đầu                | [AGENTS](../AGENTS.md), [README](../README.md), [PROGRESS](plans/PROGRESS.md)                                                                       |
 | Phạm vi và quy tắc gốc | [Product overview](product.md), [rules](plans/harness-rules.txt)                                                                                    |
 | Trạng thái duy nhất    | [Features](plans/features.json)                                                                                                                     |
-| Công việc hiện tại     | [Footer → Rice Origins plan](plans/active/footer-origins.md)                                                                                        |
+| Công việc hiện tại     | [Năm ngôn ngữ + Contact](plans/active/languages-contact.md), [ADR007](decisions/007-languages-contact.md)                                           |
 | Product Figma/spec     | [Spec](design/product.md), [PNG](reference/product-current.png), [XML](reference/product-metadata.xml)                                              |
 | Product interfaces     | [Implementation contract](product-implementation.md)                                                                                                |
 | Ảnh/link chung         | [Contracts](contracts.md)                                                                                                                           |

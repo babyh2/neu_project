@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import { assets } from "@/content/assets";
 import { FontStyles } from "@/components/FontStyles";
 import "./globals.css";
+import { LocaleProvider } from "@/components/i18n/LocaleProvider";
 
 export const metadata: Metadata = {
   title: "Bao Minh — Vietnamese rice",
@@ -28,7 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           } as CSSProperties
         }
       >
-        {children}
+        <LocaleProvider>{children}</LocaleProvider>
       </body>
     </html>
   );

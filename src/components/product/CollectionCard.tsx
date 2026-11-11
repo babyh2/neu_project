@@ -1,3 +1,4 @@
+import { Text } from "@/components/i18n/LocaleProvider";
 import { AssetImage } from "@/components/AssetImage";
 import { ConfiguredLink } from "@/components/ConfiguredLink";
 import type { CollectionData } from "@/content/product";
@@ -11,13 +12,15 @@ export function CollectionCard({ collection }: { collection: CollectionData }) {
         label="Collection image pending"
       />
       <div className="product-collection-copy">
-        <h3>{collection.title}</h3>
+        <h3>
+          <Text>{collection.title}</Text>
+        </h3>
         <ConfiguredLink
           linkId={collection.orderLinkId}
           className="product-collection-order card-cover-link"
           ariaLabel={`Order ${collection.title}`}
         >
-          ORDER NOW
+          <Text>{"ORDER NOW"}</Text>
         </ConfiguredLink>
       </div>
     </article>

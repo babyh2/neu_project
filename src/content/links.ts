@@ -7,10 +7,13 @@ export const links = {
   partners: { href: "/partners/", reservedPath: "/partners/" },
   insights: { href: "/insights/", reservedPath: "/insights/" },
   contact: { href: "/contact/", reservedPath: "/contact/" },
+  // Owner's reference store URL returns 404; await a working destination.
+  storeLocations: { href: null, reservedPath: null },
   productCollections: { href: "/products/#product-collections-title", reservedPath: null },
   insightTopics: { href: "/insights/#insight-topics-title", reservedPath: null },
   contactMap: {
-    href: "https://www.google.com/maps?q=123%20Dinh%20Cong%20Ha%2C%20Hanoi%2C%20Vietnam&output=embed",
+    // Exact embed from the owner's Contact reference, retrieved 2026-11-11.
+    href: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14900.98386107814!2d105.8271891!3d20.9827753!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135acf5bb5fe715%3A0x4d130c911c35de5f!2zQ8O0bmcgdHkgY-G7lSBwaOG6p24ga2luaCBkb2FuaCBjaOG6vyBiaeG6v24gbsO0bmcgc-G6o24gQuG6o28gTWluaA!5e0!3m2!1svi!2s!4v1726229042460!5m2!1svi!2s",
     reservedPath: null,
   },
   order: { href: "/contact/", reservedPath: "/order/" },

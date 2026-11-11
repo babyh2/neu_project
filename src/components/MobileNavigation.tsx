@@ -1,4 +1,6 @@
 "use client";
+import { LanguageSelector } from "./i18n/LanguageSelector";
+import { LocalizedElement, Text } from "@/components/i18n/LocaleProvider";
 
 import { useEffect, useState } from "react";
 import { siteContent } from "@/content/site";
@@ -25,11 +27,14 @@ export function MobileNavigation({ activeLinkId = "home" }: { activeLinkId?: Lin
         aria-controls="mobile-menu"
         onClick={() => setOpen((value) => !value)}
       >
-        {open ? "Close" : "Menu"}
-        <span aria-hidden="true">{open ? "×" : "☰"}</span>
+        <Text>{open ? "Close" : "Menu"}</Text>
+        <span aria-hidden="true">
+          <Text>{open ? "×" : "☰"}</Text>
+        </span>
       </button>
       {open && (
-        <nav
+        <LocalizedElement
+          as="nav"
           id="mobile-menu"
           aria-label="Mobile navigation"
           className="mobile-menu"
@@ -44,20 +49,14 @@ export function MobileNavigation({ activeLinkId = "home" }: { activeLinkId?: Lin
               ariaCurrent={activeLinkId === item.linkId ? "page" : undefined}
               className={activeLinkId === item.linkId ? "nav-current" : ""}
             >
-              {item.label}
+              <Text>{item.label}</Text>
             </ConfiguredLink>
           ))}
-          <div className="mobile-menu-languages">
-            {siteContent.languages.map((item) => (
-              <ConfiguredLink key={item.linkId} linkId={item.linkId}>
-                {item.label}
-              </ConfiguredLink>
-            ))}
-          </div>
+          <LanguageSelector />
           <ConfiguredLink linkId="order" className="order-link">
-            ORDER
+            <Text>{"ORDER"}</Text>
           </ConfiguredLink>
-        </nav>
+        </LocalizedElement>
       )}
     </div>
   );

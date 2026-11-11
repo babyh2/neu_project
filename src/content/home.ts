@@ -4,7 +4,6 @@ export type { ImageId, LinkId } from "./registry-types.ts";
 
 export const homeContent = {
   navigation: siteContent.navigation,
-  languages: siteContent.languages,
   hero: {
     heading: "The story of Vietnamese rice,",
     subheading: "rooted in the land",
@@ -93,7 +92,6 @@ export const homeContent = {
   footer: siteContent.footer,
 } as const satisfies {
   navigation: readonly { label: string; linkId: LinkId }[];
-  languages: readonly { label: string; linkId: LinkId }[];
   hero: { heading: string; subheading: string; imageId: ImageId };
   stats: readonly { value: string; label: string }[];
   story: {

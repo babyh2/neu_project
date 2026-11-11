@@ -1,3 +1,5 @@
+"use client";
+import { useLocale } from "./i18n/LocaleProvider";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { links } from "@/content/links";
@@ -16,6 +18,7 @@ export function ConfiguredLink({
   ariaCurrent?: "page";
   ariaLabel?: string;
 }) {
+  const { t } = useLocale();
   const href = links[linkId].href;
   if (href === null)
     return (
@@ -25,7 +28,12 @@ export function ConfiguredLink({
     );
   if (href.startsWith("/") && !href.startsWith("//"))
     return (
-      <Link className={className} href={href} aria-current={ariaCurrent} aria-label={ariaLabel}>
+      <Link
+        className={className}
+        href={href}
+        aria-current={ariaCurrent}
+        aria-label={ariaLabel ? t(ariaLabel) : undefined}
+      >
         {children}
       </Link>
     );
@@ -34,7 +42,7 @@ export function ConfiguredLink({
       className={className}
       href={href}
       aria-current={ariaCurrent}
-      aria-label={ariaLabel}
+      aria-label={ariaLabel ? t(ariaLabel) : undefined}
       target={href.startsWith("https://") ? "_blank" : undefined}
       rel={href.startsWith("https://") ? "noopener noreferrer" : undefined}
     >

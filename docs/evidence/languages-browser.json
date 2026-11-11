@@ -1,0 +1,2497 @@
+{
+  "checked_at": "2026-11-11T15:38:05.045Z",
+  "snapshot": "f13453d94513c0da4ac1846b41a4bc880983b731bbf2347f608496830118ee1d",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.39",
+    "revision": "@9a31f0acec1854d44e49a73fbf8017598151a583",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.23"
+  },
+  "result": "passed",
+  "cases": 153,
+  "results": [
+    {
+      "type": "native-selector-keyboard",
+      "key": "ArrowDown",
+      "locale": "sv",
+      "focus": true
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamese rice",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages--1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamesiskt ris",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages--1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "宝明——越南稻米",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages--1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "바오민 — 베트남 쌀",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages--1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "バオミン — ベトナムのお米",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages--1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Product | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-products-1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Produkter | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-products-1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "产品 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-products-1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "제품 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-products-1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "製品 | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-products-1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Rice Origins | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-rice-origins-1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Risets ursprung | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-rice-origins-1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "稻米产地 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-rice-origins-1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "쌀의 원산지 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-rice-origins-1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お米の産地 | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-rice-origins-1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partners | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-partners-1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partner | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-partners-1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "合作伙伴 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-partners-1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "파트너 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-partners-1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "パートナー | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-partners-1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insight | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-insights-1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insikter | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-insights-1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "资讯 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-insights-1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "인사이트 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-insights-1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "インサイト | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-insights-1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "locale": "en",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Contact | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-1440-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "locale": "sv",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Kontakt | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-1440-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "locale": "zh",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "联系我们 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-1440-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "locale": "ko",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "문의 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-1440-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1440,
+      "locale": "ja",
+      "metrics": {
+        "width": 1440,
+        "scroll": 1425,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お問い合わせ | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-1440-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamese rice",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamesiskt ris",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "宝明——越南稻米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "바오민 — 베트남 쌀",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "バオミン — ベトナムのお米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Product | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Produkter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "产品 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "제품 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "製品 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Rice Origins | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Risets ursprung | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "稻米产地 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "쌀의 원산지 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お米の産地 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partners | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partner | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "合作伙伴 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "파트너 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "パートナー | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insight | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insikter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "资讯 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "인사이트 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "インサイト | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "locale": "en",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Contact | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-1024-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "locale": "sv",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Kontakt | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "locale": "zh",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "联系我们 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "locale": "ko",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "문의 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 1024,
+      "locale": "ja",
+      "metrics": {
+        "width": 1024,
+        "scroll": 1009,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お問い合わせ | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamese rice",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamesiskt ris",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "宝明——越南稻米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "바오민 — 베트남 쌀",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "バオミン — ベトナムのお米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Product | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Produkter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "产品 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "제품 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "製品 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Rice Origins | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Risets ursprung | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "稻米产地 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "쌀의 원산지 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お米の産地 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partners | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partner | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "合作伙伴 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "파트너 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "パートナー | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insight | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insikter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "资讯 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "인사이트 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "インサイト | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 768,
+      "locale": "en",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Contact | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-768-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 768,
+      "locale": "sv",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Kontakt | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 768,
+      "locale": "zh",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "联系我们 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 768,
+      "locale": "ko",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "문의 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 768,
+      "locale": "ja",
+      "metrics": {
+        "width": 768,
+        "scroll": 753,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お問い合わせ | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamese rice",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages--390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamesiskt ris",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages--390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "宝明——越南稻米",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages--390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "바오민 — 베트남 쌀",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages--390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "バオミン — ベトナムのお米",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages--390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Product | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-products-390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Produkter | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-products-390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "产品 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-products-390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "제품 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-products-390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "製品 | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-products-390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Rice Origins | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-rice-origins-390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Risets ursprung | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-rice-origins-390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "稻米产地 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-rice-origins-390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "쌀의 원산지 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-rice-origins-390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お米の産地 | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-rice-origins-390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partners | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-partners-390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partner | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-partners-390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "合作伙伴 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-partners-390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "파트너 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-partners-390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "パートナー | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-partners-390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insight | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-insights-390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insikter | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-insights-390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "资讯 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-insights-390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "인사이트 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-insights-390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "インサイト | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-insights-390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 390,
+      "locale": "en",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Contact | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-390-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 390,
+      "locale": "sv",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Kontakt | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-390-sv.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 390,
+      "locale": "zh",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "联系我们 | 宝明",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-390-zh.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 390,
+      "locale": "ko",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "문의 | 바오민",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-390-ko.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 390,
+      "locale": "ja",
+      "metrics": {
+        "width": 390,
+        "scroll": 375,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お問い合わせ | バオミン",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-390-ja.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "scroll": 319,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamese rice",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Bao Minh — Vietnamesiskt ris",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "宝明——越南稻米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "바오민 — 베트남 쌀",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "バオミン — ベトナムのお米",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "scroll": 319,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Product | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Produkter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "产品 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "제품 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/products",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "製品 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "scroll": 319,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Rice Origins | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Risets ursprung | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "稻米产地 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "쌀의 원산지 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/rice-origins",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お米の産地 | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "scroll": 319,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partners | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Partner | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "合作伙伴 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "파트너 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/partners",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "パートナー | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "scroll": 319,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insight | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Insikter | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "资讯 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "인사이트 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/insights",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "インサイト | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 320,
+      "locale": "en",
+      "metrics": {
+        "width": 320,
+        "scroll": 319,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Contact | Bao Minh",
+        "bad": []
+      },
+      "screenshot": "docs/evidence/visual/languages-contact-320-en.jpg"
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 320,
+      "locale": "sv",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "Kontakt | Bao Minh",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 320,
+      "locale": "zh",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "联系我们 | 宝明",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 320,
+      "locale": "ko",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "문의 | 바오민",
+        "bad": []
+      }
+    },
+    {
+      "type": "route-locale-viewport",
+      "route": "/contact",
+      "width": 320,
+      "locale": "ja",
+      "metrics": {
+        "width": 320,
+        "scroll": 305,
+        "h1": 1,
+        "main": 1,
+        "footer": 1,
+        "options": 5,
+        "title": "お問い合わせ | バオミン",
+        "bad": []
+      }
+    },
+    {
+      "type": "partner-form-localized",
+      "validation": true,
+      "draftRetained": true,
+      "demo": true,
+      "noPost": true
+    },
+    {
+      "type": "preference",
+      "navigation": true,
+      "reload": true,
+      "onlyLocaleStored": true
+    }
+  ]
+}

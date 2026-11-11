@@ -1,5 +1,7 @@
 # Kiểm chứng và quy tắc bằng chứng
 
+Scope mới ngày2026-11-11 theo [ADR007](decisions/007-languages-contact.md): dùng `node scripts/languages-contact-e2e.mjs` sau build để kiểm6routes×5locales×5viewports, native dropdown keyboard, metadata/alt/ARIA/placeholder, Partner và Contact demo, lưu duy nhất locale, và Chrome zoom thật200% trong profile tách biệt. Default chạy toàn ma trận; E2E_WIDTHS/E2E_ROUTES/E2E_NAME chỉ phục vụ chẩn đoán, report rút gọn không thay full matrix. No-submit/no-map/EN-SE phía dưới là baseline lịch sử trong scope đã thay. Bản đồ là iframe nguyên nguồn owner cấp; ảnh QA có viewport map riêng do Chrome không luôn vẽ iframe ngoài viewport trong full-page screenshot.
+
 ## Baseline đang có
 
 Prettier; ESLint Next/React/TypeScript; TypeScript strict; Next production build; harness node --check; docs links/limits; feature schema (custom executable validator); registry contracts; feature-validator negative tests; HTTP smoke thật trên Next start sau build. Các kiểm tra này là automated baseline; Home và Product có QA browser riêng với placeholder tại [Home acceptance](evidence/home-acceptance.md) và [Product acceptance](evidence/product-acceptance.md).

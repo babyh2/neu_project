@@ -1,3 +1,4 @@
+import { Text } from "@/components/i18n/LocaleProvider";
 import { AssetImage } from "@/components/AssetImage";
 import { riceOriginsContent } from "@/content/rice-origins";
 import { RegionCard } from "./RegionCard";
@@ -10,10 +11,16 @@ export function GrowingRegions() {
       <div className="page-container">
         <div className="rice-origins-regions-intro">
           <div>
-            <p className="rice-origins-regions-eyebrow">{section.eyebrow}</p>
-            <h2 id="origins-regions-title">{section.heading}</h2>
+            <p className="rice-origins-regions-eyebrow">
+              <Text>{section.eyebrow}</Text>
+            </p>
+            <h2 id="origins-regions-title">
+              <Text>{section.heading}</Text>
+            </h2>
           </div>
-          <p>{section.description}</p>
+          <p>
+            <Text>{section.description}</Text>
+          </p>
         </div>
         <div className="rice-origins-regions-layout">
           <AssetImage

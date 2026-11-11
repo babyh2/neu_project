@@ -1,4 +1,5 @@
-﻿"use client";
+"use client";
+import { useLocale, Text } from "@/components/i18n/LocaleProvider";
 
 import { useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import { AssetImage } from "@/components/AssetImage";
@@ -26,6 +27,7 @@ const emptyValues: InquiryValues = {
 };
 
 export function InquiryForm() {
+  const { t } = useLocale();
   const [values, setValues] = useState<InquiryValues>(emptyValues);
   const [errors, setErrors] = useState<InquiryErrors>({});
   const [submitted, setSubmitted] = useState(false);
@@ -61,13 +63,17 @@ export function InquiryForm() {
       <AssetImage assetId="paperTexture" className="partner-paper" />
       <div className="page-container partner-business-inner partner-inquiry-layout">
         <div>
-          <p className="partner-eyebrow">{inquiry.eyebrow}</p>
+          <p className="partner-eyebrow">
+            <Text>{inquiry.eyebrow}</Text>
+          </p>
           <h2 id="partner-inquiry-title" className="partner-section-heading">
-            {inquiry.heading}
+            <Text>{inquiry.heading}</Text>
           </h2>
-          <p className="partner-intro-text partner-supply-copy">{inquiry.intro}</p>
+          <p className="partner-intro-text partner-supply-copy">
+            <Text>{inquiry.intro}</Text>
+          </p>
           <p className="partner-intro-text partner-supply-copy" id="partner-inquiry-disclaimer">
-            {inquiry.disclaimer}
+            <Text>{inquiry.disclaimer}</Text>
           </p>
         </div>
         <form
@@ -80,11 +86,13 @@ export function InquiryForm() {
           aria-describedby="partner-inquiry-disclaimer partner-inquiry-options"
         >
           <p id="partner-inquiry-options" className="partner-form-notice">
-            {inquiry.optionsNotice}
+            <Text>{inquiry.optionsNotice}</Text>
           </p>
           <div role="alert" className="partner-form-feedback">
             {submitted && Object.keys(errors).length > 0 && (
-              <p key={attempt}>Please correct the highlighted fields.</p>
+              <p key={attempt}>
+                <Text>{"Please correct the highlighted fields."}</Text>
+              </p>
             )}
           </div>
           <div className="partner-form-grid">
@@ -115,26 +123,28 @@ export function InquiryForm() {
                   className={`partner-form-field${field.control === "textarea" ? " partner-form-wide" : ""}`}
                 >
                   <label htmlFor={id}>
-                    {field.label}
-                    {field.required ? " *" : ""}
+                    <Text>{field.label}</Text>
+                    <Text>{field.required ? " *" : ""}</Text>
                   </label>
                   {field.control === "select" ? (
                     <select {...props}>
-                      <option value="">{field.placeholder}</option>
+                      <option value="">
+                        <Text>{field.placeholder}</Text>
+                      </option>
                       {field.options?.map((option) => (
                         <option key={option.value} value={option.value}>
-                          {option.label}
+                          <Text>{option.label}</Text>
                         </option>
                       ))}
                     </select>
                   ) : field.control === "textarea" ? (
-                    <textarea {...props} rows={5} placeholder={field.placeholder} />
+                    <textarea {...props} rows={5} placeholder={t(field.placeholder)} />
                   ) : (
-                    <input {...props} type={field.control} placeholder={field.placeholder} />
+                    <input {...props} type={field.control} placeholder={t(field.placeholder)} />
                   )}
                   {error && (
                     <p className="partner-field-error" id={`${id}-error`}>
-                      {error}
+                      <Text>{error}</Text>
                     </p>
                   )}
                 </div>
@@ -142,10 +152,14 @@ export function InquiryForm() {
             })}
           </div>
           <button className="partner-inquiry-submit" type="submit" disabled={!ready}>
-            {inquiry.submitLabel}
+            <Text>{inquiry.submitLabel}</Text>
           </button>
           <div role="status" className="partner-form-feedback">
-            {demo && <p key={attempt}>{inquiry.demoResult}</p>}
+            {demo && (
+              <p key={attempt}>
+                <Text>{inquiry.demoResult}</Text>
+              </p>
+            )}
           </div>
         </form>
       </div>

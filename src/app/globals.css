@@ -1,5 +1,60 @@
 @import "tailwindcss";
 
+.language-selector select {
+  max-width: 125px;
+  min-height: 44px;
+  padding: 6px 20px 6px 8px;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  background: #fffaf0;
+  color: #51371f;
+  font:
+    600 14px/1.4 Arial,
+    sans-serif;
+  cursor: pointer;
+}
+.language-selector select:focus-visible {
+  outline: 3px solid #865600;
+  outline-offset: 3px;
+}
+.stats-list li {
+  min-width: 0;
+}
+.stats-list li span {
+  overflow-wrap: anywhere;
+}
+html:not(:lang(en)) .menu-toggle {
+  white-space: nowrap;
+  font-size: 18px;
+}
+@media (max-width: 600px) {
+  .site-header .brand-image {
+    width: clamp(130px, 42vw, 190px);
+  }
+}
+html:lang(zh),
+html:lang(ko),
+html:lang(ja) {
+  --font-body: Arial, sans-serif;
+  --font-heading: Georgia, serif;
+  --font-navigation: Arial, sans-serif;
+  line-break: auto;
+}
+html:not(:lang(en)) .desktop-navigation {
+  gap: 12px;
+}
+html:not(:lang(en)) .desktop-navigation a {
+  font-size: 18px;
+}
+@media (min-width: 901px) and (max-width: 1200px) {
+  html:not(:lang(en)) .desktop-navigation {
+    gap: 8px;
+  }
+  html:not(:lang(en)) .desktop-navigation a {
+    font-size: 14px;
+  }
+}
+
 :root {
   /* Estimated from the supplied 1440px Home snapshot; not extracted Figma tokens. */
   --background: #f7f3e9;
